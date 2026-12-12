@@ -1,0 +1,117 @@
+{
+    "id": "toan-lop-5",
+    "title": "Toán lớp 5",
+    "cards": [
+        { "id": 1, "front": "Cộng hai phân số khác mẫu số", "back": "Quy đồng mẫu số, rồi cộng các tử số và giữ nguyên mẫu số chung.", "example": "1/2 + 1/3 = 3/6 + 2/6 = 5/6" },
+        { "id": 2, "front": "Nhân hai phân số", "back": "Lấy tử số nhân tử số, mẫu số nhân mẫu số.", "example": "2/3 × 3/4 = 6/12 = 1/2" },
+        { "id": 3, "front": "Chia hai phân số", "back": "Lấy phân số thứ nhất nhân với phân số thứ hai đảo ngược.", "example": "3/4 : 1/2 = 3/4 × 2/1 = 6/4 = 3/2" },
+        { "id": 4, "front": "Đổi hỗn số ra phân số", "back": "Tử số = phần nguyên × mẫu số + tử số; mẫu số giữ nguyên.", "example": "2 3/4 = (2 × 4 + 3)/4 = 11/4" },
+        { "id": 5, "front": "0,1 ; 0,01 ; 0,001 bằng phân số nào?", "back": "1/10 ; 1/100 ; 1/1000", "example": "0,07 = 7/100" },
+        { "id": 6, "front": "Thêm chữ số 0 vào tận cùng bên phải phần thập phân", "back": "Giá trị số thập phân không thay đổi.", "example": "2,5 = 2,50 = 2,500" },
+        { "id": 7, "front": "So sánh hai số thập phân", "back": "So sánh phần nguyên trước; nếu bằng nhau thì so sánh lần lượt hàng phần mười, phần trăm, phần nghìn...", "example": "0,9 > 0,899 vì hàng phần mười 9 > 8" },
+        { "id": 8, "front": "Nhân một số thập phân với 10, 100, 1000", "back": "Chuyển dấu phẩy sang bên phải 1, 2, 3 chữ số.", "example": "3,45 × 100 = 345" },
+        { "id": 9, "front": "Chia một số thập phân cho 10, 100, 1000", "back": "Chuyển dấu phẩy sang bên trái 1, 2, 3 chữ số.", "example": "12,6 : 10 = 1,26" },
+        { "id": 10, "front": "Nhân hai số thập phân", "back": "Nhân như số tự nhiên, rồi đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy.", "example": "2,5 × 1,2: 25 × 12 = 300, có 2 chữ số thập phân → 3,00 = 3" },
+        { "id": 11, "front": "Chia cho một số thập phân", "back": "Chuyển dấu phẩy của số chia sang phải cho thành số tự nhiên, số bị chia cũng chuyển dấu phẩy sang phải bấy nhiêu chữ số, rồi chia.", "example": "9,6 : 0,4 = 96 : 4 = 24" },
+        { "id": 12, "front": "Tìm tỉ số phần trăm của a và b", "back": "Lấy a : b, nhân thương với 100 rồi viết thêm kí hiệu %.", "example": "18 : 40 = 0,45 = 45%" },
+        { "id": 13, "front": "Tìm x% của một số B", "back": "B × x : 100", "example": "20% của 150 là 150 × 20 : 100 = 30" },
+        { "id": 14, "front": "Tìm một số khi biết x% của nó là A", "back": "A : x × 100", "example": "15% của một số là 30 → số đó là 30 : 15 × 100 = 200" },
+        { "id": 15, "front": "Diện tích hình tam giác", "back": "S = đáy × chiều cao : 2", "example": "Đáy 8 cm, cao 5 cm → S = 8 × 5 : 2 = 20 cm²" },
+        { "id": 16, "front": "Diện tích hình thang", "back": "S = (đáy lớn + đáy bé) × chiều cao : 2", "example": "Đáy 6 cm và 4 cm, cao 5 cm → S = (6 + 4) × 5 : 2 = 25 cm²" },
+        { "id": 17, "front": "Chu vi hình tròn", "back": "C = đường kính × 3,14 = bán kính × 2 × 3,14", "example": "r = 2 cm → C = 2 × 2 × 3,14 = 12,56 cm" },
+        { "id": 18, "front": "Diện tích hình tròn", "back": "S = bán kính × bán kính × 3,14", "example": "r = 3 cm → S = 3 × 3 × 3,14 = 28,26 cm²" },
+        { "id": 19, "front": "Diện tích xung quanh hình hộp chữ nhật", "back": "Sxq = (chiều dài + chiều rộng) × 2 × chiều cao", "example": "5 dm, 4 dm, 3 dm → Sxq = (5 + 4) × 2 × 3 = 54 dm²" },
+        { "id": 20, "front": "Diện tích toàn phần hình hộp chữ nhật", "back": "Stp = Sxq + 2 × diện tích một mặt đáy", "example": "Sxq = 54 dm², đáy 5 × 4 = 20 dm² → Stp = 54 + 40 = 94 dm²" },
+        { "id": 21, "front": "Thể tích hình hộp chữ nhật", "back": "V = chiều dài × chiều rộng × chiều cao (cùng đơn vị đo)", "example": "5 dm × 4 dm × 3 dm = 60 dm³" },
+        { "id": 22, "front": "Hình lập phương cạnh a: Sxq, Stp, V", "back": "Sxq = a × a × 4 ; Stp = a × a × 6 ; V = a × a × a", "example": "a = 2 cm → Sxq = 16 cm², Stp = 24 cm², V = 8 cm³" },
+        { "id": 23, "front": "Đổi đơn vị thể tích", "back": "1 m³ = 1000 dm³ ; 1 dm³ = 1000 cm³ ; 1 dm³ = 1 lít", "example": "2,5 m³ = 2500 dm³" },
+        { "id": 24, "front": "Đổi đơn vị thời gian", "back": "1 giờ = 60 phút ; 1 phút = 60 giây ; 1 thế kỷ = 100 năm", "example": "1,5 giờ = 1 giờ 30 phút = 90 phút" },
+        { "id": 25, "front": "Vận tốc, quãng đường, thời gian", "back": "v = s : t ; s = v × t ; t = s : v", "example": "120 km trong 2,5 giờ → v = 120 : 2,5 = 48 km/giờ" }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Ôn tập phân số",
+            "content": "Phân số a/b gồm tử số a và mẫu số b (mẫu số khác 0).\n\nRút gọn phân số: chia cả tử số và mẫu số cho cùng một số lớn hơn 1. Rút gọn đến khi không chia được nữa thì được phân số tối giản.\nVí dụ: 18/24 = (18 : 6)/(24 : 6) = 3/4.\n\nQuy đồng mẫu số: đưa các phân số về cùng mẫu số.\nVí dụ: 1/2 = 3/6 và 1/3 = 2/6.\n\nCộng, trừ phân số:\n• Cùng mẫu số: cộng (trừ) các tử số, giữ nguyên mẫu số.\n• Khác mẫu số: quy đồng trước, rồi cộng (trừ).\nVí dụ: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.\n\nNhân phân số: tử nhân tử, mẫu nhân mẫu.\nVí dụ: 2/3 × 3/4 = 6/12 = 1/2.\n\nChia phân số: nhân với phân số thứ hai đảo ngược.\nVí dụ: 3/4 : 1/2 = 3/4 × 2/1 = 6/4 = 3/2.\n\nHỗn số gồm phần nguyên và phần phân số, ví dụ 2 3/4 (đọc là hai và ba phần tư).\nĐổi hỗn số ra phân số: tử số = phần nguyên × mẫu số + tử số.\nVí dụ: 2 3/4 = (2 × 4 + 3)/4 = 11/4.",
+            "questions": [
+                { "q": "Rút gọn 18/24 thành phân số tối giản.", "correct": "3/4", "wrong": ["9/12", "6/8", "2/3"], "explain": "Chia cả tử và mẫu cho 6: 18 : 6 = 3, 24 : 6 = 4. 9/12 và 6/8 bằng 3/4 nhưng chưa tối giản.", "hint": "Tìm số lớn nhất mà cả 18 và 24 đều chia hết." },
+                { "q": "1/2 + 1/3 = ?", "correct": "5/6", "wrong": ["2/5", "2/6", "1/6"], "explain": "Quy đồng: 1/2 = 3/6, 1/3 = 2/6. Cộng: 3/6 + 2/6 = 5/6. Không được cộng tử với tử, mẫu với mẫu.", "hint": "Quy đồng mẫu số trước." },
+                { "q": "2/3 × 3/4 = ?", "correct": "1/2", "wrong": ["5/7", "8/9", "6/7"], "explain": "2/3 × 3/4 = (2 × 3)/(3 × 4) = 6/12 = 1/2." },
+                { "q": "3/4 : 1/2 = ?", "correct": "3/2", "wrong": ["3/8", "2/3", "4/6"], "explain": "Nhân với phân số đảo ngược: 3/4 × 2/1 = 6/4 = 3/2. Đáp án 3/8 là kết quả của phép nhân, không phải phép chia.", "hint": "Chia cho một phân số là nhân với phân số đảo ngược của nó." },
+                { "q": "Hỗn số 2 3/4 bằng phân số nào?", "correct": "11/4", "wrong": ["23/4", "5/4", "6/4"], "explain": "Tử số = 2 × 4 + 3 = 11, mẫu số giữ nguyên là 4." }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Số thập phân",
+            "content": "Các phân số có mẫu số 10, 100, 1000... gọi là phân số thập phân, và có thể viết thành số thập phân:\n• 1/10 = 0,1 (một phần mười)\n• 1/100 = 0,01 (một phần trăm)\n• 1/1000 = 0,001 (một phần nghìn)\n\nMột số thập phân gồm phần nguyên và phần thập phân, ngăn cách bởi dấu phẩy.\nVí dụ 12,345: phần nguyên là 12; phần thập phân có 3 ở hàng phần mười, 4 ở hàng phần trăm, 5 ở hàng phần nghìn.\n\nViết hỗn số thành số thập phân: 2 3/10 = 2,3.\n\nNếu viết thêm (hoặc bỏ bớt) chữ số 0 ở tận cùng bên phải phần thập phân thì giá trị số không đổi: 3,5 = 3,50 = 3,500.\n\nSo sánh hai số thập phân:\n1. So sánh phần nguyên: số nào có phần nguyên lớn hơn thì lớn hơn.\n2. Nếu phần nguyên bằng nhau, so sánh lần lượt hàng phần mười, phần trăm, phần nghìn...\nVí dụ: 0,9 và 0,899 có phần nguyên bằng nhau; hàng phần mười 9 > 8 nên 0,9 > 0,899. Đừng nhầm rằng số có nhiều chữ số hơn thì lớn hơn.",
+            "questions": [
+                { "q": "7/100 viết dưới dạng số thập phân là:", "correct": "0,07", "wrong": ["0,7", "7,100", "0,007"], "explain": "1/100 = 0,01, nên 7/100 = 0,07 (7 ở hàng phần trăm)." },
+                { "q": "Trong số 12,345, chữ số 4 thuộc hàng nào?", "correct": "Hàng phần trăm", "wrong": ["Hàng phần mười", "Hàng phần nghìn", "Hàng chục"], "explain": "Sau dấu phẩy lần lượt là hàng phần mười (3), phần trăm (4), phần nghìn (5)." },
+                { "q": "Số nào lớn nhất?", "correct": "0,9", "wrong": ["0,85", "0,899", "0,09"], "explain": "Các số đều có phần nguyên 0. So sánh hàng phần mười: 0,9 có 9 là lớn nhất.", "hint": "Nhiều chữ số hơn không có nghĩa là lớn hơn." },
+                { "q": "So sánh 3,50 và 3,5.", "correct": "3,50 = 3,5", "wrong": ["3,50 > 3,5", "3,50 < 3,5", "Không so sánh được"], "explain": "Chữ số 0 ở tận cùng bên phải phần thập phân không làm thay đổi giá trị." },
+                { "q": "Hỗn số 2 3/10 viết thành số thập phân là:", "correct": "2,3", "wrong": ["2,03", "23,10", "0,23"], "explain": "Phần nguyên là 2, còn 3/10 = 0,3, nên 2 3/10 = 2,3." }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Phép tính với số thập phân",
+            "content": "Cộng, trừ số thập phân: viết các số sao cho dấu phẩy thẳng cột với nhau, rồi tính như số tự nhiên và đặt dấu phẩy thẳng cột ở kết quả.\nVí dụ: 4,75 + 2,6 = 4,75 + 2,60 = 7,35.\n\nNhân hai số thập phân: nhân như số tự nhiên, rồi đếm xem cả hai thừa số có tất cả bao nhiêu chữ số ở phần thập phân để tách ra bấy nhiêu chữ số ở kết quả (tính từ phải sang trái).\nVí dụ: 2,5 × 1,2 → 25 × 12 = 300; có 2 chữ số thập phân → 3,00 = 3.\n\nNhân với 10, 100, 1000: chuyển dấu phẩy sang PHẢI 1, 2, 3 chữ số.\nVí dụ: 3,45 × 100 = 345.\n\nChia cho 10, 100, 1000 (hoặc nhân với 0,1; 0,01; 0,001): chuyển dấu phẩy sang TRÁI 1, 2, 3 chữ số.\nVí dụ: 12,6 : 10 = 1,26.\n\nChia cho một số thập phân: chuyển dấu phẩy của số chia sang phải cho đến khi thành số tự nhiên; số bị chia cũng chuyển dấu phẩy sang phải bấy nhiêu chữ số; rồi chia như thường.\nVí dụ: 9,6 : 0,4 = 96 : 4 = 24.",
+            "questions": [
+                { "q": "4,75 + 2,6 = ?", "correct": "7,35", "wrong": ["7,81", "5,01", "6,35"], "explain": "Đặt thẳng dấu phẩy: 4,75 + 2,60 = 7,35. Đáp án 5,01 là lỗi đặt lệch cột (4,75 + 0,26).", "hint": "Viết 2,6 thành 2,60 rồi cộng." },
+                { "q": "2,5 × 1,2 = ?", "correct": "3", "wrong": ["30", "0,3", "3,7"], "explain": "25 × 12 = 300. Hai thừa số có tổng 2 chữ số thập phân → 3,00 = 3." },
+                { "q": "3,45 × 100 = ?", "correct": "345", "wrong": ["34,5", "3450", "0,0345"], "explain": "Nhân với 100: chuyển dấu phẩy sang phải 2 chữ số → 345." },
+                { "q": "12,6 : 10 = ?", "correct": "1,26", "wrong": ["126", "0,126", "12,06"], "explain": "Chia cho 10: chuyển dấu phẩy sang trái 1 chữ số → 1,26." },
+                { "q": "9,6 : 0,4 = ?", "correct": "24", "wrong": ["2,4", "0,24", "240"], "explain": "Chuyển dấu phẩy của cả hai số sang phải 1 chữ số: 96 : 4 = 24.", "hint": "Biến số chia 0,4 thành số tự nhiên trước." }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Tỉ số phần trăm",
+            "content": "Kí hiệu % đọc là \"phần trăm\": 25% = 25/100.\n\nMột số phân số thường gặp: 1/2 = 50% ; 1/4 = 25% ; 3/4 = 75% ; 1/5 = 20% ; 1/10 = 10%.\n\nBài toán 1 – Tìm tỉ số phần trăm của a và b:\nLấy a : b, nhân thương với 100 rồi viết thêm %.\nVí dụ: Lớp có 40 bạn, 18 bạn nữ. Tỉ số phần trăm số bạn nữ so với cả lớp: 18 : 40 = 0,45 = 45%.\n\nBài toán 2 – Tìm x% của một số B:\nB × x : 100.\nVí dụ: 20% của 150 là 150 × 20 : 100 = 30.\n\nBài toán 3 – Tìm một số khi biết x% của nó là A:\nA : x × 100.\nVí dụ: 15% của một số là 30. Số đó là 30 : 15 × 100 = 200.\n\nỨng dụng: giảm giá 10% nghĩa là số tiền giảm bằng 10% giá cũ; giá mới = giá cũ − số tiền giảm.",
+            "questions": [
+                { "q": "3/4 bằng bao nhiêu phần trăm?", "correct": "75%", "wrong": ["34%", "25%", "43%"], "explain": "3/4 = 75/100 = 75%." },
+                { "q": "Tỉ số phần trăm của 12 và 48 là:", "correct": "25%", "wrong": ["400%", "36%", "4%"], "explain": "12 : 48 = 0,25 = 25%. Đáp án 400% là lấy ngược 48 : 12.", "hint": "Lấy số thứ nhất chia số thứ hai." },
+                { "q": "20% của 150 là:", "correct": "30", "wrong": ["75", "7,5", "300"], "explain": "150 × 20 : 100 = 30." },
+                { "q": "15% của một số là 30. Số đó là:", "correct": "200", "wrong": ["4,5", "45", "2000"], "explain": "Số đó = 30 : 15 × 100 = 200. Đáp án 4,5 là tính 15% của 30, ngược với đề bài.", "hint": "Đây là bài toán tìm số khi biết phần trăm của nó." },
+                { "q": "Một món đồ giá 200 000 đồng được giảm 10%. Giá sau khi giảm là:", "correct": "180 000 đồng", "wrong": ["190 000 đồng", "20 000 đồng", "220 000 đồng"], "explain": "Số tiền giảm: 200 000 × 10 : 100 = 20 000 đồng. Giá mới: 200 000 − 20 000 = 180 000 đồng." }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Tam giác, hình thang, hình tròn",
+            "content": "Hình tam giác:\nDiện tích = đáy × chiều cao : 2 (đáy và chiều cao cùng đơn vị đo).\nVí dụ: đáy 8 cm, cao 5 cm → S = 8 × 5 : 2 = 20 cm².\n\nHình thang có hai đáy song song (đáy lớn, đáy bé):\nDiện tích = (đáy lớn + đáy bé) × chiều cao : 2.\nVí dụ: hai đáy 6 cm và 4 cm, cao 5 cm → S = (6 + 4) × 5 : 2 = 25 cm².\n\nHình tròn: bán kính r, đường kính d = r × 2. Số 3,14 dùng để tính gần đúng.\n• Chu vi: C = d × 3,14 = r × 2 × 3,14.\n• Diện tích: S = r × r × 3,14.\nVí dụ: r = 3 cm → S = 3 × 3 × 3,14 = 28,26 cm².\n\nLưu ý thường gặp:\n• Chu vi đo bằng cm, m...; diện tích đo bằng cm², m²...\n• Đề cho đường kính thì phải chia 2 để có bán kính trước khi tính diện tích.",
+            "questions": [
+                { "q": "Hình tam giác có đáy 8 cm, chiều cao 5 cm. Diện tích là:", "correct": "20 cm²", "wrong": ["40 cm²", "13 cm²", "26 cm²"], "explain": "8 × 5 : 2 = 20 cm². Đáp án 40 cm² là quên chia 2." },
+                { "q": "Hình thang có hai đáy 6 cm và 4 cm, chiều cao 5 cm. Diện tích là:", "correct": "25 cm²", "wrong": ["50 cm²", "120 cm²", "15 cm²"], "explain": "(6 + 4) × 5 : 2 = 25 cm²." },
+                { "q": "Hình tròn có bán kính 2 cm. Chu vi là:", "correct": "12,56 cm", "wrong": ["6,28 cm", "25,12 cm", "4 cm"], "explain": "C = 2 × 2 × 3,14 = 12,56 cm. Đáp án 6,28 cm là quên nhân 2." },
+                { "q": "Hình tròn có bán kính 3 cm. Diện tích là:", "correct": "28,26 cm²", "wrong": ["18,84 cm²", "9,42 cm²", "56,52 cm²"], "explain": "S = 3 × 3 × 3,14 = 28,26 cm². 18,84 là số đo chu vi (3 × 2 × 3,14)." },
+                { "q": "Hình tròn có đường kính 10 cm. Diện tích là:", "correct": "78,5 cm²", "wrong": ["314 cm²", "31,4 cm²", "15,7 cm²"], "explain": "Bán kính = 10 : 2 = 5 cm. S = 5 × 5 × 3,14 = 78,5 cm². Đáp án 314 cm² là dùng nhầm đường kính thay cho bán kính.", "hint": "Đổi đường kính ra bán kính trước." }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Hình hộp chữ nhật, hình lập phương và thể tích",
+            "content": "Hình hộp chữ nhật có chiều dài a, chiều rộng b, chiều cao c (cùng đơn vị đo):\n• Diện tích xung quanh: Sxq = (a + b) × 2 × c\n• Diện tích toàn phần: Stp = Sxq + 2 × a × b\n• Thể tích: V = a × b × c\nVí dụ: 5 dm, 4 dm, 3 dm → Sxq = (5 + 4) × 2 × 3 = 54 dm²; Stp = 54 + 2 × 20 = 94 dm²; V = 5 × 4 × 3 = 60 dm³.\n\nHình lập phương là hình hộp có 6 mặt là hình vuông bằng nhau, cạnh a:\n• Sxq = a × a × 4\n• Stp = a × a × 6\n• V = a × a × a\n\nĐơn vị đo thể tích:\n• 1 m³ = 1000 dm³\n• 1 dm³ = 1000 cm³\n• 1 dm³ = 1 lít\nMỗi đơn vị thể tích gấp 1000 lần đơn vị bé hơn liền sau.\nVí dụ: 2,5 m³ = 2,5 × 1000 = 2500 dm³.",
+            "questions": [
+                { "q": "Hình hộp chữ nhật dài 5 dm, rộng 4 dm, cao 3 dm. Thể tích là:", "correct": "60 dm³", "wrong": ["12 dm³", "47 dm³", "94 dm³"], "explain": "V = 5 × 4 × 3 = 60 dm³. Đáp án 12 là cộng các cạnh thay vì nhân." },
+                { "q": "Diện tích xung quanh của hình hộp chữ nhật trên (5 dm, 4 dm, 3 dm) là:", "correct": "54 dm²", "wrong": ["60 dm²", "94 dm²", "27 dm²"], "explain": "Sxq = (5 + 4) × 2 × 3 = 54 dm². 94 dm² là diện tích toàn phần.", "hint": "Diện tích xung quanh không tính hai mặt đáy." },
+                { "q": "Hình lập phương cạnh 3 cm có thể tích là:", "correct": "27 cm³", "wrong": ["9 cm³", "54 cm³", "12 cm³"], "explain": "V = 3 × 3 × 3 = 27 cm³." },
+                { "q": "Hình lập phương cạnh 2 cm có diện tích toàn phần là:", "correct": "24 cm²", "wrong": ["16 cm²", "8 cm²", "12 cm²"], "explain": "Stp = 2 × 2 × 6 = 24 cm². 16 cm² là diện tích xung quanh (4 mặt)." },
+                { "q": "2,5 m³ = ? dm³", "correct": "2500 dm³", "wrong": ["25 dm³", "250 dm³", "25 000 dm³"], "explain": "1 m³ = 1000 dm³, nên 2,5 m³ = 2,5 × 1000 = 2500 dm³.", "hint": "Đơn vị thể tích hơn kém nhau 1000 lần." }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Số đo thời gian và chuyển động đều",
+            "content": "Đơn vị đo thời gian:\n• 1 thế kỷ = 100 năm; 1 năm = 12 tháng\n• 1 ngày = 24 giờ; 1 giờ = 60 phút; 1 phút = 60 giây\nVí dụ: 1,5 giờ = 1 giờ 30 phút = 90 phút; 1 giờ 15 phút = 1,25 giờ.\nNăm 2001 đến năm 2100 thuộc thế kỷ XXI.\n\nChuyển động đều – ba đại lượng: quãng đường (s), vận tốc (v), thời gian (t).\n• Vận tốc: v = s : t\n• Quãng đường: s = v × t\n• Thời gian: t = s : v\nVí dụ: Ô tô đi 120 km trong 2,5 giờ → v = 120 : 2,5 = 48 km/giờ.\n\nLưu ý: các đơn vị phải phù hợp với nhau. Vận tốc tính bằng km/giờ thì thời gian phải đổi ra giờ.\nVí dụ: 1 giờ 15 phút phải viết thành 1,25 giờ, không phải 1,15 giờ (vì 15 phút = 15/60 giờ = 0,25 giờ).",
+            "questions": [
+                { "q": "1,5 giờ = ? phút", "correct": "90 phút", "wrong": ["150 phút", "105 phút", "75 phút"], "explain": "1,5 × 60 = 90 phút. Đáp án 150 là nhầm 1 giờ = 100 phút." },
+                { "q": "Ô tô đi 120 km trong 2,5 giờ. Vận tốc của ô tô là:", "correct": "48 km/giờ", "wrong": ["300 km/giờ", "50 km/giờ", "46 km/giờ"], "explain": "v = s : t = 120 : 2,5 = 48 km/giờ. Đáp án 300 là nhân nhầm thay vì chia." },
+                { "q": "Xe đạp đi với vận tốc 12 km/giờ trong 1 giờ 15 phút. Quãng đường đi được là:", "correct": "15 km", "wrong": ["13,8 km", "27 km", "12,15 km"], "explain": "1 giờ 15 phút = 1,25 giờ. s = 12 × 1,25 = 15 km. Đáp án 13,8 km là coi nhầm 1 giờ 15 phút = 1,15 giờ.", "hint": "15 phút bằng bao nhiêu phần của giờ?" },
+                { "q": "Người đi bộ với vận tốc 5 km/giờ trên quãng đường 7,5 km. Thời gian đi là:", "correct": "1 giờ 30 phút", "wrong": ["1 giờ 50 phút", "2 giờ 30 phút", "37,5 giờ"], "explain": "t = s : v = 7,5 : 5 = 1,5 giờ = 1 giờ 30 phút. 1,5 giờ không phải 1 giờ 50 phút." },
+                { "q": "Năm 2026 thuộc thế kỷ nào?", "correct": "Thế kỷ XXI", "wrong": ["Thế kỷ XX", "Thế kỷ XXII", "Thế kỷ XIX"], "explain": "Thế kỷ XXI tính từ năm 2001 đến năm 2100." }
+            ]
+        }
+    ]
+}

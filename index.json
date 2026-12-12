@@ -1,3 +1,4 @@
 [
-    { "id": "ai-co-ban", "title": "AI cơ bản", "version": 1, "file": "ai-co-ban.json" }
+    { "id": "ai-co-ban", "title": "AI cơ bản", "version": 1, "file": "ai-co-ban.json" },
+    { "id": "toan-lop-5", "title": "Toán lớp 5", "version": 1, "file": "toan-lop-5.json" }
 ]
