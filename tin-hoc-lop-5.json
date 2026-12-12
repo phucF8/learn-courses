@@ -1,0 +1,241 @@
+{
+    "id": "tin-hoc-lop-5",
+    "title": "Tin học lớp 5 (HK1)",
+    "cards": [
+        { "id": 1, "front": "AI là viết tắt của gì?", "back": "Artificial Intelligence – Trí tuệ nhân tạo.", "example": "Trợ lý ảo trả lời bằng giọng nói là một ứng dụng AI." },
+        { "id": 2, "front": "Machine Learning (Học máy) là gì?", "back": "Cách giúp máy tính học từ dữ liệu để nhận biết hoặc dự đoán.", "example": "Cho máy xem nhiều ảnh táo và cam để nó tự phân biệt." },
+        { "id": 3, "front": "Teachable Machine", "back": "Công cụ dùng trong giờ STEAM để tạo mô hình Machine Learning nhận biết hình ảnh, âm thanh, tư thế.", "example": "Tạo mô hình phân biệt bút chì và thước kẻ qua camera." },
+        { "id": 4, "front": "Dữ liệu huấn luyện", "back": "Các mẫu được cung cấp để mô hình học.", "example": "50 ảnh quả táo và 50 ảnh quả cam." },
+        { "id": 5, "front": "Class (nhóm) trong Teachable Machine", "back": "Một nhóm dữ liệu có cùng nhãn.", "example": "Class \"Táo\" chứa tất cả ảnh quả táo." },
+        { "id": 6, "front": "Nhãn (label)", "back": "Tên của nhóm mà một mẫu thuộc về. Gắn đúng nhãn thì mô hình mới học đúng.", "example": "Ảnh con mèo phải nằm trong nhóm \"Mèo\", không phải \"Chó\"." },
+        { "id": 7, "front": "Train Model (Huấn luyện mô hình)", "back": "Thao tác giúp mô hình học từ các mẫu đã thu thập.", "example": "Thêm mẫu mới thì phải bấm Train Model lại." },
+        { "id": 8, "front": "Preview / Thử nghiệm mô hình", "back": "Đưa mẫu vào mô hình đã huấn luyện để kiểm tra kết quả nhận biết.", "example": "Giơ một quả táo mới trước camera xem mô hình đoán đúng không." },
+        { "id": 9, "front": "Ba loại dự án trong Teachable Machine", "back": "Image Project (hình ảnh), Audio Project (âm thanh), Pose Project (tư thế).", "example": "Nhận biết đứng/ngồi dùng Pose Project." },
+        { "id": 10, "front": "Thiết bị thu mẫu âm thanh", "back": "Micro (micrô).", "example": "Dự án nhận biết tiếng vỗ tay cần micro." },
+        { "id": 11, "front": "Quy trình chung của mọi dự án Machine Learning", "back": "Xác định nhóm → Thu thập mẫu và gắn nhãn → Huấn luyện → Thử nghiệm → Cải thiện.", "example": "Dự án hình ảnh, âm thanh, tư thế đều theo các bước này." },
+        { "id": 12, "front": "Dữ liệu tốt là dữ liệu thế nào?", "back": "Đúng nhãn, đa dạng (nhiều góc, nhiều ánh sáng, nhiều khoảng cách) và cân bằng giữa các nhóm.", "example": "50 ảnh đa dạng tốt hơn 50 ảnh gần giống hệt nhau." },
+        { "id": 13, "front": "Tiếng ồn nền (Background Noise)", "back": "Mẫu âm thanh xung quanh, giúp mô hình phân biệt âm thanh mục tiêu với âm thanh khác.", "example": "Thu thêm tiếng ồn lớp học bên cạnh tiếng vỗ tay." },
+        { "id": 14, "front": "Dùng AI có trách nhiệm", "back": "Luôn kiểm tra lại thông tin AI đưa ra và không thu dữ liệu không cần thiết như ảnh khuôn mặt (quyền riêng tư).", "example": "AI có thể tạo ra thông tin chưa chính xác." }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Trí tuệ nhân tạo và Machine Learning",
+            "content": "AI là viết tắt của Artificial Intelligence, nghĩa là Trí tuệ nhân tạo: làm cho máy tính làm được những việc cần trí thông minh như nhận biết hình ảnh, nghe hiểu âm thanh, trả lời câu hỏi.\n\nMachine Learning (Học máy) là cách giúp máy tính học từ dữ liệu để nhận biết hoặc dự đoán. Thay vì viết sẵn từng quy tắc, ta cho máy xem thật nhiều mẫu.\n\nDữ liệu huấn luyện là các mẫu được cung cấp để mô hình học. Machine Learning cần dữ liệu mẫu để mô hình tìm ra đặc điểm giúp nhận biết các nhóm. Ví dụ: xem nhiều ảnh táo và cam, mô hình nhận ra táo thường đỏ, tròn có cuống; cam màu cam, vỏ sần.\n\nAI rất hữu ích cho học tập, nhưng AI có thể tạo ra thông tin chưa chính xác. Vì vậy con luôn cần kiểm tra lại thông tin AI đưa ra.",
+            "questions": [
+                {
+                    "q": "AI là tên viết tắt của thuật ngữ nào?",
+                    "correct": "Artificial Intelligence (Trí tuệ nhân tạo)",
+                    "wrong": ["Advanced Image (Hình ảnh nâng cao)", "Audio Information (Thông tin âm thanh)", "Automatic Internet (Internet tự động)"],
+                    "explain": "AI = Artificial Intelligence, nghĩa là Trí tuệ nhân tạo."
+                },
+                {
+                    "q": "Machine Learning (Học máy) là gì?",
+                    "correct": "Cách giúp máy tính học từ dữ liệu để nhận biết hoặc dự đoán",
+                    "wrong": ["Cách giúp máy tính lưu trữ tệp vào thư mục", "Cách giúp máy tính kết nối với máy in", "Cách giúp máy tính tạo trang trình chiếu"],
+                    "explain": "Học máy là để máy tự học từ dữ liệu mẫu.",
+                    "hint": "Chữ \"Learning\" nghĩa là học."
+                },
+                {
+                    "q": "Dữ liệu huấn luyện là gì?",
+                    "correct": "Các mẫu được cung cấp để mô hình học",
+                    "wrong": ["Kết quả xuất hiện sau khi kiểm tra mô hình", "Tên của người tạo dự án", "Bản trình chiếu giới thiệu sản phẩm"],
+                    "explain": "Huấn luyện là dạy cho mô hình; dữ liệu huấn luyện là các mẫu để dạy."
+                },
+                {
+                    "q": "Vì sao Machine Learning cần dữ liệu mẫu?",
+                    "correct": "Để mô hình tìm ra đặc điểm giúp nhận biết các nhóm",
+                    "wrong": ["Để thay thế việc kiểm tra kết quả", "Để máy tính ghi nhớ tên người dùng", "Để làm tăng kích thước màn hình"],
+                    "explain": "Từ các mẫu, mô hình rút ra đặc điểm riêng của từng nhóm."
+                },
+                {
+                    "q": "Khi dùng AI để hỗ trợ học tập, vì sao con vẫn cần kiểm tra thông tin AI đưa ra?",
+                    "correct": "Vì AI có thể tạo ra thông tin chưa chính xác",
+                    "wrong": ["Vì AI chỉ trả lời được bằng hình ảnh", "Vì mọi kết quả AI đều giống sách giáo khoa", "Vì AI không thể xử lí bất kì dữ liệu nào"],
+                    "explain": "AI có thể sai, nên cần kiểm tra lại thông tin quan trọng."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Làm quen Teachable Machine",
+            "content": "Trong giờ STEAM, chúng ta dùng Teachable Machine để tạo mô hình Machine Learning.\n\nCác khái niệm chính:\n• Class: một nhóm dữ liệu có cùng nhãn, ví dụ nhóm \"Táo\" và nhóm \"Cam\".\n• Train Model (Huấn luyện mô hình): thao tác giúp mô hình học từ các mẫu đã thu thập.\n• Preview (Xem trước) / Thử nghiệm: đưa mẫu vào mô hình đã huấn luyện để kiểm tra kết quả nhận biết.\n\nQuy trình làm một dự án:\n1. Xác định các nhóm dữ liệu trước, để biết cần thu những mẫu nào và gắn nhãn ra sao.\n2. Thu thập mẫu cho từng nhóm.\n3. Huấn luyện mô hình.\n4. Thử nghiệm mô hình.\n\nDù là dự án hình ảnh, âm thanh hay tư thế, đều cần thu thập mẫu, huấn luyện và thử nghiệm mô hình.",
+            "questions": [
+                {
+                    "q": "Công cụ nào được sử dụng trong giờ STEAM để tạo mô hình Machine Learning?",
+                    "correct": "Teachable Machine",
+                    "wrong": ["Microsoft PowerPoint", "Paint", "Microsoft Word"],
+                    "explain": "Teachable Machine giúp tạo mô hình nhận biết hình ảnh, âm thanh, tư thế."
+                },
+                {
+                    "q": "Trong Teachable Machine, \"Class\" dùng để chỉ điều gì?",
+                    "correct": "Một nhóm dữ liệu có cùng nhãn",
+                    "wrong": ["Một tệp trình chiếu", "Một nút để mở camera", "Một lần thử nghiệm mô hình"],
+                    "explain": "Mỗi Class là một nhóm, ví dụ \"Táo\" hoặc \"Cam\"."
+                },
+                {
+                    "q": "Thao tác nào giúp mô hình học từ các mẫu đã thu thập?",
+                    "correct": "Train Model (Huấn luyện mô hình)",
+                    "wrong": ["Preview (Xem trước kết quả)", "Xóa một nhóm dữ liệu", "Đổi tên dự án"],
+                    "explain": "Train nghĩa là huấn luyện: mô hình học từ các mẫu.",
+                    "hint": "Train = huấn luyện."
+                },
+                {
+                    "q": "Thử nghiệm mô hình là hoạt động nào?",
+                    "correct": "Đưa mẫu vào mô hình đã huấn luyện để kiểm tra kết quả nhận biết",
+                    "wrong": ["Sắp xếp các tệp vào thư mục", "Chọn màu chữ cho tên dự án", "Đặt tên cho từng nhóm trước khi thu mẫu"],
+                    "explain": "Thử nghiệm là kiểm tra xem mô hình đã nhận biết đúng chưa."
+                },
+                {
+                    "q": "Điểm giống nhau giữa dự án hình ảnh, âm thanh và tư thế là gì?",
+                    "correct": "Đều cần thu thập mẫu, huấn luyện và thử nghiệm mô hình",
+                    "wrong": ["Đều cho kết quả đúng với mọi mẫu mới", "Đều chỉ sử dụng micro để thu dữ liệu", "Đều phải dùng ảnh đồ vật làm dữ liệu"],
+                    "explain": "Mọi dự án Machine Learning đều theo quy trình thu mẫu – huấn luyện – thử nghiệm."
+                },
+                {
+                    "q": "Vì sao cần xác định các nhóm dữ liệu trước khi bắt đầu dự án?",
+                    "correct": "Để biết cần thu những mẫu nào và gắn nhãn ra sao",
+                    "wrong": ["Để chọn trước đáp án cho mọi mẫu mới", "Để kết quả thử nghiệm luôn đạt 100%", "Để có thể bỏ qua bước thu thập dữ liệu"],
+                    "explain": "Biết trước các nhóm thì mới biết thu mẫu gì cho từng nhóm."
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Dự án nhận biết hình ảnh và dữ liệu tốt",
+            "content": "Trong dự án nhận biết hình ảnh (Image Project), dữ liệu mẫu là các bức ảnh của những đối tượng cần nhận biết.\n\nMô hình học tốt hay không phụ thuộc nhiều vào dữ liệu:\n• Gắn đúng nhãn: ảnh quả táo phải ở nhóm \"Táo\". Nếu ảnh con mèo bị đặt nhầm vào nhóm \"Chó\", mô hình học từ ví dụ sai và có thể nhận biết nhầm.\n• Đa dạng: chụp đồ vật từ nhiều góc nhìn để mô hình nhận ra nó ở những góc khác nhau. 50 ảnh đa dạng hữu ích hơn 50 ảnh gần giống hệt nhau.\n• Cân bằng: số mẫu giữa các nhóm nên tương đương, để mô hình có cơ hội học đầy đủ đặc điểm của cả hai nhóm.\n• Tránh \"mẹo\" sai: nếu bút chì luôn chụp trên bàn đỏ còn thước kẻ trên bàn xanh, mô hình có thể dựa vào màu bàn thay vì đặc điểm đồ vật. Nên chụp các đồ vật trên cùng nhiều kiểu nền.",
+            "questions": [
+                {
+                    "q": "Trong dự án nhận biết hình ảnh, dữ liệu mẫu có thể là gì?",
+                    "correct": "Các bức ảnh của những đối tượng cần nhận biết",
+                    "wrong": ["Tên các thư mục lưu bài tập", "Tên của phần mềm trình chiếu", "Màu nền của trang web"],
+                    "explain": "Dự án hình ảnh học từ ảnh của các đối tượng."
+                },
+                {
+                    "q": "Tại sao cần gắn đúng nhãn cho ảnh quả táo và quả cam?",
+                    "correct": "Để mô hình học đúng mối liên hệ giữa hình ảnh và nhóm tương ứng",
+                    "wrong": ["Để ảnh được chụp nhanh hơn", "Để mọi ảnh có cùng kích thước", "Để camera tự thay đổi độ sáng"],
+                    "explain": "Nhãn cho mô hình biết ảnh nào thuộc nhóm nào."
+                },
+                {
+                    "q": "Vì sao nên thu ảnh một đồ vật từ nhiều góc nhìn?",
+                    "correct": "Để mô hình có thể nhận biết đồ vật ở những góc nhìn khác nhau",
+                    "wrong": ["Để giảm số nhóm mà mô hình cần nhận biết", "Để mô hình chỉ ghi nhớ một mặt của đồ vật", "Để không cần phân loại ảnh vào các nhóm"],
+                    "explain": "Nhiều góc nhìn giúp mô hình nhận ra đồ vật dù đặt thế nào."
+                },
+                {
+                    "q": "Nhóm A có 50 ảnh rõ nét, đa dạng; nhóm B có 50 ảnh giống nhau gần như hoàn toàn. Vì sao dữ liệu nhóm A thường hữu ích hơn?",
+                    "correct": "Mô hình được học từ nhiều ví dụ khác nhau",
+                    "wrong": ["Nhóm A có thể bỏ qua bước thử nghiệm", "Nhóm A có nhiều ảnh hơn nhóm B", "Mô hình không cần học đặc điểm của đối tượng"],
+                    "explain": "Hai nhóm cùng 50 ảnh, nhưng ảnh đa dạng dạy mô hình được nhiều hơn.",
+                    "hint": "Hai nhóm có số ảnh bằng nhau."
+                },
+                {
+                    "q": "Vì sao nên có số lượng mẫu tương đối cân bằng giữa hai nhóm?",
+                    "correct": "Để mô hình có cơ hội học đầy đủ đặc điểm của cả hai nhóm",
+                    "wrong": ["Để mô hình chỉ dự đoán nhóm có ít mẫu", "Để mỗi nhóm chỉ cần một ảnh duy nhất", "Để mọi mẫu đều có chung một nhãn"],
+                    "explain": "Nhóm quá ít mẫu thì mô hình học không đủ về nhóm đó."
+                },
+                {
+                    "q": "Nếu một ảnh con mèo được đặt nhầm vào nhóm \"Chó\", điều gì có thể xảy ra?",
+                    "correct": "Mô hình học từ ví dụ sai và có thể nhận biết nhầm",
+                    "wrong": ["Mô hình chuyển ảnh thành âm thanh", "Mô hình tự động biết chắc nhãn đúng", "Mô hình chỉ thay đổi tên nhóm mà không ảnh hưởng việc học"],
+                    "explain": "Mô hình tin vào nhãn; nhãn sai thì học sai."
+                },
+                {
+                    "q": "Hai nhóm \"Bút chì\" và \"Thước kẻ\": bút chụp trên bàn đỏ, thước trên bàn xanh. Vì sao cách thu mẫu này có thể gây lỗi?",
+                    "correct": "Mô hình có thể dựa vào màu bàn thay vì đặc điểm đồ vật",
+                    "wrong": ["Mô hình không thể học dữ liệu có màu sắc", "Mỗi đồ vật chỉ có thể xuất hiện trên một mặt bàn", "Đồ vật có màu nền khác nhau không thể được gắn nhãn"],
+                    "explain": "Màu bàn khác hẳn nhau là \"mẹo\" dễ nhất để mô hình phân biệt, nên nó có thể học nhầm theo màu bàn.",
+                    "hint": "Điều gì khác nhau rõ nhất giữa hai nhóm ảnh?"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Dự án âm thanh và tư thế",
+            "content": "Dự án âm thanh (Audio Project): để thu trực tiếp mẫu âm thanh trên máy tính, con cần micro (micrô).\n• Nên thu thêm mẫu tiếng ồn nền hoặc âm thanh khác, để mô hình phân biệt âm thanh mục tiêu (ví dụ tiếng vỗ tay) với âm thanh xung quanh.\n• Mô hình chỉ thu mẫu trong phòng yên tĩnh có thể nhận biết sai ở sân trường, vì tiếng ồn ở đó khác với điều kiện thu mẫu ban đầu.\n\nDự án tư thế (Pose Project): dùng để nhận biết tư thế như đứng, ngồi, giơ tay, dang tay.\n• Mô hình học chủ yếu từ vị trí và cách sắp xếp các bộ phận cơ thể.\n• Nên thu mẫu cùng một tư thế ở nhiều khoảng cách phù hợp, để mô hình nhận biết được khi vị trí người thay đổi.",
+            "questions": [
+                {
+                    "q": "Để thu trực tiếp mẫu âm thanh trên máy tính, con cần thiết bị nào?",
+                    "correct": "Micro (micrô)",
+                    "wrong": ["Chuột", "Máy in", "Màn hình"],
+                    "explain": "Micro là thiết bị thu âm thanh."
+                },
+                {
+                    "q": "Loại dự án nào phù hợp để nhận biết tư thế đứng và ngồi?",
+                    "correct": "Pose Project (Dự án tư thế)",
+                    "wrong": ["Image Project (Dự án hình ảnh đồ vật)", "Audio Project (Dự án âm thanh)", "Dự án soạn thảo văn bản"],
+                    "explain": "Pose nghĩa là tư thế."
+                },
+                {
+                    "q": "Mô hình nhận biết tiếng vỗ tay được huấn luyện trong phòng yên tĩnh. Vì sao có thể nhận biết sai ở sân trường?",
+                    "correct": "Tiếng ồn ở sân trường khác với điều kiện thu mẫu ban đầu",
+                    "wrong": ["Mô hình âm thanh chỉ hoạt động vào buổi sáng", "Âm thanh ngoài trời không thể thu bằng micro", "Mô hình cần chuyển thành dự án tư thế mới nghe được"],
+                    "explain": "Mô hình chưa từng gặp tiếng ồn sân trường khi học."
+                },
+                {
+                    "q": "Tại sao dự án âm thanh nên có mẫu tiếng ồn nền hoặc âm thanh khác?",
+                    "correct": "Để giúp mô hình phân biệt âm thanh mục tiêu với âm thanh xung quanh",
+                    "wrong": ["Để mô hình không cần mẫu tiếng vỗ tay", "Để micro ghi được hình ảnh rõ hơn", "Để mọi tiếng động đều được nhận là âm thanh mục tiêu"],
+                    "explain": "Có nhóm tiếng ồn nền thì mô hình không nhầm mọi tiếng động là tiếng vỗ tay."
+                },
+                {
+                    "q": "Trong dự án tư thế, vì sao nên thu mẫu cùng một tư thế ở nhiều khoảng cách phù hợp?",
+                    "correct": "Để mô hình học cách nhận biết tư thế khi vị trí người thay đổi",
+                    "wrong": ["Để không cần kiểm tra bằng tư thế mới", "Để mô hình chỉ nhận biết người đứng gần camera", "Để tất cả ảnh có cùng số người"],
+                    "explain": "Người có thể đứng gần hay xa camera; mô hình cần gặp đủ các trường hợp."
+                },
+                {
+                    "q": "Một bạn dùng Teachable Machine để phân biệt tư thế giơ tay và dang tay. Mô hình cần học chủ yếu từ đặc điểm nào?",
+                    "correct": "Vị trí và cách sắp xếp các bộ phận cơ thể",
+                    "wrong": ["Âm lượng của giọng nói", "Màu sắc của tiêu đề dự án", "Tên của người đang thực hiện tư thế"],
+                    "explain": "Tư thế khác nhau ở vị trí tay, chân, thân người."
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Kiểm tra, cải thiện và dùng AI có trách nhiệm",
+            "content": "Mô hình học xong cần được kiểm tra bằng mẫu mới, không chỉ bằng ảnh đã dùng để huấn luyện, vì ta cần biết mô hình có nhận biết được các ảnh mới hay không.\n\nKhi mô hình sai:\n• Một lần sai không có nghĩa là mô hình hỏng. Mô hình có thể mắc lỗi; cần tìm nguyên nhân và kiểm tra thêm.\n• Nguyên nhân thường do dữ liệu, ví dụ chỉ chụp bút chì ở nơi sáng mạnh nên khi trời tối mô hình khó nhận biết: dữ liệu chưa có đủ ví dụ trong điều kiện ánh sáng yếu.\n• Bổ sung mẫu mới rồi huấn luyện lại, để mô hình học từ dữ liệu vừa bổ sung.\n\nDùng AI có trách nhiệm:\n• Chỉ thu dữ liệu cần cho nhiệm vụ. Dự án nhận biết đồ vật không cần ảnh khuôn mặt các bạn, vì vừa không cần vừa có thể ảnh hưởng quyền riêng tư.\n• Khi tổng kết dự án, trình bày cả kết quả đúng và lỗi gặp phải, để đánh giá điểm mạnh, hạn chế và đề xuất cách cải thiện.",
+            "questions": [
+                {
+                    "q": "Một nhóm chỉ chụp ảnh bút chì ở nơi có ánh sáng mạnh. Vì sao mô hình có thể gặp khó khăn khi trời tối?",
+                    "correct": "Dữ liệu huấn luyện chưa có đủ ví dụ trong điều kiện ánh sáng yếu",
+                    "wrong": ["Bút chì tự thay đổi tên khi ánh sáng yếu", "Mô hình đã có quá nhiều nhóm dữ liệu", "Việc đặt tên dự án làm thay đổi ảnh thử nghiệm"],
+                    "explain": "Mô hình chỉ học được những gì có trong dữ liệu."
+                },
+                {
+                    "q": "Tại sao không nên chỉ kiểm tra mô hình bằng những ảnh đã dùng để huấn luyện?",
+                    "correct": "Vì cần biết mô hình có nhận biết được các ảnh mới hay không",
+                    "wrong": ["Vì mỗi ảnh chỉ có thể dùng một lần trên máy tính", "Vì ảnh mới luôn có nhãn chính xác", "Vì ảnh cũ không thể mở lại trên máy tính"],
+                    "explain": "Ảnh cũ mô hình đã \"thấy\" rồi; ảnh mới mới cho biết nó học thật hay chưa."
+                },
+                {
+                    "q": "Vì sao cần huấn luyện lại sau khi bổ sung các mẫu mới?",
+                    "correct": "Để mô hình có thể học từ dữ liệu vừa được bổ sung",
+                    "wrong": ["Để xóa toàn bộ mẫu mới khỏi dự án", "Để kết quả thử nghiệm cũ trở thành dữ liệu mới tự động", "Để đổi loại dự án từ ảnh sang âm thanh"],
+                    "explain": "Mẫu mới chỉ có tác dụng sau khi bấm Train Model lại."
+                },
+                {
+                    "q": "Mô hình nhận biết hình ảnh dự đoán sai một lần. Kết luận nào hợp lí?",
+                    "correct": "Mô hình có thể mắc lỗi; cần tìm nguyên nhân và kiểm tra thêm",
+                    "wrong": ["Mọi mẫu huấn luyện chắc chắn đều sai", "Mô hình không thể cải thiện được nữa", "Mô hình sẽ luôn sai với mọi hình ảnh"],
+                    "explain": "Một lần sai chưa đủ để kết luận; hãy tìm nguyên nhân rồi cải thiện."
+                },
+                {
+                    "q": "Vì sao trong dự án nhận biết đồ vật, con không cần thu ảnh khuôn mặt của các bạn?",
+                    "correct": "Vì ảnh khuôn mặt không cần cho nhiệm vụ và có thể ảnh hưởng quyền riêng tư",
+                    "wrong": ["Vì mọi dự án bắt buộc phải dùng dữ liệu âm thanh", "Vì ảnh khuôn mặt luôn làm hỏng camera", "Vì Teachable Machine chỉ nhận ảnh màu đen trắng"],
+                    "explain": "Chỉ thu dữ liệu cần thiết và tôn trọng quyền riêng tư của người khác."
+                },
+                {
+                    "q": "Khi tổng kết dự án, vì sao nên trình bày cả kết quả đúng và lỗi mô hình gặp phải?",
+                    "correct": "Để đánh giá điểm mạnh, hạn chế và đề xuất cách cải thiện",
+                    "wrong": ["Để chứng minh mô hình không thể sử dụng được", "Để không cần trình bày cách huấn luyện", "Để thay thế toàn bộ phần mô tả dữ liệu"],
+                    "explain": "Biết cả đúng và sai thì mới biết cần cải thiện gì."
+                }
+            ]
+        }
+    ]
+}
