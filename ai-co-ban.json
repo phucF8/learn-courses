@@ -1,0 +1,245 @@
+{
+    "id": "ai-co-ban",
+    "title": "AI cơ bản",
+    "cards": [
+        {
+            "id": 1,
+            "front": "Trí tuệ nhân tạo (AI) là gì?",
+            "back": "Lĩnh vực làm cho máy tính thực hiện những việc thường cần trí thông minh của con người: hiểu ngôn ngữ, nhận diện hình ảnh, ra quyết định...",
+            "example": "Trợ lý ảo trả lời câu hỏi bằng giọng nói là một ứng dụng AI."
+        },
+        {
+            "id": 2,
+            "front": "Machine Learning (học máy) là gì?",
+            "back": "Một nhánh của AI: máy tự rút ra quy luật từ dữ liệu thay vì được lập trình từng quy tắc.",
+            "example": "Bộ lọc thư rác học từ hàng nghìn email đã được đánh dấu là rác hoặc không."
+        },
+        {
+            "id": 3,
+            "front": "Deep Learning (học sâu) là gì?",
+            "back": "Một nhánh của Machine Learning dùng mạng nơ-ron nhiều lớp để học từ lượng dữ liệu lớn.",
+            "example": "Nhận diện khuôn mặt trong ảnh thường dùng học sâu."
+        },
+        {
+            "id": 4,
+            "front": "Mạng nơ-ron nhân tạo là gì?",
+            "back": "Mô hình gồm nhiều \"nơ-ron\" xếp thành lớp; mỗi nơ-ron nhận số liệu, nhân với trọng số rồi truyền sang lớp tiếp theo.",
+            "example": "Lớp đầu nhận điểm ảnh, lớp cuối cho ra kết luận \"đây là con mèo\"."
+        },
+        {
+            "id": 5,
+            "front": "Học có giám sát (supervised learning)",
+            "back": "Học từ dữ liệu đã có sẵn đáp án (nhãn).",
+            "example": "Cho máy xem 10.000 ảnh đã ghi \"chó\" hoặc \"mèo\" để nó học phân loại."
+        },
+        {
+            "id": 6,
+            "front": "Học không giám sát (unsupervised learning)",
+            "back": "Học từ dữ liệu không có nhãn; máy tự tìm nhóm hoặc cấu trúc ẩn.",
+            "example": "Chia khách hàng thành các nhóm có thói quen mua sắm giống nhau."
+        },
+        {
+            "id": 7,
+            "front": "Học tăng cường (reinforcement learning)",
+            "back": "Máy học bằng cách thử hành động, nhận thưởng hoặc phạt, và dần chọn cách làm được thưởng nhiều nhất.",
+            "example": "AI chơi cờ tự đấu hàng triệu ván để tìm nước đi tốt."
+        },
+        {
+            "id": 8,
+            "front": "Dữ liệu huấn luyện (training data)",
+            "back": "Tập dữ liệu dùng để mô hình học. Chất lượng dữ liệu quyết định phần lớn chất lượng mô hình.",
+            "example": "Dữ liệu sai hoặc thiên lệch sẽ cho ra mô hình sai hoặc thiên lệch."
+        },
+        {
+            "id": 9,
+            "front": "Mô hình (model) trong AI là gì?",
+            "back": "Kết quả sau khi huấn luyện: một hàm số với rất nhiều tham số, nhận đầu vào và đưa ra dự đoán.",
+            "example": "Mô hình dự báo giá nhà nhận diện tích, vị trí và trả ra giá dự đoán."
+        },
+        {
+            "id": 10,
+            "front": "Tham số (parameter) của mô hình",
+            "back": "Các con số bên trong mô hình được điều chỉnh trong quá trình huấn luyện (ví dụ trọng số của nơ-ron).",
+            "example": "Các mô hình ngôn ngữ lớn có hàng tỉ tham số."
+        },
+        {
+            "id": 11,
+            "front": "Overfitting (quá khớp)",
+            "back": "Mô hình học thuộc lòng dữ liệu huấn luyện, nên làm tốt trên dữ liệu cũ nhưng kém trên dữ liệu mới.",
+            "example": "Như học sinh thuộc lòng đáp án đề cũ nhưng không làm được đề mới."
+        },
+        {
+            "id": 12,
+            "front": "LLM là gì?",
+            "back": "Large Language Model – mô hình ngôn ngữ lớn, được huấn luyện trên lượng văn bản khổng lồ để hiểu và tạo ra văn bản.",
+            "example": "Claude, GPT, Gemini là các LLM."
+        },
+        {
+            "id": 13,
+            "front": "Token là gì?",
+            "back": "Đơn vị nhỏ mà LLM xử lý văn bản: có thể là một từ, một phần của từ hoặc dấu câu.",
+            "example": "Giới hạn độ dài và chi phí của LLM thường được tính theo token."
+        },
+        {
+            "id": 14,
+            "front": "Prompt là gì?",
+            "back": "Nội dung (câu hỏi, yêu cầu, ngữ cảnh) mà người dùng đưa vào để mô hình AI trả lời.",
+            "example": "\"Soạn 10 câu hỏi trắc nghiệm về AI cho người mới\" là một prompt."
+        },
+        {
+            "id": 15,
+            "front": "Hallucination (ảo giác) của AI",
+            "back": "Khi mô hình tạo ra thông tin nghe hợp lý nhưng sai hoặc bịa đặt.",
+            "example": "AI trích dẫn một cuốn sách không hề tồn tại."
+        },
+        {
+            "id": 16,
+            "front": "Context window (cửa sổ ngữ cảnh)",
+            "back": "Lượng văn bản tối đa (tính bằng token) mà LLM xem được cùng lúc trong một lần trả lời.",
+            "example": "Tài liệu dài hơn cửa sổ ngữ cảnh phải được cắt nhỏ hoặc tóm tắt."
+        },
+        {
+            "id": 17,
+            "front": "Generative AI (AI tạo sinh)",
+            "back": "AI tạo ra nội dung mới: văn bản, hình ảnh, âm thanh, mã nguồn...",
+            "example": "Tạo ảnh minh họa từ một câu mô tả là AI tạo sinh."
+        },
+        {
+            "id": 18,
+            "front": "Fine-tuning (tinh chỉnh)",
+            "back": "Huấn luyện thêm một mô hình có sẵn trên dữ liệu riêng để nó giỏi hơn ở một việc cụ thể.",
+            "example": "Tinh chỉnh mô hình bằng hồ sơ chăm sóc khách hàng của công ty."
+        },
+        {
+            "id": 19,
+            "front": "RAG là gì?",
+            "back": "Retrieval-Augmented Generation: trước khi trả lời, AI tìm tài liệu liên quan rồi dựa vào đó để trả lời, giúp chính xác và cập nhật hơn.",
+            "example": "Chatbot tra cứu sổ tay nội quy công ty rồi mới trả lời nhân viên."
+        },
+        {
+            "id": 20,
+            "front": "Bias (thiên lệch) trong AI",
+            "back": "Khi mô hình đối xử không công bằng hoặc sai lệch vì dữ liệu huấn luyện bị lệch.",
+            "example": "Mô hình tuyển dụng học từ dữ liệu cũ có thể ưu tiên một giới tính."
+        }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "AI, Machine Learning và Deep Learning",
+            "content": "Trí tuệ nhân tạo (AI) là lĩnh vực làm cho máy tính thực hiện những việc thường cần trí thông minh của con người: hiểu ngôn ngữ, nhận diện hình ảnh, ra quyết định.\n\nTrước đây, muốn máy làm một việc, lập trình viên phải viết từng quy tắc. Ví dụ để lọc thư rác: \"nếu tiêu đề có chữ 'trúng thưởng' thì là rác\". Cách này nhanh chóng thất bại vì có quá nhiều trường hợp.\n\nMachine Learning (học máy) đổi cách tiếp cận: thay vì viết quy tắc, ta đưa cho máy thật nhiều ví dụ và để máy tự rút ra quy luật. Kết quả của quá trình học gọi là mô hình (model).\n\nCó ba cách học chính:\n• Học có giám sát: dữ liệu có sẵn đáp án (nhãn). Ví dụ 10.000 ảnh đã ghi \"chó\" hoặc \"mèo\".\n• Học không giám sát: dữ liệu không có nhãn, máy tự tìm các nhóm giống nhau. Ví dụ chia khách hàng theo thói quen mua sắm.\n• Học tăng cường: máy thử hành động, nhận thưởng hoặc phạt, rồi dần chọn cách được thưởng nhiều nhất. Ví dụ AI tự chơi cờ hàng triệu ván.\n\nDeep Learning (học sâu) là một nhánh của Machine Learning, dùng mạng nơ-ron nhiều lớp. Nó đặc biệt giỏi với dữ liệu phức tạp như hình ảnh, âm thanh và văn bản, nhưng cần rất nhiều dữ liệu và sức tính toán.\n\nQuan hệ giữa ba khái niệm: Deep Learning nằm trong Machine Learning, và Machine Learning nằm trong AI.\n\nMột lỗi thường gặp là overfitting (quá khớp): mô hình học thuộc lòng dữ liệu huấn luyện, làm tốt trên dữ liệu cũ nhưng kém trên dữ liệu mới, giống học sinh thuộc đáp án đề cũ mà không làm được đề mới.",
+            "questions": [
+                {
+                    "q": "Quan hệ đúng giữa AI, Machine Learning và Deep Learning là gì?",
+                    "correct": "Deep Learning ⊂ Machine Learning ⊂ AI",
+                    "wrong": [
+                        "AI ⊂ Machine Learning ⊂ Deep Learning",
+                        "Machine Learning ⊂ Deep Learning ⊂ AI",
+                        "Ba lĩnh vực hoàn toàn tách biệt"
+                    ],
+                    "explain": "Deep Learning là một nhánh của Machine Learning, và Machine Learning là một nhánh của AI.",
+                    "hint": "Cái nào rộng nhất?"
+                },
+                {
+                    "q": "Điểm khác biệt chính của Machine Learning so với lập trình truyền thống là gì?",
+                    "correct": "Máy tự rút ra quy luật từ dữ liệu",
+                    "wrong": [
+                        "Máy chạy nhanh hơn",
+                        "Không cần dữ liệu",
+                        "Lập trình viên viết nhiều quy tắc hơn"
+                    ],
+                    "explain": "Thay vì viết từng quy tắc, ta cho máy xem nhiều ví dụ để nó tự học quy luật."
+                },
+                {
+                    "q": "Cho máy xem 10.000 ảnh đã ghi sẵn \"chó\" hoặc \"mèo\" để học phân loại là kiểu học nào?",
+                    "correct": "Học có giám sát",
+                    "wrong": [
+                        "Học không giám sát",
+                        "Học tăng cường",
+                        "Không phải Machine Learning"
+                    ],
+                    "explain": "Dữ liệu có sẵn đáp án (nhãn) nên đây là học có giám sát.",
+                    "hint": "Dữ liệu đã có đáp án hay chưa?"
+                },
+                {
+                    "q": "AI tự chơi cờ hàng triệu ván, thắng thì được thưởng, thua thì bị phạt. Đây là kiểu học nào?",
+                    "correct": "Học tăng cường",
+                    "wrong": [
+                        "Học có giám sát",
+                        "Học không giám sát",
+                        "Overfitting"
+                    ],
+                    "explain": "Học tăng cường dựa trên thưởng/phạt sau mỗi hành động."
+                },
+                {
+                    "q": "Mô hình đạt 99% trên dữ liệu huấn luyện nhưng chỉ 60% trên dữ liệu mới. Hiện tượng này gọi là gì?",
+                    "correct": "Overfitting (quá khớp)",
+                    "wrong": [
+                        "Hallucination (ảo giác)",
+                        "Fine-tuning (tinh chỉnh)",
+                        "Học tăng cường"
+                    ],
+                    "explain": "Mô hình đã học thuộc lòng dữ liệu cũ thay vì học quy luật chung, nên kém trên dữ liệu mới."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "LLM và Prompt",
+            "content": "LLM (Large Language Model – mô hình ngôn ngữ lớn) là mô hình học sâu được huấn luyện trên lượng văn bản khổng lồ. Về cơ bản, LLM học cách đoán phần chữ tiếp theo của một đoạn văn. Nhờ học từ rất nhiều văn bản, nó có thể trả lời câu hỏi, tóm tắt, dịch, viết mã... Claude, GPT và Gemini là các LLM.\n\nLLM không đọc văn bản theo từng chữ cái mà theo token. Một token có thể là một từ, một phần của từ hoặc một dấu câu. Giới hạn độ dài và chi phí sử dụng LLM thường được tính theo token.\n\nContext window (cửa sổ ngữ cảnh) là lượng token tối đa mà LLM xem được cùng lúc, gồm cả câu hỏi của bạn và câu trả lời. Tài liệu dài hơn cửa sổ ngữ cảnh phải được cắt nhỏ hoặc tóm tắt.\n\nPrompt là nội dung bạn đưa cho mô hình: câu hỏi, yêu cầu, ngữ cảnh, ví dụ. Prompt càng rõ thì câu trả lời càng tốt. Một prompt tốt thường nói rõ:\n• Bạn muốn gì (nhiệm vụ)\n• Cho ai, để làm gì (bối cảnh)\n• Kết quả trông như thế nào (định dạng, độ dài)\n\nLLM có thể bị hallucination (ảo giác): tạo ra thông tin nghe rất hợp lý nhưng sai hoặc bịa đặt, ví dụ trích dẫn một cuốn sách không tồn tại. Vì vậy với thông tin quan trọng, hãy luôn kiểm tra lại nguồn.\n\nMột cách giảm ảo giác là RAG (Retrieval-Augmented Generation): trước khi trả lời, hệ thống tìm tài liệu liên quan rồi đưa vào prompt để mô hình trả lời dựa trên tài liệu đó.",
+            "questions": [
+                {
+                    "q": "Về cơ bản, LLM được huấn luyện để làm việc gì?",
+                    "correct": "Đoán phần chữ (token) tiếp theo của văn bản",
+                    "wrong": [
+                        "Tra cứu câu trả lời trong cơ sở dữ liệu có sẵn",
+                        "Phân loại ảnh chó và mèo",
+                        "Chạy các quy tắc do lập trình viên viết"
+                    ],
+                    "explain": "LLM học dự đoán token tiếp theo; từ khả năng đó mà nó trả lời, tóm tắt, dịch được."
+                },
+                {
+                    "q": "Token là gì?",
+                    "correct": "Đơn vị nhỏ LLM dùng để xử lý văn bản (từ, phần của từ, dấu câu)",
+                    "wrong": [
+                        "Mật khẩu để dùng AI",
+                        "Một câu hoàn chỉnh",
+                        "Một tham số của mô hình"
+                    ],
+                    "explain": "Văn bản được chia thành token; độ dài và chi phí thường tính theo token."
+                },
+                {
+                    "q": "Bạn dán một tài liệu rất dài và mô hình báo quá giới hạn. Giới hạn đó là gì?",
+                    "correct": "Context window (cửa sổ ngữ cảnh)",
+                    "wrong": [
+                        "Overfitting",
+                        "Số tham số của mô hình",
+                        "Tốc độ mạng"
+                    ],
+                    "explain": "Context window là lượng token tối đa mô hình xem được cùng lúc.",
+                    "hint": "Mô hình \"nhìn\" được bao nhiêu chữ cùng lúc?"
+                },
+                {
+                    "q": "AI trích dẫn một cuốn sách không hề tồn tại. Hiện tượng này gọi là gì?",
+                    "correct": "Hallucination (ảo giác)",
+                    "wrong": [
+                        "Bias (thiên lệch)",
+                        "Overfitting (quá khớp)",
+                        "Fine-tuning (tinh chỉnh)"
+                    ],
+                    "explain": "Ảo giác là khi mô hình tạo thông tin nghe hợp lý nhưng sai hoặc bịa."
+                },
+                {
+                    "q": "Cách nào giúp chatbot trả lời đúng theo nội quy riêng của công ty?",
+                    "correct": "RAG: tìm đoạn nội quy liên quan rồi đưa vào prompt",
+                    "wrong": [
+                        "Hỏi lại nhiều lần đến khi đúng",
+                        "Viết prompt ngắn hơn",
+                        "Tăng nhiệt độ máy chủ"
+                    ],
+                    "explain": "RAG cung cấp tài liệu liên quan để mô hình trả lời dựa trên đó, giảm ảo giác."
+                }
+            ]
+        }
+    ]
+}
