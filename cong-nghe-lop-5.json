@@ -1,0 +1,234 @@
+{
+    "id": "cong-nghe-lop-5",
+    "title": "Công nghệ lớp 5 (HK1)",
+    "cards": [
+        { "id": 1, "front": "Năng lượng tái tạo là gì?", "back": "Nguồn năng lượng có sẵn trong tự nhiên và được bổ sung liên tục.", "example": "Mặt Trời, gió, nước, thủy triều, địa nhiệt, sinh khối." },
+        { "id": 2, "front": "Năng lượng không tái tạo là gì?", "back": "Nguồn năng lượng có trữ lượng hữu hạn, không được bổ sung kịp tốc độ con người khai thác.", "example": "Than đá, dầu mỏ, khí ga tự nhiên, hạt nhân." },
+        { "id": 3, "front": "Nhiên liệu hóa thạch", "back": "Than đá, dầu mỏ, khí ga tự nhiên: hình thành từ xác sinh vật qua hàng triệu năm.", "example": "Than đá là nhiên liệu hóa thạch; gió thì không." },
+        { "id": 4, "front": "Tấm pin Mặt Trời", "back": "Thiết bị chuyển ánh sáng Mặt Trời (quang năng) thành điện năng.", "example": "Ngày nhiều mây, ít ánh sáng nên pin tạo ít điện hơn." },
+        { "id": 5, "front": "Tua-bin gió", "back": "Gió làm cánh quạt quay → chuyển động quay làm máy phát điện tạo ra điện năng.", "example": "Gió mạnh hôm nay thì tua-bin tạo nhiều điện hơn hôm gió yếu." },
+        { "id": 6, "front": "Thủy điện", "back": "Khai thác năng lượng của nước chảy hoặc nước từ trên cao đổ xuống để làm quay tua-bin phát điện.", "example": "Đập thủy điện có thể làm thay đổi dòng chảy và nơi sống của sinh vật." },
+        { "id": 7, "front": "Năng lượng thủy triều", "back": "Khai thác sự lên xuống hoặc dòng chảy do thủy triều ở biển.", "example": "Khác thủy điện: thủy điện dùng nước sông, thủy triều dùng nước biển." },
+        { "id": 8, "front": "Năng lượng sinh khối", "back": "Năng lượng từ vật liệu có nguồn gốc sinh vật.", "example": "Rơm rạ, chất thải hữu cơ. Cần trồng lại cây và quản lí nguồn nguyên liệu." },
+        { "id": 9, "front": "Năng lượng địa nhiệt", "back": "Năng lượng từ nhiệt bên trong Trái Đất.", "example": "Chỉ một số nơi có điều kiện địa chất phù hợp để xây nhà máy địa nhiệt." },
+        { "id": 10, "front": "Điện hạt nhân", "back": "Dùng nhiên liệu uranium. Phát thải ít CO₂ nhưng vẫn là năng lượng không tái tạo vì uranium có trữ lượng hữu hạn.", "example": "Hạn chế: chất thải phóng xạ, chi phí rất cao, nguy cơ sự cố." },
+        { "id": 11, "front": "Hiệu ứng nhà kính", "back": "Đốt nhiên liệu hóa thạch giải phóng CO₂, làm tăng hiệu ứng nhà kính và làm Trái Đất nóng lên.", "example": "Đốt nhiều than đá góp phần gây biến đổi khí hậu." },
+        { "id": 12, "front": "Bộ lưu trữ điện (ắc quy, pin lưu trữ)", "back": "Lưu điện để dùng khi tấm pin tạo ra ít hoặc không tạo ra điện.", "example": "Dùng điện đã lưu vào ban đêm." },
+        { "id": 13, "front": "Tiết kiệm điện", "back": "Giảm điện tiêu thụ giúp giảm nhiên liệu và khí thải khi sản xuất điện.", "example": "Tắt đèn khi ra khỏi phòng; không bật đèn khi đủ ánh sáng tự nhiên." }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Năng lượng tái tạo và không tái tạo",
+            "content": "Năng lượng tái tạo là nguồn năng lượng có sẵn trong tự nhiên và được bổ sung liên tục mỗi ngày: Mặt Trời, gió, nước, thủy triều, địa nhiệt, sinh khối.\n\nNăng lượng không tái tạo có trữ lượng hữu hạn, không được bổ sung kịp với tốc độ con người khai thác: than đá, dầu mỏ, khí ga tự nhiên, hạt nhân.\n\nThan đá, dầu mỏ, khí ga tự nhiên là nhiên liệu hóa thạch. Chúng được hình thành từ xác sinh vật qua thời gian rất dài, thường hàng triệu năm.\n\nLưu ý:\n• Khí ga tự nhiên thải ít CO₂ hơn than nhưng vẫn là nhiên liệu hóa thạch và vẫn phát thải CO₂.\n• Điện hạt nhân phát thải ít CO₂ khi phát điện, nhưng nhiên liệu uranium có trữ lượng hữu hạn nên vẫn là năng lượng không tái tạo.\n\nDùng quá nhiều nhiên liệu hóa thạch có thể gây ô nhiễm không khí, thải khí nhà kính làm Trái Đất nóng lên, làm cạn kiệt tài nguyên và ảnh hưởng xấu đến sức khỏe con người.",
+            "questions": [
+                {
+                    "q": "Nguồn năng lượng tái tạo là nguồn năng lượng như thế nào?",
+                    "correct": "Có sẵn trong tự nhiên và tự sinh ra liên tục mỗi ngày",
+                    "wrong": ["Chỉ được tìm thấy dưới lòng đất", "Chỉ có thể sử dụng một lần", "Được hình thành chủ yếu sau hàng triệu năm"],
+                    "explain": "\"Tái tạo\" nghĩa là được bổ sung lại liên tục trong tự nhiên."
+                },
+                {
+                    "q": "Nhóm nào gồm toàn các nguồn năng lượng không tái tạo?",
+                    "correct": "Than đá, dầu mỏ, khí ga tự nhiên",
+                    "wrong": ["Gió, nước, dầu mỏ", "Mặt Trời, than đá, sinh khối", "Địa nhiệt, gió, thủy triều"],
+                    "explain": "Than đá, dầu mỏ, khí ga đều là nhiên liệu hóa thạch, không tái tạo.",
+                    "hint": "Các nhóm khác đều lẫn ít nhất một nguồn tái tạo."
+                },
+                {
+                    "q": "Trong các nguồn năng lượng sau, nguồn năng lượng nào là nhiên liệu hóa thạch?",
+                    "correct": "Than đá",
+                    "wrong": ["Sinh khối từ rơm rạ", "Năng lượng gió", "Năng lượng thủy triều"],
+                    "explain": "Nhiên liệu hóa thạch gồm than đá, dầu mỏ, khí ga tự nhiên."
+                },
+                {
+                    "q": "Vì sao than đá được xếp vào nhóm năng lượng không tái tạo?",
+                    "correct": "Than hình thành rất lâu, không được bổ sung kịp tốc độ khai thác",
+                    "wrong": ["Than chỉ được dùng để sản xuất điện", "Than có thể dự trữ trong kho", "Than được tìm thấy ở nhiều nơi"],
+                    "explain": "Than cần hàng triệu năm để hình thành, con người dùng nhanh hơn nhiều."
+                },
+                {
+                    "q": "Điện hạt nhân phát thải ít CO₂ trong quá trình phát điện. Vì sao vẫn được xếp vào nhóm không tái tạo?",
+                    "correct": "Nhiên liệu uranium có trữ lượng hữu hạn",
+                    "wrong": ["Vì nhà máy điện hạt nhân sử dụng nước làm mát", "Vì điện hạt nhân không sử dụng ánh sáng Mặt Trời", "Vì nhà máy cần có hệ thống an toàn"],
+                    "explain": "Tái tạo hay không là do nhiên liệu có được bổ sung hay không, không phải do lượng CO₂ thải ra."
+                },
+                {
+                    "q": "Khí ga tự nhiên thường tạo ra ít CO₂ hơn than khi đốt để tạo cùng lượng nhiệt. Nhận xét nào đúng?",
+                    "correct": "Khí ga vẫn là nhiên liệu hóa thạch và vẫn phát thải CO₂",
+                    "wrong": ["Khí ga vì thế trở thành năng lượng tái tạo", "Khí ga không còn gây tác động đến khí hậu", "Khí ga có thể được bổ sung nhanh như gió"],
+                    "explain": "Ít CO₂ hơn không có nghĩa là không thải CO₂, và khí ga vẫn không tái tạo."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Năng lượng Mặt Trời và năng lượng gió",
+            "content": "Tấm pin Mặt Trời tiếp nhận ánh sáng Mặt Trời và chuyển quang năng thành điện năng. Bình nước nóng dùng ánh nắng thì khác: nó chủ yếu tạo nhiệt để làm nóng nước.\n\nTua-bin gió: gió tác động vào cánh quạt làm cánh quạt quay; chuyển động quay làm máy phát điện hoạt động và tạo ra điện năng.\nTrình tự: năng lượng chuyển động của gió → chuyển động quay → điện năng.\n\nĐiểm chung: đều là năng lượng tái tạo, không cần đốt than, dầu, khí ga để phát điện, giúp giảm khí nhà kính và ô nhiễm không khí.\n\nHạn chế của năng lượng Mặt Trời: phụ thuộc ánh sáng và thời tiết, trời nhiều mây thì tạo ít điện, ban đêm không tạo điện từ ánh nắng; chi phí lắp đặt ban đầu cao; tấm pin hết hạn cần được thu gom, tái chế đúng cách.\n\nHạn chế của năng lượng gió: phụ thuộc tốc độ gió và vị trí lắp đặt; chi phí xây dựng cao; có thể gây tiếng ồn, ảnh hưởng cảnh quan, chim và dơi.\n\nVì vậy lượng điện tạo ra thay đổi theo thời điểm trong ngày. Có thể kết hợp gió và Mặt Trời (khi nguồn này yếu, nguồn kia vẫn có thể tạo điện) và dùng bộ lưu trữ điện (ắc quy, pin lưu trữ) để dùng khi tấm pin tạo ra ít hoặc không tạo ra điện.\n\nCác thiết bị điện như quạt điện dùng điện năng làm năng lượng đầu vào.",
+            "questions": [
+                {
+                    "q": "Thiết bị nào có chức năng chuyển ánh sáng Mặt Trời thành điện năng?",
+                    "correct": "Tấm pin Mặt Trời",
+                    "wrong": ["Tua-bin gió", "Bình nước nóng dùng ánh nắng", "Máy phát điện chạy dầu"],
+                    "explain": "Tấm pin Mặt Trời biến quang năng thành điện năng."
+                },
+                {
+                    "q": "Bộ phận nào của tua-bin gió trực tiếp nhận tác động của gió để quay?",
+                    "correct": "Cánh quạt",
+                    "wrong": ["Dây dẫn điện", "Cột đỡ", "Vỏ máy phát điện"],
+                    "explain": "Gió thổi vào cánh quạt làm cánh quạt quay."
+                },
+                {
+                    "q": "Khi quạt điện đang hoạt động, dạng năng lượng đầu vào chính là gì?",
+                    "correct": "Điện năng",
+                    "wrong": ["Nhiệt năng", "Quang năng", "Năng lượng chuyển động của gió"],
+                    "explain": "Quạt điện cắm điện để chạy: đầu vào là điện năng, đầu ra là chuyển động tạo gió.",
+                    "hint": "Quạt chạy được nhờ cắm vào đâu?"
+                },
+                {
+                    "q": "Vì sao tấm pin Mặt Trời thường tạo ra ít điện hơn vào ngày nhiều mây?",
+                    "correct": "Lượng ánh sáng chiếu tới tấm pin giảm",
+                    "wrong": ["Nhiệt độ không khí luôn giảm xuống 0°C", "Mây làm tấm pin mất khả năng tạo điện vĩnh viễn", "Tấm pin chỉ chuyển đổi được năng lượng nhiệt"],
+                    "explain": "Mây che bớt ánh sáng nên tấm pin nhận ít quang năng hơn."
+                },
+                {
+                    "q": "Vì sao sản lượng điện của cùng một tua-bin gió có thể khác nhau giữa hai ngày?",
+                    "correct": "Tốc độ gió có thể thay đổi theo thời tiết",
+                    "wrong": ["Số lượng cánh quạt tự thay đổi mỗi ngày", "Gió chỉ có năng lượng vào buổi sáng", "Máy phát điện không phụ thuộc vào tốc độ quay"],
+                    "explain": "Gió mạnh thì cánh quạt quay nhanh, tạo nhiều điện hơn."
+                },
+                {
+                    "q": "Tấm pin Mặt Trời và bình nước nóng dùng ánh nắng khác nhau chủ yếu ở điểm nào?",
+                    "correct": "Tấm pin tạo điện, còn bình nước nóng chủ yếu tạo nhiệt để làm nóng nước",
+                    "wrong": ["Cả hai đều chỉ làm nóng nước", "Tấm pin tạo nhiệt cho nước, còn bình nước nóng tạo điện", "Cả hai đều phải có gió mới hoạt động"],
+                    "explain": "Cùng dùng ánh nắng, nhưng một cái tạo điện, một cái tạo nhiệt."
+                },
+                {
+                    "q": "Khi tua-bin gió phát điện, sự chuyển đổi năng lượng chính diễn ra theo trình tự nào?",
+                    "correct": "Năng lượng chuyển động của gió → chuyển động quay → điện năng",
+                    "wrong": ["Điện năng → ánh sáng → chuyển động của gió", "Nhiệt năng → điện năng → chuyển động của gió", "Ánh sáng → nhiệt năng → chuyển động quay"],
+                    "explain": "Gió làm cánh quạt quay, chuyển động quay làm máy phát tạo điện.",
+                    "hint": "Bắt đầu từ gió, kết thúc là điện."
+                },
+                {
+                    "q": "Vì sao phối hợp điện gió và điện Mặt Trời có thể giúp nguồn cung điện ổn định hơn ở một số nơi?",
+                    "correct": "Khi một nguồn yếu, nguồn còn lại có thể vẫn tạo điện nếu điều kiện phù hợp",
+                    "wrong": ["Hai nguồn luôn tạo ra lượng điện bằng nhau", "Cả hai nguồn đều phát điện liên tục trong mọi thời tiết", "Kết hợp hai nguồn làm gió và ánh sáng không còn thay đổi"],
+                    "explain": "Ví dụ ban đêm không có nắng nhưng vẫn có thể có gió."
+                },
+                {
+                    "q": "Bộ lưu trữ điện (ắc quy hoặc pin lưu trữ) có vai trò gì trong hệ thống điện Mặt Trời?",
+                    "correct": "Lưu điện để sử dụng khi tấm pin tạo ra ít hoặc không tạo ra điện",
+                    "wrong": ["Tạo thêm ánh sáng Mặt Trời vào ban đêm", "Thay thế tấm pin trong việc nhận ánh sáng", "Làm tấm pin không còn phụ thuộc vào thời tiết"],
+                    "explain": "Ắc quy cất điện thừa ban ngày để dùng lúc trời tối hoặc nhiều mây."
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Nước, sinh khối, địa nhiệt và hạt nhân",
+            "content": "Thủy điện khai thác năng lượng của nước chảy hoặc nước từ trên cao đổ xuống. Nước làm quay tua-bin, chuyển động quay giúp máy phát điện tạo ra điện năng.\n\nNăng lượng thủy triều khai thác sự lên xuống hoặc dòng chảy do thủy triều ở biển (khác thủy điện dùng nước sông).\n\nNăng lượng sinh khối đến từ vật liệu sinh vật như rơm rạ, chất thải hữu cơ. Dùng sinh khối cần đi kèm trồng lại cây và quản lí nguồn nguyên liệu, để nguyên liệu được bổ sung và hạn chế tác động xấu tới môi trường.\n\nNăng lượng địa nhiệt có nguồn gốc từ nhiệt bên trong Trái Đất. Không phải nơi nào cũng xây được nhà máy địa nhiệt, vì điều kiện địa chất và khả năng tiếp cận nguồn nhiệt mỗi nơi khác nhau.\n\nĐiện hạt nhân dùng nhiên liệu uranium. Hạn chế: chất thải phóng xạ phải được quản lí, lưu giữ an toàn rất lâu; chi phí xây dựng nhà máy rất cao; có nguy cơ sự cố, rò rỉ phóng xạ nếu hệ thống an toàn không được bảo đảm.",
+            "questions": [
+                {
+                    "q": "Nhà máy thủy điện khai thác năng lượng từ nguồn nào?",
+                    "correct": "Nước chảy hoặc nước từ trên cao đổ xuống",
+                    "wrong": ["Nhiệt từ lòng đất", "Ánh sáng Mặt Trời", "Hơi nóng do đốt dầu"],
+                    "explain": "\"Thủy\" nghĩa là nước."
+                },
+                {
+                    "q": "Trong nhà máy thủy điện, vì sao nước phải làm quay tua-bin?",
+                    "correct": "Chuyển động quay tua-bin giúp máy phát điện tạo ra điện năng",
+                    "wrong": ["Tua-bin biến nước thành nhiên liệu để đốt", "Tua-bin làm nước có thêm năng lượng từ dầu", "Tua-bin tích trữ ánh sáng Mặt Trời"],
+                    "explain": "Giống tua-bin gió: cần chuyển động quay để máy phát tạo điện."
+                },
+                {
+                    "q": "Năng lượng thủy triều khác năng lượng thủy điện từ sông ở điểm nào?",
+                    "correct": "Khai thác sự lên xuống hoặc dòng chảy do thủy triều ở biển",
+                    "wrong": ["Chỉ sử dụng nước mưa đọng trên mái nhà", "Đốt nhiên liệu để làm nước biển chuyển động", "Chỉ tạo điện khi không có nước chuyển động"],
+                    "explain": "Thủy triều là nước biển dâng lên, rút xuống."
+                },
+                {
+                    "q": "Vật liệu nào có thể được sử dụng làm nguồn năng lượng sinh khối?",
+                    "correct": "Rơm rạ và chất thải hữu cơ",
+                    "wrong": ["Chai thủy tinh và sắt vụn", "Cát và sỏi", "Than đá và dầu mỏ"],
+                    "explain": "Sinh khối là vật liệu từ sinh vật (cây cối, chất thải hữu cơ).",
+                    "hint": "\"Sinh\" là sự sống."
+                },
+                {
+                    "q": "Vì sao sử dụng sinh khối cần đi kèm việc trồng lại cây và quản lí nguồn nguyên liệu?",
+                    "correct": "Để nguồn nguyên liệu có thể được bổ sung và hạn chế tác động xấu tới môi trường",
+                    "wrong": ["Để cây không còn cần ánh sáng Mặt Trời", "Để sinh khối biến thành dầu mỏ nhanh hơn", "Để việc đốt sinh khối không bao giờ sinh khí thải"],
+                    "explain": "Chặt mà không trồng lại thì sinh khối cũng cạn và hại môi trường."
+                },
+                {
+                    "q": "Năng lượng địa nhiệt có nguồn gốc từ đâu?",
+                    "correct": "Nhiệt bên trong Trái Đất",
+                    "wrong": ["Chuyển động của không khí", "Sự lên xuống của thủy triều", "Ánh sáng chiếu xuống mặt đất"],
+                    "explain": "\"Địa\" là đất, \"nhiệt\" là nóng: nhiệt trong lòng đất."
+                },
+                {
+                    "q": "Vì sao không phải địa phương nào cũng thích hợp xây dựng nhà máy điện địa nhiệt?",
+                    "correct": "Điều kiện địa chất và khả năng tiếp cận nguồn nhiệt khác nhau",
+                    "wrong": ["Nhiệt trong Trái Đất chỉ có vào mùa hè", "Địa nhiệt cần có gió mạnh quanh năm", "Địa nhiệt chỉ hoạt động tại cửa sông"],
+                    "explain": "Chỉ một số nơi có nguồn nhiệt dưới đất đủ gần để khai thác."
+                },
+                {
+                    "q": "Nhiên liệu nào thường được dùng trong nhà máy điện hạt nhân?",
+                    "correct": "Uranium",
+                    "wrong": ["Khí ga tự nhiên", "Dầu mỏ", "Gỗ"],
+                    "explain": "Uranium là nhiên liệu của nhà máy điện hạt nhân."
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Năng lượng, môi trường và tiết kiệm điện",
+            "content": "Đốt nhiều than đá giải phóng CO₂, làm tăng hiệu ứng nhà kính, góp phần làm Trái Đất nóng lên.\n\nDầu mỏ được dùng nhiều trong giao thông vì có thể chế biến thành xăng, dầu diesel.\n\nNguồn tái tạo cũng có thể ảnh hưởng môi trường:\n• Đập thủy điện có thể làm thay đổi dòng chảy và nơi sống của sinh vật.\n• Điện gió không cần đốt than khi phát điện nhưng vẫn có thể gây tiếng ồn, ảnh hưởng cảnh quan, chim và dơi.\n\nLắp tấm pin Mặt Trời có chi phí ban đầu cao nhưng có thể mang lại nhiều lợi ích lâu dài.\n\nTiết kiệm điện giúp bảo vệ môi trường: dùng ít điện thì cần ít nhiên liệu hơn và ít khí thải hơn khi sản xuất điện.\n• Tắt đèn khi ra khỏi phòng.\n• Không bật đèn khi đã đủ ánh sáng tự nhiên, vì nhu cầu chiếu sáng đã được đáp ứng.",
+            "questions": [
+                {
+                    "q": "Việc đốt nhiều than đá có thể góp phần làm Trái Đất nóng lên vì sao?",
+                    "correct": "Quá trình đốt giải phóng CO₂, làm tăng hiệu ứng nhà kính",
+                    "wrong": ["Than hấp thụ hết ánh sáng chiếu tới Trái Đất", "Than làm tăng lượng oxy trong khí quyển", "Quá trình đốt làm gió ngừng thổi"],
+                    "explain": "CO₂ giữ nhiệt trong khí quyển, làm Trái Đất ấm lên."
+                },
+                {
+                    "q": "Vì sao dầu mỏ được sử dụng nhiều trong giao thông vận tải?",
+                    "correct": "Có thể chế biến dầu mỏ thành các nhiên liệu như xăng và dầu diesel",
+                    "wrong": ["Dầu mỏ trực tiếp biến ánh sáng thành điện", "Dầu mỏ tự tái tạo sau mỗi chuyến đi", "Tất cả phương tiện đều bắt buộc dùng dầu mỏ"],
+                    "explain": "Xe máy, ô tô chạy bằng xăng, dầu diesel làm từ dầu mỏ."
+                },
+                {
+                    "q": "Một đập thủy điện có thể tạo ra điện nhưng vẫn ảnh hưởng đến môi trường. Ví dụ nào phù hợp?",
+                    "correct": "Đập có thể làm thay đổi dòng chảy và nơi sống của sinh vật",
+                    "wrong": ["Đập luôn làm nguồn nước biến mất hoàn toàn", "Điện từ nước làm tăng khói bụi như khi đốt than", "Tua-bin khiến nước trở thành nhiên liệu hóa thạch"],
+                    "explain": "Ngăn sông làm đập thay đổi dòng chảy, ảnh hưởng cá và sinh vật."
+                },
+                {
+                    "q": "Nhận xét nào đúng khi so sánh điện gió và điện than về môi trường?",
+                    "correct": "Điện gió không cần đốt than khi phát điện nhưng vẫn có thể có tác động môi trường",
+                    "wrong": ["Điện gió không có bất kì tác động môi trường nào", "Điện than và điện gió đều phải đốt nhiên liệu hóa thạch", "Điện than không thải CO₂ nếu nhà máy hoạt động ban ngày"],
+                    "explain": "Điện gió sạch hơn nhưng vẫn có tiếng ồn, ảnh hưởng chim và cảnh quan.",
+                    "hint": "Cẩn thận với các từ tuyệt đối như \"không có bất kì\"."
+                },
+                {
+                    "q": "Vì sao tắt đèn khi ra khỏi phòng giúp bảo vệ môi trường?",
+                    "correct": "Giảm điện tiêu thụ, từ đó có thể giảm nhiên liệu và khí thải khi sản xuất điện",
+                    "wrong": ["Làm cho bóng đèn tự tạo ra điện", "Làm cho mọi nguồn điện trở thành năng lượng tái tạo", "Làm tăng lượng điện mà lớp học sử dụng"],
+                    "explain": "Dùng ít điện thì nhà máy đốt ít nhiên liệu hơn."
+                },
+                {
+                    "q": "Lớp học bật đèn vào lúc có đủ ánh sáng tự nhiên. Vì sao đây có thể là hành vi lãng phí?",
+                    "correct": "Đang dùng điện cho nhu cầu chiếu sáng đã được đáp ứng",
+                    "wrong": ["Ánh sáng tự nhiên làm đèn tiêu thụ gấp đôi điện", "Bật đèn làm giảm lượng ánh sáng ngoài trời", "Đèn không thể hoạt động cùng ánh sáng tự nhiên"],
+                    "explain": "Đã đủ sáng mà vẫn bật đèn thì điện bị dùng phí."
+                },
+                {
+                    "q": "Một trường học muốn lắp tấm pin Mặt Trời nhưng chi phí ban đầu khá cao. Cần hiểu điều này thế nào?",
+                    "correct": "Chi phí lắp đặt cao nhưng có thể mang lại nhiều lợi ích lâu dài",
+                    "wrong": ["Chi phí lắp đặt cao chứng tỏ tấm pin không tạo được điện", "Nguồn tái tạo luôn không cần chi phí vận hành", "Chỉ cần chọn hệ thống rẻ nhất mà không xét hiệu quả"],
+                    "explain": "Tốn tiền lúc đầu nhưng dùng nhiều năm, tiết kiệm điện và giảm khí thải."
+                }
+            ]
+        }
+    ]
+}
