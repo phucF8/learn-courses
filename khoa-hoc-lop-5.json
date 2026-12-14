@@ -1,0 +1,317 @@
+{
+    "id": "khoa-hoc-lop-5",
+    "title": "Khoa học lớp 5 (HK1)",
+    "cards": [
+        { "id": 1, "front": "Thành phần chính của đất", "back": "Không khí, nước, chất khoáng, mùn (và sinh vật trong đất).", "example": "Gió không phải là thành phần của đất." },
+        { "id": 2, "front": "Chất khoáng và mùn trong đất có vai trò gì?", "back": "Cung cấp dinh dưỡng cho cây trồng, giúp cây sống và phát triển.", "example": "Đất nhiều mùn thường tơi xốp, cây mọc tốt." },
+        { "id": 3, "front": "Ba trạng thái của chất", "back": "Rắn, lỏng, khí.", "example": "Muối ăn, sắt: rắn. Dầu ăn, nước uống: lỏng. Ô-xi, hơi nước, ni-tơ: khí." },
+        { "id": 4, "front": "Chất rắn", "back": "Có hình dạng xác định, chiếm khoảng không gian xác định.", "example": "Viên đá, thanh sắt giữ nguyên hình dạng khi bỏ vào cốc." },
+        { "id": 5, "front": "Chất lỏng", "back": "Không có hình dạng xác định (có hình dạng của vật chứa), chiếm khoảng không gian xác định.", "example": "Rót nước từ chai sang cốc, nước có hình cái cốc." },
+        { "id": 6, "front": "Chất khí", "back": "Không có hình dạng xác định, chiếm khoảng không gian không xác định (lan ra khắp vật chứa).", "example": "Mở lọ nước hoa, mùi lan ra khắp phòng." },
+        { "id": 7, "front": "Biến đổi hóa học", "back": "Sự biến đổi từ chất này thành chất khác.", "example": "Đốt giấy, đinh sắt bị gỉ." },
+        { "id": 8, "front": "Biến đổi lí học", "back": "Chất chỉ thay đổi hình dạng hoặc trạng thái, vẫn là chất cũ.", "example": "Xé giấy, vò giấy, đá tan thành nước." },
+        { "id": 9, "front": "Dung dịch", "back": "Hỗn hợp chất lỏng với chất hòa tan, trộn đều vào nhau, không tách lớp.", "example": "Nước muối, nước đường. Nước + dầu ăn không phải dung dịch." },
+        { "id": 10, "front": "Năng lượng", "back": "Mọi hoạt động đều có sự biến đổi, nên đều cần năng lượng.", "example": "Thức ăn cung cấp năng lượng cho con người." },
+        { "id": 11, "front": "Vật dẫn điện và vật cách điện", "back": "Kim loại (đồng, nhôm, sắt) dẫn điện tốt. Nhựa, cao su, vải, gỗ khô cách điện.", "example": "Dây điện có lõi đồng, vỏ bọc nhựa." },
+        { "id": 12, "front": "Mạch điện kín", "back": "Đèn sáng khi dòng điện đi từ một cực của pin, qua đèn, rồi về cực còn lại của pin.", "example": "Thiếu một dây nối, hoặc hai đầu dây cùng chạm một cực của đèn thì đèn không sáng." },
+        { "id": 13, "front": "Sự thụ phấn", "back": "Hạt phấn của nhị rơi vào đầu nhụy.", "example": "Ong bay từ hoa này sang hoa khác giúp hoa thụ phấn." },
+        { "id": 14, "front": "Sự thụ tinh (ở thực vật)", "back": "Tế bào sinh dục đực ở đầu ống phấn kết hợp với tế bào sinh dục cái của noãn.", "example": "Sau thụ tinh, noãn phát triển thành hạt, bầu nhụy thành quả." },
+        { "id": 15, "front": "Động vật đẻ trứng và đẻ con", "back": "Đẻ trứng: cá vàng, cá sấu, chim, bướm. Đẻ con: voi, dơi, chuột, khỉ.", "example": "Dơi biết bay nhưng đẻ con, không đẻ trứng." },
+        { "id": 16, "front": "Vòng đời của bướm", "back": "Trứng → sâu (ấu trùng) → nhộng → bướm.", "example": "Ruồi: trứng → dòi → nhộng → ruồi. Ếch: trứng → nòng nọc → ếch." }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Đất và bảo vệ môi trường đất",
+            "content": "Đất gồm các thành phần chính: không khí, nước, chất khoáng và mùn. Trong đất còn có nhiều sinh vật như giun, vi khuẩn.\n\nChất khoáng và mùn cung cấp dinh dưỡng cho cây trồng, giúp cây trồng sống và phát triển.\n\nGió không phải là thành phần của đất.\n\nViệc làm để bảo vệ môi trường đất:\n• Xử lí chất thải trước khi đưa ra môi trường.\n• Dùng phân bón hóa học hợp lí, ưu tiên phân bón hữu cơ.\n• Trồng rừng và khai thác rừng hợp lí.\n• Hạn chế dùng đồ nhựa.\n• Tuyên truyền, vận động mọi người cùng bảo vệ môi trường đất.",
+            "questions": [
+                {
+                    "q": "Thành phần nào dưới đây không phải là thành phần chính có trong đất?",
+                    "correct": "Gió",
+                    "wrong": ["Không khí", "Nước", "Chất khoáng"],
+                    "explain": "Đất gồm không khí, nước, chất khoáng, mùn. Gió là không khí chuyển động trên mặt đất, không phải thành phần của đất.",
+                    "hint": "Ba đáp án kia đều nằm trong các khe hở và hạt đất."
+                },
+                {
+                    "q": "Thành phần nào của đất cung cấp dinh dưỡng cho cây trồng?",
+                    "correct": "Chất khoáng và mùn",
+                    "wrong": ["Gió và ánh sáng", "Cát và sỏi", "Chỉ có không khí"],
+                    "explain": "Chất khoáng và mùn cung cấp dinh dưỡng giúp cây sống và phát triển."
+                },
+                {
+                    "q": "Việc nào giúp bảo vệ môi trường đất?",
+                    "correct": "Dùng phân bón hữu cơ, hạn chế phân bón hóa học",
+                    "wrong": ["Chôn túi ni-lông xuống đất", "Đổ nước thải chưa xử lí ra ruộng", "Phun thật nhiều thuốc trừ sâu cho chắc"],
+                    "explain": "Phân hữu cơ làm đất màu mỡ; ni-lông, nước thải và thuốc trừ sâu làm đất ô nhiễm."
+                },
+                {
+                    "q": "Vì sao nên hạn chế dùng đồ nhựa để bảo vệ đất?",
+                    "correct": "Đồ nhựa rất lâu phân hủy, nằm lại trong đất gây ô nhiễm",
+                    "wrong": ["Đồ nhựa làm đất có thêm mùn", "Đồ nhựa giúp cây hút nước tốt hơn", "Đồ nhựa tan ngay khi gặp mưa"],
+                    "explain": "Nhựa có thể tồn tại hàng trăm năm trong đất."
+                },
+                {
+                    "q": "Trồng rừng và khai thác rừng hợp lí giúp gì cho đất?",
+                    "correct": "Giữ đất, chống xói mòn và rửa trôi",
+                    "wrong": ["Làm đất khô cằn hơn", "Làm mất hết chất khoáng trong đất", "Không ảnh hưởng gì đến đất"],
+                    "explain": "Rễ cây giữ đất; lá rụng tạo thành mùn."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Trạng thái của chất",
+            "content": "Chất tồn tại ở ba trạng thái: rắn, lỏng, khí.\n\n• Chất rắn: hình dạng xác định, chiếm khoảng không gian xác định. Ví dụ: muối ăn, sắt.\n• Chất lỏng: không có hình dạng xác định, có hình dạng của vật chứa; chiếm khoảng không gian xác định. Ví dụ: dầu ăn, nước uống.\n• Chất khí: không có hình dạng xác định, chiếm khoảng không gian không xác định. Ví dụ: ô-xi, hơi nước, ni-tơ.\n\nChất có thể chuyển từ trạng thái này sang trạng thái khác:\n• Cho nước vào tủ đá: lỏng → rắn.\n• Đun nóng nến: rắn → lỏng.\n• Cồn trong nước rửa tay khô bay hơi: lỏng → khí.",
+            "questions": [
+                {
+                    "q": "Chất nào ở trạng thái khí?",
+                    "correct": "Ô-xi",
+                    "wrong": ["Muối ăn", "Dầu ăn", "Sắt"],
+                    "explain": "Muối ăn và sắt là chất rắn, dầu ăn là chất lỏng."
+                },
+                {
+                    "q": "Chất nào ở trạng thái lỏng?",
+                    "correct": "Nước uống",
+                    "wrong": ["Hơi nước", "Ni-tơ", "Muối ăn"],
+                    "explain": "Hơi nước và ni-tơ là chất khí, muối ăn là chất rắn.",
+                    "hint": "Hơi nước và nước uống là cùng một chất nhưng khác trạng thái."
+                },
+                {
+                    "q": "Chất nào không có hình dạng xác định nhưng chiếm khoảng không gian xác định?",
+                    "correct": "Chất lỏng",
+                    "wrong": ["Chất rắn", "Chất khí", "Cả ba trạng thái"],
+                    "explain": "Chất lỏng có hình dạng của vật chứa nhưng thể tích không đổi."
+                },
+                {
+                    "q": "Chất rắn có đặc điểm gì?",
+                    "correct": "Hình dạng xác định, chiếm khoảng không gian xác định",
+                    "wrong": ["Có hình dạng của vật chứa", "Lan ra khắp vật chứa", "Không chiếm khoảng không gian"],
+                    "explain": "Thanh sắt giữ nguyên hình dạng dù đặt ở đâu."
+                },
+                {
+                    "q": "Cho nước vào tủ đá, nước biến đổi thế nào?",
+                    "correct": "Từ lỏng sang rắn",
+                    "wrong": ["Từ rắn sang lỏng", "Từ lỏng sang khí", "Thành một chất khác"],
+                    "explain": "Nước đông đặc thành đá, vẫn là nước."
+                },
+                {
+                    "q": "Đun nóng nến, nến chảy ra. Đây là sự chuyển trạng thái nào?",
+                    "correct": "Từ rắn sang lỏng",
+                    "wrong": ["Từ lỏng sang rắn", "Từ khí sang lỏng", "Từ lỏng sang khí"],
+                    "explain": "Nến rắn gặp nóng thì nóng chảy thành lỏng."
+                },
+                {
+                    "q": "Bôi nước rửa tay khô, một lúc sau tay khô ráo vì cồn đã làm gì?",
+                    "correct": "Bay hơi: chuyển từ lỏng sang khí",
+                    "wrong": ["Đông đặc thành rắn", "Thấm hết vào trong da", "Biến thành nước"],
+                    "explain": "Cồn bay hơi rất nhanh."
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Biến đổi của chất và dung dịch",
+            "content": "Biến đổi hóa học là sự biến đổi từ chất này thành chất khác. Ví dụ: đốt giấy (giấy thành tro, khói), đinh sắt bị gỉ.\n\nBiến đổi lí học: chất chỉ thay đổi hình dạng hoặc trạng thái, vẫn là chất cũ. Ví dụ: xé giấy, vò giấy, viết lên giấy, nước đá tan.\n\nDung dịch là hỗn hợp chất lỏng với chất hòa tan, trộn đều vào nhau và không tách lớp.\n• Là dung dịch: nước + muối; nước + đường; nước + đường + nước cốt chanh; đường và nước khuấy đều.\n• Không phải dung dịch: nước + dầu ăn (dầu nổi lên, tách lớp); cát và nước (cát lắng xuống); xà lách trộn cà chua.",
+            "questions": [
+                {
+                    "q": "Sự biến đổi từ chất này thành chất khác gọi là gì?",
+                    "correct": "Sự biến đổi hóa học",
+                    "wrong": ["Sự biến đổi sinh học", "Sự biến đổi lí học", "Sự biến đổi quang học"],
+                    "explain": "Có chất mới tạo thành là biến đổi hóa học."
+                },
+                {
+                    "q": "Trường hợp nào có sự biến đổi hóa học?",
+                    "correct": "Đốt tờ giấy",
+                    "wrong": ["Xé tờ giấy", "Viết chữ lên giấy", "Vò tờ giấy"],
+                    "explain": "Giấy cháy thành tro và khói, là chất mới. Xé, vò, viết giấy thì giấy vẫn là giấy."
+                },
+                {
+                    "q": "Đinh sắt để lâu ngoài trời bị gỉ. Đây là biến đổi gì?",
+                    "correct": "Biến đổi hóa học",
+                    "wrong": ["Biến đổi lí học", "Không có biến đổi nào", "Chuyển từ rắn sang lỏng"],
+                    "explain": "Gỉ sắt là chất mới, khác sắt."
+                },
+                {
+                    "q": "Nước đá tan thành nước là biến đổi gì?",
+                    "correct": "Biến đổi lí học",
+                    "wrong": ["Biến đổi hóa học", "Biến đổi sinh học", "Tạo ra chất mới"],
+                    "explain": "Chỉ đổi trạng thái rắn sang lỏng, vẫn là nước."
+                },
+                {
+                    "q": "Trường hợp nào không phải là một dung dịch?",
+                    "correct": "Nước + dầu ăn",
+                    "wrong": ["Nước + muối", "Nước + đường + nước cốt chanh", "Nước + đường"],
+                    "explain": "Dầu ăn không tan trong nước, nổi lên thành lớp riêng.",
+                    "hint": "Chất nào không hòa tan trong nước?"
+                },
+                {
+                    "q": "Hỗn hợp nào dưới đây được gọi là dung dịch?",
+                    "correct": "Đường và nước khuấy đều để sau vài phút",
+                    "wrong": ["Xà lách, dưa chuột và cà chua trộn đều", "Cát và nước khuấy đều để sau vài phút", "Lạc, đỗ đen và đỗ xanh trộn đều"],
+                    "explain": "Đường tan hết vào nước. Cát thì lắng xuống đáy sau vài phút."
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Năng lượng",
+            "content": "Trong mọi hoạt động của con người, động vật, máy móc,… đều có sự biến đổi. Vì vậy bất kì hoạt động nào cũng cần dùng năng lượng.\n\nThức ăn là nguồn cung cấp năng lượng cho các hoạt động của con người.\n\nCác loại năng lượng thường dùng: năng lượng điện, năng lượng mặt trời, năng lượng gió, năng lượng chất đốt (than, xăng, dầu, củi), năng lượng nước.\n\nBiểu đồ tiêu thụ năng lượng ở nông thôn Việt Nam năm 2002: khí sinh học 35%, điện 28%, than 23%, khí thiên nhiên 7%, thủy năng 6%, năng lượng khác 1%.\n\nĐể giảm ô nhiễm, có thể thay chất đốt bằng: năng lượng điện (đun nấu, chạy xe), năng lượng gió (chạy máy phát điện), năng lượng mặt trời (hong khô, đun nước nóng).",
+            "questions": [
+                {
+                    "q": "Vì sao bất kì hoạt động nào cũng cần dùng năng lượng?",
+                    "correct": "Vì trong mọi hoạt động đều có sự biến đổi",
+                    "wrong": ["Vì mọi hoạt động đều cần ánh sáng", "Vì chỉ máy móc mới cần năng lượng", "Vì năng lượng có sẵn trong mọi vật"],
+                    "explain": "Có biến đổi là cần năng lượng."
+                },
+                {
+                    "q": "Nguồn cung cấp năng lượng cho các hoạt động của con người là gì?",
+                    "correct": "Thức ăn",
+                    "wrong": ["Không khí", "Ánh trăng", "Quần áo"],
+                    "explain": "Ăn uống đầy đủ giúp cơ thể có năng lượng để hoạt động."
+                },
+                {
+                    "q": "Thuyền buồm dùng năng lượng gì để chạy?",
+                    "correct": "Năng lượng gió",
+                    "wrong": ["Năng lượng điện", "Năng lượng chất đốt", "Năng lượng mặt trời"],
+                    "explain": "Gió thổi căng buồm, đẩy thuyền đi."
+                },
+                {
+                    "q": "Xe máy chạy bằng xăng dùng loại năng lượng nào?",
+                    "correct": "Năng lượng chất đốt",
+                    "wrong": ["Năng lượng gió", "Năng lượng nước", "Năng lượng mặt trời"],
+                    "explain": "Xăng là chất đốt."
+                },
+                {
+                    "q": "Bánh xe nước (cọn nước) dùng năng lượng gì để quay?",
+                    "correct": "Năng lượng nước",
+                    "wrong": ["Năng lượng chất đốt", "Năng lượng điện", "Năng lượng mặt trời"],
+                    "explain": "Dòng nước chảy đẩy bánh xe quay."
+                },
+                {
+                    "q": "Theo biểu đồ năm 2002 ở nông thôn Việt Nam, năng lượng nào được dùng nhiều nhất?",
+                    "correct": "Khí sinh học (35%)",
+                    "wrong": ["Điện (28%)", "Than (23%)", "Khí thiên nhiên (7%)"],
+                    "explain": "35% là phần lớn nhất trong biểu đồ."
+                },
+                {
+                    "q": "Khí sinh học 35%, khí thiên nhiên 7%. Khí thiên nhiên ít hơn khí sinh học bao nhiêu phần trăm?",
+                    "correct": "28%",
+                    "wrong": ["42%", "7%", "35%"],
+                    "explain": "35% − 7% = 28%.",
+                    "hint": "Lấy số lớn trừ số bé."
+                },
+                {
+                    "q": "Nguồn năng lượng nào có thể thay chất đốt để giảm ô nhiễm môi trường?",
+                    "correct": "Năng lượng mặt trời và năng lượng gió",
+                    "wrong": ["Than đá và củi", "Xăng và dầu", "Đốt rơm rạ ngoài đồng"],
+                    "explain": "Mặt trời và gió không thải khói khi sử dụng."
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Điện: dẫn điện, mạch điện, an toàn và tiết kiệm",
+            "content": "Vật dẫn điện tốt: kim loại như đồng, nhôm, sắt.\nVật cách điện (không dẫn điện): nhựa, cao su, vải, gỗ khô.\n\nMạch điện thắp sáng đèn phải là mạch kín: dòng điện đi từ một cực của pin, qua bóng đèn, rồi về cực còn lại của pin.\n• Thiếu một dây dẫn nối đèn với pin: mạch hở, đèn không sáng.\n• Hai cực của pin cùng nối vào một cực của đèn: dòng điện không đi qua đèn, đèn không sáng.\n\nAn toàn điện:\n• Không phơi quần áo trên dây điện.\n• Không trú mưa dưới trạm điện.\n• Không thả diều dưới đường dây điện.\n• Thấy dây điện bị đứt: tránh xa và báo ngay cho người lớn.\n\nTiết kiệm điện:\n• Chỉ dùng điện khi cần; tắt đèn và thiết bị khi ra khỏi phòng, khỏi nhà.\n• Dùng bình nước nóng năng lượng mặt trời thay bình nóng lạnh.\n• Dùng đèn tiết kiệm điện.\n• Đặt nhiệt độ điều hòa hợp lí.\n• Hạn chế số lần và thời gian mở tủ lạnh.",
+            "questions": [
+                {
+                    "q": "Ý kiến nào đúng?",
+                    "correct": "Đồng là vật dẫn điện tốt",
+                    "wrong": ["Nhôm là vật dẫn điện kém", "Nhựa là chất dẫn điện tốt", "Cao su là vật dẫn điện tốt"],
+                    "explain": "Đồng, nhôm, sắt đều dẫn điện tốt. Nhựa và cao su cách điện."
+                },
+                {
+                    "q": "Vật nào là vật cách điện?",
+                    "correct": "Cao su",
+                    "wrong": ["Sắt", "Đồng", "Nhôm"],
+                    "explain": "Kim loại dẫn điện; cao su không dẫn điện nên dùng làm vỏ bọc, găng tay."
+                },
+                {
+                    "q": "Vì sao dây điện có lõi đồng và vỏ bọc nhựa?",
+                    "correct": "Lõi đồng dẫn điện, vỏ nhựa cách điện để an toàn",
+                    "wrong": ["Lõi đồng cách điện, vỏ nhựa dẫn điện", "Cả đồng và nhựa đều cách điện", "Để dây điện nặng hơn"],
+                    "explain": "Điện đi trong lõi đồng; vỏ nhựa ngăn điện ra ngoài."
+                },
+                {
+                    "q": "Khi nào bóng đèn trong mạch điện có thể sáng?",
+                    "correct": "Khi mạch kín: dòng điện đi từ cực này của pin, qua đèn, về cực kia của pin",
+                    "wrong": ["Khi chỉ nối một dây từ pin sang đèn", "Khi hai cực của pin cùng nối vào một cực của đèn", "Khi đặt bóng đèn cạnh cục pin"],
+                    "explain": "Mạch hở hoặc dòng điện không đi qua đèn thì đèn không sáng."
+                },
+                {
+                    "q": "Một bạn nối hai cực của pin cùng vào một cực của bóng đèn. Đèn có sáng không?",
+                    "correct": "Không, vì dòng điện không đi qua bóng đèn",
+                    "wrong": ["Có, vì đèn đã chạm vào pin", "Có, sáng gấp đôi", "Không, vì pin hết điện"],
+                    "explain": "Dòng điện phải vào một cực của đèn và ra cực còn lại."
+                },
+                {
+                    "q": "Việc nào nên làm?",
+                    "correct": "Báo cho người lớn biết khi thấy dây điện bị đứt",
+                    "wrong": ["Phơi quần áo trên dây điện", "Trú mưa dưới trạm điện", "Thả diều dưới đường dây điện"],
+                    "explain": "Ba việc còn lại đều có thể bị điện giật."
+                },
+                {
+                    "q": "Việc nào giúp tiết kiệm điện trong gia đình?",
+                    "correct": "Hạn chế số lần và thời gian mở tủ lạnh",
+                    "wrong": ["Bật điều hòa ở nhiệt độ thật thấp", "Để ti vi mở khi đi ngủ", "Bật đèn cả ngày cho sáng nhà"],
+                    "explain": "Mở tủ lạnh lâu, tủ phải chạy nhiều hơn để làm lạnh lại."
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Sinh sản của thực vật và động vật",
+            "content": "Ở thực vật có hoa:\n• Sự thụ phấn: hạt phấn của nhị rơi vào đầu nhụy.\n• Sự thụ tinh: tế bào sinh dục đực ở đầu ống phấn kết hợp với tế bào sinh dục cái của noãn.\n\nỞ động vật:\n• Đa số loài vật chia thành hai giống: đực và cái.\n• Những loài động vật khác nhau có cách sinh sản khác nhau: có loài đẻ trứng, có loài đẻ con.\n• Đẻ trứng: cá vàng, cá sấu, chim, bướm.\n• Đẻ con: voi, dơi, chuột, khỉ.\n\nVòng đời một số con vật:\n• Ruồi: trứng → dòi → nhộng → ruồi.\n• Ếch: trứng → nòng nọc → ếch.\n• Bướm: trứng → sâu (ấu trùng) → nhộng → bướm.",
+            "questions": [
+                {
+                    "q": "Hiện tượng đầu nhụy nhận được hạt phấn của nhị gọi là gì?",
+                    "correct": "Sự thụ phấn",
+                    "wrong": ["Sự thụ thai", "Sự thụ tinh", "Sự sinh sản"],
+                    "explain": "Phấn đến nhụy là thụ phấn; sau đó mới đến thụ tinh."
+                },
+                {
+                    "q": "Tế bào sinh dục đực ở đầu ống phấn kết hợp với tế bào sinh dục cái của noãn gọi là gì?",
+                    "correct": "Sự thụ tinh",
+                    "wrong": ["Sự thụ phấn", "Sự nảy mầm", "Sự ra hoa"],
+                    "explain": "Hai tế bào sinh dục kết hợp với nhau là thụ tinh."
+                },
+                {
+                    "q": "Đa số loài vật chia thành mấy giống?",
+                    "correct": "Hai giống: đực và cái",
+                    "wrong": ["Một giống duy nhất", "Ba giống", "Không chia giống"],
+                    "explain": "Con đực và con cái."
+                },
+                {
+                    "q": "Con vật nào đẻ con?",
+                    "correct": "Dơi",
+                    "wrong": ["Chim", "Cá sấu", "Bướm"],
+                    "explain": "Dơi biết bay nhưng đẻ con và nuôi con bằng sữa.",
+                    "hint": "Biết bay chưa chắc đã đẻ trứng."
+                },
+                {
+                    "q": "Nhóm nào gồm toàn con vật đẻ trứng?",
+                    "correct": "Cá vàng, cá sấu, chim, bướm",
+                    "wrong": ["Voi, dơi, chuột, khỉ", "Cá vàng, voi, chim, khỉ", "Dơi, chim, bướm, chuột"],
+                    "explain": "Voi, dơi, chuột, khỉ là động vật đẻ con."
+                },
+                {
+                    "q": "Vòng đời của bướm diễn ra theo thứ tự nào?",
+                    "correct": "Trứng → sâu → nhộng → bướm",
+                    "wrong": ["Trứng → nhộng → sâu → bướm", "Sâu → trứng → nhộng → bướm", "Trứng → nòng nọc → bướm"],
+                    "explain": "Sâu ăn lá lớn lên, hóa nhộng, rồi nở thành bướm."
+                },
+                {
+                    "q": "Giai đoạn còn thiếu trong vòng đời của ếch: trứng → … → ếch?",
+                    "correct": "Nòng nọc",
+                    "wrong": ["Dòi", "Nhộng", "Sâu"],
+                    "explain": "Nòng nọc sống dưới nước, mọc chân, rụng đuôi thành ếch."
+                },
+                {
+                    "q": "Giai đoạn còn thiếu trong vòng đời của ruồi: trứng → … → nhộng → ruồi?",
+                    "correct": "Dòi",
+                    "wrong": ["Nòng nọc", "Sâu bướm", "Con non giống ruồi"],
+                    "explain": "Ấu trùng của ruồi gọi là dòi."
+                }
+            ]
+        }
+    ]
+}

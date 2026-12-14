@@ -2,5 +2,6 @@
     { "id": "ai-co-ban", "title": "AI cơ bản", "version": 1, "file": "ai-co-ban.json" },
     { "id": "toan-lop-5", "title": "Toán lớp 5", "version": 1, "file": "toan-lop-5.json" },
     { "id": "tin-hoc-lop-5", "title": "Tin học lớp 5 (HK1)", "version": 1, "file": "tin-hoc-lop-5.json" },
-    { "id": "cong-nghe-lop-5", "title": "Công nghệ lớp 5 (HK1)", "version": 1, "file": "cong-nghe-lop-5.json" }
+    { "id": "cong-nghe-lop-5", "title": "Công nghệ lớp 5 (HK1)", "version": 1, "file": "cong-nghe-lop-5.json" },
+    { "id": "khoa-hoc-lop-5", "title": "Khoa học lớp 5 (HK1)", "version": 1, "file": "khoa-hoc-lop-5.json" }
 ]
