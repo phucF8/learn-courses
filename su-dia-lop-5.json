@@ -1,0 +1,128 @@
+{
+    "id": "su-dia-lop-5",
+    "title": "Lịch sử và Địa lí lớp 5 (HK1)",
+    "cards": [
+        { "id": 1, "front": "Việt Nam nằm ở khu vực nào?", "back": "Đông Nam Á.", "example": "Việt Nam giáp Trung Quốc, Lào, Cam-pu-chia và Biển Đông." },
+        { "id": 2, "front": "Hai quần đảo lớn của Việt Nam", "back": "Hoàng Sa và Trường Sa.", "example": "Cả hai quần đảo đều nằm trên Biển Đông." },
+        { "id": 3, "front": "Các nước có chung đường biên giới đất liền với Việt Nam", "back": "Trung Quốc, Lào, Cam-pu-chia.", "example": "Việt Nam không chung biên giới với Thái Lan." },
+        { "id": 4, "front": "Hình dạng phần đất liền Việt Nam", "back": "Hẹp ngang, trải dài theo chiều bắc – nam, có hình chữ S.", "example": "Không phải hình ngôi sao." },
+        { "id": 5, "front": "Lãnh thổ Việt Nam gồm những vùng nào?", "back": "Vùng đất, vùng biển và vùng trời.", "example": "Vùng đất gồm đất liền và các đảo, quần đảo trên Biển Đông." },
+        { "id": 6, "front": "Kinh đô nước Văn Lang", "back": "Phong Châu (Phú Thọ).", "example": "Văn Lang ra đời khoảng thế kỉ VII TCN." },
+        { "id": 7, "front": "Kinh đô nước Âu Lạc", "back": "Cổ Loa (Hà Nội).", "example": "Âu Lạc ra đời khoảng cuối thế kỉ III TCN." },
+        { "id": 8, "front": "Vương quốc Phù Nam", "back": "Ra đời khoảng thế kỉ I, địa bàn chủ yếu ở Nam Bộ ngày nay.", "example": "Phù Nam ở vùng phía nam nước ta." },
+        { "id": 9, "front": "Vương quốc Chăm-pa", "back": "Thành lập cuối thế kỉ II; đền tháp tập trung ở miền Trung, Tây Nguyên.", "example": "Thánh địa Mỹ Sơn (Quảng Nam)." },
+        { "id": 10, "front": "Nhà nước Vạn Xuân", "back": "Do Lý Bí lập ra năm 544.", "example": "Lý Bí lên ngôi, xưng là Lý Nam Đế." },
+        { "id": 11, "front": "Chiến thắng Bạch Đằng năm 938", "back": "Ngô Quyền đánh tan quân Nam Hán, chấm dứt hơn một nghìn năm Bắc thuộc.", "example": "Mở ra thời kì độc lập lâu dài." },
+        { "id": 12, "front": "Lý Thái Tổ dời đô", "back": "Từ Hoa Lư (Ninh Bình) về Đại La, đổi tên là Thăng Long (Hà Nội).", "example": "Năm 1010, ban Chiếu dời đô." },
+        { "id": 13, "front": "Ba lần kháng chiến chống quân Mông – Nguyên", "back": "Năm 1258, năm 1285, năm 1287 – 1288.", "example": "Trần Hưng Đạo chỉ huy thắng trận Bạch Đằng năm 1288." },
+        { "id": 14, "front": "Khởi nghĩa Lam Sơn", "back": "Do Lê Lợi lãnh đạo, kéo dài 10 năm, đánh đuổi quân Minh.", "example": "Nguyễn Trãi là quân sư, soạn Bình Ngô đại cáo." },
+        { "id": 15, "front": "Thành phố trực thuộc Trung ương", "back": "Ví dụ: Hà Nội, Hải Phòng, Đà Nẵng, TP Hồ Chí Minh, Cần Thơ...", "example": "Hà Giang, Thanh Hoá, Cà Mau là tỉnh." }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Đất nước Việt Nam: vị trí, lãnh thổ, biển đảo",
+            "content": "Việt Nam nằm ở khu vực Đông Nam Á. Phía bắc giáp Trung Quốc, phía tây giáp Lào và Cam-pu-chia, phía đông và phía nam giáp Biển Đông. Việt Nam không có chung đường biên giới với Thái Lan.\n\nLãnh thổ Việt Nam gồm vùng đất, vùng biển và vùng trời. Vùng đất gồm toàn bộ phần đất liền và các đảo, quần đảo trên Biển Đông. Phần đất liền hẹp ngang, trải dài theo chiều bắc – nam, có hình chữ S.\n\nHai quần đảo lớn của Việt Nam là Hoàng Sa và Trường Sa.\n\nNước ta có các tỉnh và thành phố trực thuộc Trung ương, ví dụ Hà Nội, Hải Phòng, Đà Nẵng, TP Hồ Chí Minh, Cần Thơ.\n\nViệt Nam cần bảo vệ chủ quyền Biển Đông để giữ vững toàn vẹn lãnh thổ và phát triển kinh tế biển.",
+            "questions": [
+                { "q": "Việt Nam nằm ở khu vực nào?", "correct": "Đông Nam Á", "wrong": ["Nam Á", "Đông Á", "Tây Nam Á"], "explain": "Việt Nam thuộc khu vực Đông Nam Á, cùng với Lào, Cam-pu-chia, Thái Lan..." },
+                { "q": "Hai quần đảo lớn của Việt Nam là:", "correct": "Hoàng Sa và Trường Sa", "wrong": ["Hoàng Sa và Cồn Cỏ", "Lý Sơn và Trường Sa", "Cô Tô và Thổ Chu"], "explain": "Hoàng Sa và Trường Sa là hai quần đảo lớn trên Biển Đông." },
+                { "q": "Việt Nam không có chung đường biên giới với quốc gia nào?", "correct": "Thái Lan", "wrong": ["Trung Quốc", "Lào", "Cam-pu-chia"], "explain": "Việt Nam chỉ giáp Trung Quốc, Lào và Cam-pu-chia trên đất liền.", "hint": "Nhớ ba nước láng giềng trên đất liền." },
+                { "q": "Câu nào KHÔNG đúng với đặc điểm lãnh thổ Việt Nam?", "correct": "Phần đất liền có dạng hình ngôi sao", "wrong": ["Lãnh thổ gồm vùng trời, vùng biển và vùng đất", "Vùng đất gồm đất liền và các đảo, quần đảo trên Biển Đông", "Hẹp ngang và trải dài theo chiều bắc – nam"], "explain": "Phần đất liền Việt Nam có hình chữ S, không phải hình ngôi sao." },
+                { "q": "Thành phố nào sau đây là thành phố trực thuộc Trung ương?", "correct": "Hải Phòng", "wrong": ["Hà Giang", "Thanh Hoá", "Cà Mau"], "explain": "Hải Phòng là thành phố trực thuộc Trung ương; Hà Giang, Thanh Hoá, Cà Mau là tỉnh." },
+                { "q": "Vì sao Việt Nam cần phải bảo vệ chủ quyền Biển Đông?", "correct": "Để giữ vững toàn vẹn lãnh thổ và phát triển kinh tế biển", "wrong": ["Để phát triển du lịch", "Để khẳng định sức mạnh quân sự", "Để khai thác tất cả các tài nguyên"], "explain": "Biển Đông là một phần lãnh thổ và là nguồn phát triển kinh tế biển của đất nước." }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Dân cư, tài nguyên và thiên tai",
+            "content": "Số dân nước ta tăng khá nhanh, bình quân mỗi năm tăng thêm khoảng một triệu người. Gần đây, tốc độ gia tăng dân số có xu hướng giảm.\n\nDân số đông tạo cho nước ta nguồn lao động dồi dào và thị trường tiêu thụ rộng lớn. Tuy nhiên, dân số đông cũng gây khó khăn về việc làm, nhà ở, y tế, giáo dục và dẫn đến nguy cơ suy thoái tài nguyên thiên nhiên, ô nhiễm môi trường.\n\nBiện pháp bảo vệ tài nguyên thiên nhiên và phòng, chống thiên tai:\n- Khai thác hợp lí, sử dụng tiết kiệm và hiệu quả tài nguyên.\n- Trồng rừng và bảo vệ rừng.\n- Xây dựng các công trình thuỷ lợi.\n- Sử dụng năng lượng tái tạo (mặt trời, gió...).\n- Rèn luyện kĩ năng phòng, chống thiên tai.\n- Giáo dục ý thức bảo vệ tài nguyên và phòng chống thiên tai.",
+            "questions": [
+                { "q": "Số dân nước ta ...(1)..., bình quân mỗi năm tăng thêm khoảng một triệu người. Chọn từ điền vào (1).", "correct": "tăng khá nhanh", "wrong": ["gia tăng", "dồi dào", "nguy cơ suy thoái"], "explain": "Số dân nước ta tăng khá nhanh, mỗi năm thêm khoảng một triệu người." },
+                { "q": "Trong thời gian gần đây, tốc độ ...(2)... dân số có xu hướng giảm. Chọn từ điền vào (2).", "correct": "gia tăng", "wrong": ["tăng khá nhanh", "dồi dào", "nguy cơ suy thoái"], "explain": "Tốc độ gia tăng dân số đang giảm dần." },
+                { "q": "Dân số đông tạo cho nước ta nguồn lao động ...(3).... Chọn từ điền vào (3).", "correct": "dồi dào", "wrong": ["gia tăng", "tăng khá nhanh", "nguy cơ suy thoái"], "explain": "Nhiều người nên nguồn lao động dồi dào." },
+                { "q": "Dân số đông dẫn đến ...(4)... tài nguyên thiên nhiên và ô nhiễm môi trường. Chọn từ điền vào (4).", "correct": "nguy cơ suy thoái", "wrong": ["dồi dào", "gia tăng", "tăng khá nhanh"], "explain": "Khai thác nhiều làm tài nguyên có nguy cơ suy thoái." },
+                { "q": "Việc nào sau đây giúp bảo vệ tài nguyên thiên nhiên?", "correct": "Trồng rừng và bảo vệ rừng", "wrong": ["Chặt cây lấy gỗ thật nhiều", "Đốt rừng làm nương rẫy", "Xả rác xuống sông"], "explain": "Rừng giữ đất, giữ nước, giảm lũ lụt và sạt lở." },
+                { "q": "Năng lượng nào sau đây là năng lượng tái tạo?", "correct": "Năng lượng mặt trời, gió", "wrong": ["Than đá", "Dầu mỏ", "Khí đốt"], "explain": "Mặt trời và gió không bị cạn kiệt nên gọi là năng lượng tái tạo." },
+                { "q": "Biện pháp nào giúp phòng, chống thiên tai?", "correct": "Xây dựng công trình thuỷ lợi và rèn luyện kĩ năng phòng chống thiên tai", "wrong": ["Khai thác tài nguyên càng nhiều càng tốt", "Xây nhà sát bờ sông dễ sạt lở", "Không cần quan tâm dự báo thời tiết"], "explain": "Thuỷ lợi giúp điều tiết nước; kĩ năng giúp ta an toàn khi có thiên tai." }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Nhà nước Văn Lang, Âu Lạc",
+            "content": "Nhà nước Văn Lang ra đời vào khoảng thế kỉ VII TCN, kinh đô ở Phong Châu (Phú Thọ).\n\nNhà nước Âu Lạc ra đời vào khoảng cuối thế kỉ III TCN, kinh đô ở Cổ Loa (Hà Nội). Di tích còn lại là Đền Cổ Loa.\n\nĐịa bàn chủ yếu của Văn Lang và Âu Lạc là vùng Bắc Bộ và Bắc Trung Bộ.\n\nCuối thế kỉ III TCN, người Văn Lang (cùng người Âu Việt) đã chống quân Tần xâm lược. Sau đó, Nhà nước Âu Lạc chống quân Triệu Đà. Cuộc kháng chiến chống Triệu Đà thất bại, đất nước rơi vào ách đô hộ của các triều đại phương Bắc.",
+            "questions": [
+                { "q": "Kinh đô của nước Văn Lang ở đâu?", "correct": "Phong Châu (Phú Thọ)", "wrong": ["Cổ Loa (Hà Nội)", "Hoa Lư (Ninh Bình)", "Thăng Long (Hà Nội)"], "explain": "Văn Lang đóng đô ở Phong Châu, nay thuộc Phú Thọ." },
+                { "q": "Kinh đô của nước Âu Lạc ở đâu?", "correct": "Cổ Loa (Hà Nội)", "wrong": ["Hoa Lư (Ninh Bình)", "Phú Xuân (Thừa Thiên Huế)", "Đại La (Hà Nội)"], "explain": "Âu Lạc đóng đô ở Cổ Loa, nay thuộc Đông Anh, Hà Nội." },
+                { "q": "Nhà nước Văn Lang ra đời vào khoảng thời gian nào?", "correct": "Thế kỉ VII TCN", "wrong": ["Cuối thế kỉ III TCN", "Khoảng thế kỉ I", "Cuối thế kỉ II"], "explain": "Văn Lang ra đời khoảng thế kỉ VII TCN; Âu Lạc ra đời cuối thế kỉ III TCN." },
+                { "q": "Địa bàn chủ yếu của Văn Lang và Âu Lạc là vùng nào?", "correct": "Bắc Bộ và Bắc Trung Bộ", "wrong": ["Nam Bộ", "Tây Nguyên", "Duyên hải Nam Trung Bộ"], "explain": "Văn Lang, Âu Lạc hình thành ở lưu vực sông Hồng, sông Mã, sông Cả." },
+                { "q": "Câu nào sau đây SAI?", "correct": "Nhà nước Âu Lạc chống ngoại xâm là quân Nam Hán", "wrong": ["Nhà nước Âu Lạc ra đời vào khoảng cuối thế kỉ III TCN", "Cuộc kháng chiến chống Triệu Đà thất bại, đất nước rơi vào ách đô hộ phương Bắc", "Địa bàn chủ yếu của Văn Lang và Âu Lạc là Bắc Bộ và Bắc Trung Bộ"], "explain": "Âu Lạc chống quân Triệu Đà. Quân Nam Hán bị Ngô Quyền đánh bại năm 938." },
+                { "q": "Đền Cổ Loa (Hà Nội) gắn với giai đoạn lịch sử nào?", "correct": "Nhà nước Âu Lạc", "wrong": ["Thời Lý", "Thời Trần", "Nhà nước Chăm-pa"], "explain": "Cổ Loa là kinh đô của nước Âu Lạc." }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Vương quốc Phù Nam và Chăm-pa",
+            "content": "Vương quốc Phù Nam ra đời vào khoảng thế kỉ I. Địa bàn chủ yếu là các tỉnh thuộc khu vực Nam Bộ nước ta hiện nay.\n\nVương quốc Chăm-pa được thành lập vào cuối thế kỉ II. Hiện nay, di tích đền tháp Chăm-pa tập trung ở khu vực miền Trung và Tây Nguyên.\n\nThánh địa Mỹ Sơn (Quảng Nam) là di sản văn hoá tiêu biểu của Chăm-pa.",
+            "questions": [
+                { "q": "Vương quốc Phù Nam ra đời vào thời gian nào?", "correct": "Khoảng thế kỉ I", "wrong": ["Đầu Công nguyên", "Thế kỉ VII TCN", "Cuối thế kỉ I TCN"], "explain": "Phù Nam ra đời khoảng thế kỉ I." },
+                { "q": "Địa bàn chủ yếu của Vương quốc Phù Nam là:", "correct": "Các tỉnh thuộc khu vực Nam Bộ nước ta hiện nay", "wrong": ["Vùng duyên hải miền Trung nước ta hiện nay", "Vùng Tây Nguyên nước ta hiện nay", "Vùng đồng bằng Bắc Bộ nước ta hiện nay"], "explain": "Phù Nam ở phía nam, nay là Nam Bộ.", "hint": "Phù NAM – ở phía nam." },
+                { "q": "Vương quốc Chăm-pa được thành lập vào thời gian nào?", "correct": "Cuối thế kỉ II", "wrong": ["Cuối thế kỉ III", "Cuối thế kỉ IV", "Cuối thế kỉ V"], "explain": "Chăm-pa thành lập cuối thế kỉ II." },
+                { "q": "Hiện nay, di tích đền tháp Chăm-pa tập trung ở khu vực nào?", "correct": "Miền Trung, Tây Nguyên", "wrong": ["Trung du và miền núi Bắc Bộ", "Đồng bằng Bắc Bộ", "Tây Nguyên và Nam Bộ"], "explain": "Đền tháp Chăm có nhiều ở các tỉnh miền Trung và Tây Nguyên." },
+                { "q": "Thánh địa Mỹ Sơn (Quảng Nam) gắn với giai đoạn lịch sử nào?", "correct": "Nhà nước Chăm-pa", "wrong": ["Nhà nước Âu Lạc", "Thời Lý", "Thời Trần"], "explain": "Mỹ Sơn là khu đền tháp của người Chăm-pa." }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Đấu tranh giành độc lập thời Bắc thuộc",
+            "content": "Khởi nghĩa Hai Bà Trưng (năm 40) có mục đích \"đền nợ nước, trả thù nhà\". Cuộc khởi nghĩa giành thắng lợi nhưng nền độc lập không kéo dài, sau đó đất nước lại bị đô hộ.\n\nNăm 544, Lý Bí lên ngôi vua, lập ra Nhà nước Vạn Xuân.\n\nNăm 938, Ngô Quyền lãnh đạo quân dân đánh tan quân Nam Hán trên sông Bạch Đằng. Chiến thắng này chấm dứt hoàn toàn hơn một nghìn năm Bắc thuộc.",
+            "questions": [
+                { "q": "Mục đích của cuộc khởi nghĩa Hai Bà Trưng là gì?", "correct": "\"Đền nợ nước, trả thù nhà\"", "wrong": ["Dời đô về Thăng Long", "Mở rộng lãnh thổ xuống phía nam", "Lập ra Nhà nước Văn Lang"], "explain": "Hai Bà Trưng khởi nghĩa để đền nợ nước, trả thù nhà." },
+                { "q": "Tên nhà nước do Lý Bí lập ra năm 544 là:", "correct": "Nhà nước Vạn Xuân", "wrong": ["Nhà nước Văn Lang", "Nhà nước Âu Lạc", "Nhà nước Phù Nam"], "explain": "Lý Bí lập ra Nhà nước Vạn Xuân, mong đất nước bền vững muôn mùa xuân." },
+                { "q": "Cuộc chiến chống quân Nam Hán trên sông Bạch Đằng năm 938 đã:", "correct": "Thắng lợi, chấm dứt hơn một nghìn năm Bắc thuộc", "wrong": ["Thắng lợi, làm mất hết ý chí xâm lược của các triều đại phương Bắc", "Thất bại, làm mất hết ý chí chiến đấu của binh lính", "Thất bại, nhân dân ta tiếp tục bị nhà Hán đô hộ"], "explain": "Chiến thắng Bạch Đằng 938 của Ngô Quyền mở ra thời kì độc lập lâu dài." },
+                { "q": "Câu nào sau đây SAI?", "correct": "Khởi nghĩa Hai Bà Trưng thắng lợi, đất nước được độc lập lâu dài", "wrong": ["Mục đích khởi nghĩa Hai Bà Trưng là \"đền nợ nước, trả thù nhà\"", "Chiến thắng Bạch Đằng năm 938 chấm dứt ách đô hộ phương Bắc", "Lý Bí lập ra Nhà nước Vạn Xuân năm 544"], "explain": "Khởi nghĩa Hai Bà Trưng thắng lợi nhưng độc lập không lâu dài." },
+                { "q": "Câu nào sau đây SAI?", "correct": "Lý Bí lập ra Nhà nước Văn Lang, đóng đô ở Cổ Loa", "wrong": ["Lý Bí lên ngôi vua năm 544", "Ngô Quyền đánh tan quân Nam Hán năm 938", "Hai Bà Trưng khởi nghĩa chống ách đô hộ phương Bắc"], "explain": "Lý Bí lập Nhà nước Vạn Xuân, không phải Văn Lang." }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Triều Lý và Chiếu dời đô",
+            "content": "Lý Thái Tổ là người sáng lập triều Lý. Năm 1010, vua dời đô từ Hoa Lư (Ninh Bình) về Đại La, đổi tên là Thăng Long (Hà Nội).\n\nChiếu dời đô viết: Thành Đại La \"ở giữa khu vực đất trời, được thế rồng cuộn hổ ngồi, chính giữa nam bắc đông tây, tiện nghi núi sông sau trước. Vùng này đất rộng mà bằng phẳng, thế đất cao mà sáng sủa, dân cư không khổ thấp trũng tối tăm, muôn vật hết sức tươi tốt, phồn thịnh.\"\n\nNguyên phi Ỷ Lan giúp vua trông coi việc nước. Lý Thường Kiệt lãnh đạo kháng chiến chống Tống.\n\nLý Thánh Tông lập Quốc Tử Giám – trường đại học đầu tiên của nước ta. Lý Nhân Tông mở nhiều khoa thi chọn người tài.\n\nChùa Một Cột (Hà Nội) là công trình tiêu biểu thời Lý.",
+            "questions": [
+                { "q": "Vua Lý Thái Tổ đã dời đô từ Hoa Lư (Ninh Bình) đến địa điểm nào?", "correct": "Đại La (Hà Nội)", "wrong": ["Cổ Loa (Hà Nội)", "Phú Xuân (Thừa Thiên Huế)", "Phong Châu (Phú Thọ)"], "explain": "Vua dời đô về Đại La và đổi tên là Thăng Long." },
+                { "q": "Ai là người sáng lập triều Lý?", "correct": "Lý Thái Tổ", "wrong": ["Lý Thường Kiệt", "Nguyên phi Ỷ Lan", "Lý Bí"], "explain": "Lý Thái Tổ (Lý Công Uẩn) sáng lập triều Lý." },
+                { "q": "Nguyên phi Ỷ Lan có công gì?", "correct": "Giúp vua trông coi việc nước", "wrong": ["Lãnh đạo kháng chiến chống Tống", "Sáng lập triều Lý", "Soạn Bình Ngô đại cáo"], "explain": "Ỷ Lan thay vua trông coi việc nước khi vua đi đánh giặc." },
+                { "q": "Lý Thường Kiệt có công gì?", "correct": "Lãnh đạo kháng chiến chống Tống", "wrong": ["Giúp vua trông coi việc nước", "Sáng lập triều Lý", "Lập Quốc Tử Giám"], "explain": "Lý Thường Kiệt chỉ huy kháng chiến chống quân Tống." },
+                { "q": "Chiếu dời đô: Thành Đại La \"được thế ...(1)..., chính giữa nam bắc đông tây\". Từ cần điền là:", "correct": "rồng cuộn hổ ngồi", "wrong": ["núi sông", "tươi tốt", "thấp trũng"], "explain": "\"Được thế rồng cuộn hổ ngồi\" – thế đất đẹp, vững chắc." },
+                { "q": "Chiếu dời đô: \"Vùng này đất rộng mà ...(4)..., thế đất cao mà sáng sủa\". Từ cần điền là:", "correct": "bằng phẳng", "wrong": ["thấp trũng", "núi sông", "tươi tốt"], "explain": "\"Đất rộng mà bằng phẳng\" – thuận lợi cho dân sinh sống." },
+                { "q": "Chiếu dời đô: \"dân cư không khổ ...(6)... tối tăm, muôn vật hết sức ...(7)..., phồn thịnh\". Hai từ cần điền là:", "correct": "thấp trũng – tươi tốt", "wrong": ["bằng phẳng – cao", "tươi tốt – thấp trũng", "rộng – núi sông"], "explain": "\"Không khổ thấp trũng tối tăm, muôn vật hết sức tươi tốt, phồn thịnh.\"" },
+                { "q": "Chùa Một Cột (Hà Nội) gắn với giai đoạn lịch sử nào?", "correct": "Thời Lý", "wrong": ["Thời Trần", "Nhà nước Âu Lạc", "Nhà nước Chăm-pa"], "explain": "Chùa Một Cột được xây dựng thời Lý (năm 1049)." },
+                { "q": "Vị vua nào lập ra Quốc Tử Giám – trường đại học đầu tiên của nước ta?", "correct": "Lý Thánh Tông", "wrong": ["Lý Thái Tổ", "Trần Thái Tông", "Lê Lợi"], "explain": "Lý Thánh Tông lập Văn Miếu – Quốc Tử Giám, coi trọng giáo dục." }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Triều Trần và kháng chiến chống Mông – Nguyên",
+            "content": "Nhà Trần ba lần kháng chiến chống quân Mông – Nguyên vào các năm 1258, 1285 và 1287 – 1288, đều giành thắng lợi.\n\nTrần Thái Tông xây dựng triều Trần từ buổi đầu và lãnh đạo chống giặc Mông – Nguyên lần thứ nhất thắng lợi. Trần Thánh Tông là vị vua anh minh, cùng các tướng chống giặc.\n\nTrần Hưng Đạo (Trần Quốc Tuấn) là nhà quân sự lỗi lạc, chỉ huy đánh thắng quân Mông – Nguyên, nổi bật là trận Bạch Đằng năm 1288, và soạn \"Hịch tướng sĩ\". Phạm Ngũ Lão là tướng giỏi, chiến đấu dũng cảm.\n\nNguyễn Hiền là Trạng nguyên trẻ tuổi nhất nước ta. Chu Văn An là thầy giáo mẫu mực, dâng \"Thất trảm sớ\".\n\nThạp gỗ trang trí cảnh chiến binh luyện tập võ nghệ là cổ vật thời Trần.",
+            "questions": [
+                { "q": "Cuộc kháng chiến chống quân Mông – Nguyên diễn ra vào thời gian nào?", "correct": "1258, 1285, 1287 – 1288", "wrong": ["1257, 1258, 1287 – 1288", "1257, 1285, 1287 – 1288", "1257, 1258, 1287"], "explain": "Ba lần: năm 1258, năm 1285 và năm 1287 – 1288." },
+                { "q": "Ai soạn \"Hịch tướng sĩ\" để khích lệ quân dân?", "correct": "Trần Hưng Đạo", "wrong": ["Nguyễn Trãi", "Lý Thường Kiệt", "Lê Lợi"], "explain": "Trần Hưng Đạo (Trần Quốc Tuấn) soạn Hịch tướng sĩ." },
+                { "q": "Trận Bạch Đằng năm 1288 do ai chỉ huy?", "correct": "Trần Hưng Đạo", "wrong": ["Ngô Quyền", "Lê Lợi", "Lý Thái Tổ"], "explain": "Ngô Quyền thắng trên sông Bạch Đằng năm 938; Trần Hưng Đạo thắng năm 1288.", "hint": "Có hai trận Bạch Đằng: năm 938 và năm 1288." },
+                { "q": "Thạp gỗ trang trí cảnh chiến binh luyện tập võ nghệ gắn với giai đoạn nào?", "correct": "Thời Trần", "wrong": ["Thời Lý", "Nhà nước Âu Lạc", "Nhà nước Chăm-pa"], "explain": "Thời Trần chú trọng luyện tập võ nghệ để chống giặc." },
+                { "q": "Ai là Trạng nguyên trẻ tuổi nhất trong lịch sử nước ta?", "correct": "Nguyễn Hiền", "wrong": ["Chu Văn An", "Nguyễn Trãi", "Phạm Ngũ Lão"], "explain": "Nguyễn Hiền đỗ Trạng nguyên thời Trần khi còn rất nhỏ tuổi." },
+                { "q": "Chu Văn An nổi tiếng là người như thế nào?", "correct": "Thầy giáo mẫu mực, chính trực, dâng \"Thất trảm sớ\"", "wrong": ["Tướng giỏi chống quân Mông – Nguyên", "Người sáng lập triều Trần", "Người soạn Bình Ngô đại cáo"], "explain": "Chu Văn An là nhà giáo nổi tiếng về đạo đức và tài năng." }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "Khởi nghĩa Lam Sơn và triều Hậu Lê",
+            "content": "Khởi nghĩa Lam Sơn do Lê Lợi lãnh đạo, kéo dài 10 năm (1418 – 1427), đánh đuổi quân Minh, giành lại độc lập. Lê Lợi lập nên triều Hậu Lê.\n\nNguyễn Trãi là quân sư mưu lược của nghĩa quân Lam Sơn, soạn \"Bình Ngô đại cáo\" – bản tuyên ngôn độc lập nổi tiếng.\n\nLê Thánh Tông cải cách bộ máy nhà nước, ban hành luật Hồng Đức – bộ luật tiến bộ, chú trọng giáo dục và văn hoá.",
+            "questions": [
+                { "q": "Cuộc khởi nghĩa Lam Sơn do ai lãnh đạo và kéo dài bao nhiêu năm?", "correct": "Lê Lợi, 10 năm", "wrong": ["Trần Nguyên Hãn, 5 năm", "Nguyễn Chích, 15 năm", "Nguyễn Trãi, 20 năm"], "explain": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn từ 1418 đến 1427." },
+                { "q": "Khởi nghĩa Lam Sơn đánh đuổi quân xâm lược nào?", "correct": "Quân Minh", "wrong": ["Quân Nam Hán", "Quân Mông – Nguyên", "Quân Tống"], "explain": "Nghĩa quân Lam Sơn đánh đuổi quân Minh." },
+                { "q": "Ai soạn \"Bình Ngô đại cáo\"?", "correct": "Nguyễn Trãi", "wrong": ["Trần Hưng Đạo", "Lê Thánh Tông", "Chu Văn An"], "explain": "Nguyễn Trãi soạn Bình Ngô đại cáo sau chiến thắng quân Minh." },
+                { "q": "Vị vua nào ban hành luật Hồng Đức?", "correct": "Lê Thánh Tông", "wrong": ["Lê Lợi", "Lý Thái Tổ", "Trần Thái Tông"], "explain": "Luật Hồng Đức được ban hành dưới thời Lê Thánh Tông." },
+                { "q": "Sau khi đánh đuổi quân Minh, Lê Lợi lập nên triều đại nào?", "correct": "Triều Hậu Lê", "wrong": ["Triều Lý", "Triều Trần", "Triều Tiền Lê"], "explain": "Lê Lợi lên ngôi, lập triều Hậu Lê (năm 1428)." }
+            ]
+        }
+    ]
+}
