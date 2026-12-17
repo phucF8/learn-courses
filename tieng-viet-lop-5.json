@@ -1,0 +1,95 @@
+{
+    "id": "tieng-viet-lop-5",
+    "title": "Tiếng Việt lớp 5 (HK1)",
+    "cards": [
+        {"id": 1, "front": "Đại từ", "back": "Từ dùng để xưng hô, để hỏi hoặc để thay thế cho từ ngữ, ý đã nói.", "example": "“Lan hát hay. Tôi cũng vậy.” → vậy thay cho ý hát hay."},
+        {"id": 2, "front": "Từ đồng nghĩa", "back": "Những từ có nghĩa giống hoặc gần giống nhau. Chọn từ rồi thử đặt vào cả câu để kiểm tra.", "example": "chăm chỉ – siêng năng"},
+        {"id": 3, "front": "Từ đa nghĩa", "back": "Một từ có nhiều nghĩa liên quan với nhau: một nghĩa gốc và các nghĩa chuyển.", "example": "Chân em (nghĩa gốc) – chân bàn (nghĩa chuyển); nét chung: nâng đỡ."},
+        {"id": 4, "front": "Tra từ điển", "back": "Tìm mục từ theo thứ tự bảng chữ cái → đọc các nghĩa và ví dụ → chọn nghĩa khớp nhất với câu văn.", "example": "Cùng chữ đầu thì so chữ tiếp theo; không chọn vội nghĩa số 1."},
+        {"id": 5, "front": "Dấu gạch ngang", "back": "Đánh dấu lời nói trực tiếp; đánh dấu ý liệt kê; nối các từ trong một liên danh; đánh dấu phần chú thích, giải thích.", "example": "“Lan – lớp trưởng lớp em – rất chăm chỉ.”"},
+        {"id": 6, "front": "Điệp từ, điệp ngữ", "back": "Lặp lại từ hoặc cụm từ có dụng ý nghệ thuật, để nhấn mạnh nội dung hoặc cảm xúc.", "example": "“Em yêu sân trường. Em yêu lớp học.”"},
+        {"id": 7, "front": "Đọc đề bằng ba câu hỏi", "back": "Con phải làm gì? Tìm ở đâu? Cần mấy ý?", "example": "“Tìm hai từ ngữ tả bầu trời trong đoạn 1.” → đủ 2 từ, tả bầu trời, trong đoạn 1."},
+        {"id": 8, "front": "Bố cục đoạn văn", "back": "Mở đầu → Triển khai → Kết thúc.", "example": "Nháp nhanh ba ý trước khi viết."},
+        {"id": 9, "front": "Đặt câu: 4 yếu tố", "back": "Đúng từ/biện pháp đề yêu cầu – Đúng chủ đề – Câu đủ ý – Viết hoa đầu câu và có dấu kết thúc câu.", "example": "Đề yêu cầu gạch chân thì phải gạch chân."},
+        {"id": 10, "front": "Mẫu trả lời “Vì sao?”", "back": "“... vì ...” – bắt buộc có lí do, dựa vào nội dung bài đọc.", "example": "Bạn nhỏ vui vì được mẹ khen."}
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Bài kiểm tra gồm những gì? Đọc đề thế nào?",
+            "content": "Bài kiểm tra học kì I môn Tiếng Việt 5 có ba phần:\n• Đọc hiểu và Tiếng Việt: 25 phút, 8–10 câu (trắc nghiệm và tự luận), tổng 7 điểm (Đọc hiểu 4 điểm, Tiếng Việt 3 điểm).\n• Viết: 35 phút, chọn 1 trong 2 đề để viết một đoạn văn, 10 điểm.\n• Đọc thành tiếng: kiểm tra riêng theo thời khóa biểu, 3 điểm (cộng vào phần Đọc thành 10 điểm).\n\nĐọc đề bằng ba câu hỏi:\n1. Con phải làm gì?\n2. Tìm ở đâu?\n3. Cần mấy ý?\nGạch chân từ chỉ việc cần làm, khoanh tròn số lượng và phần bài cần đọc.\n\nVí dụ: “Tìm hai từ ngữ tả bầu trời trong đoạn 1.” → Con phải tìm đủ hai từ ngữ, đúng nội dung tả bầu trời, đúng phạm vi đoạn 1. Nếu đề có chữ “và”, kiểm tra xem đề giao thêm việc gì nữa.\n\nGợi ý chia thời gian:\n• Phần Đọc hiểu và Tiếng Việt (25 phút): 3 phút đọc kĩ đề và văn bản → 18 phút trả lời → 4 phút soát lại.\n• Phần Viết (35 phút): 5 phút chọn đề, lập dàn ý nháp → 25 phút viết → 5 phút đọc soát và sửa lỗi.\nĐây là cách chia tham khảo; luôn theo thời gian giáo viên thông báo.",
+            "questions": [
+                {"q": "Phần Đọc hiểu và Tiếng Việt làm trong bao lâu?", "correct": "25 phút", "wrong": ["35 phút", "15 phút", "45 phút"], "explain": "Đọc hiểu và Tiếng Việt: 25 phút; Viết: 35 phút."},
+                {"q": "Phần Viết yêu cầu con làm gì?", "correct": "Chọn 1 trong 2 đề để viết một đoạn văn", "wrong": ["Làm cả 2 đề", "Viết một bài văn dài 3 trang", "Trả lời 10 câu trắc nghiệm"], "explain": "Chỉ chọn và làm một đề."},
+                {"q": "Ba câu hỏi cần tự hỏi khi đọc đề là gì?", "correct": "Con phải làm gì? Tìm ở đâu? Cần mấy ý?", "wrong": ["Ai ra đề? Đề khó không? Mấy điểm?", "Bài dài không? Có hình không? Mấy trang?", "Làm nhanh không? Bạn làm chưa? Có gợi ý không?"]},
+                {"q": "Đề: “Tìm hai từ ngữ tả bầu trời trong đoạn 1.” Phạm vi cần tìm là ở đâu?", "correct": "Đoạn 1", "wrong": ["Cả bài đọc", "Đoạn cuối", "Bất kì đoạn nào"], "hint": "Khoanh tròn phần bài cần đọc."},
+                {"q": "Trong 25 phút làm Đọc hiểu, nên dành bao nhiêu phút cuối để soát lại?", "correct": "4 phút", "wrong": ["Không cần soát", "1 phút", "10 phút"], "explain": "3 phút đọc đề → 18 phút trả lời → 4 phút soát lại."}
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Đọc hiểu: Tìm đúng, trả lời đủ",
+            "content": "• Chọn đáp án: Đọc tất cả các lựa chọn, tìm câu trong bài làm căn cứ rồi mới chọn. Lưu ý: đáp án có vài từ giống trong bài chưa chắc đã đúng ý.\n\n• Tìm, chỉ ra, chép lại: Tìm từ ngữ giống hoặc gần nghĩa với từ quan trọng trong câu hỏi → đọc cả câu/đoạn → lấy đúng thông tin, đủ số ý. Nếu đề yêu cầu chép lại, phải giữ nguyên lời trong bài.\n\n• Vì sao? Hiểu thế nào?: Tìm nguyên nhân hoặc ý cần giải thích. Viết theo mẫu “... vì ...” hoặc “Em hiểu ... là ...” bằng lời của con, dựa vào nội dung bài đọc.\n\n• Nhân vật thế nào?: Tìm việc làm, lời nói, suy nghĩ rồi rút ra nhận xét. Mẫu: “Nhân vật ... là người ...; điều đó thể hiện qua ...”.\n\n• Bài muốn nói gì?: Nghĩ xem các chi tiết cùng làm rõ điều gì. Mẫu: “Bài nói về ... và cho thấy/nhắc chúng ta ...”. Ý trả lời phải bao quát đúng phần được hỏi.\n\n• Ý kiến, bài học, liên hệ: Nêu ý kiến kèm lí do: “Em ... vì ...”. Rút ra bài học từ nội dung vừa đọc; nếu đề yêu cầu liên hệ, nêu một việc cụ thể con sẽ làm.",
+            "questions": [
+                {"q": "Một đáp án có vài từ giống hệt trong bài. Con nên làm gì?", "correct": "Tìm câu trong bài làm căn cứ để kiểm tra đúng ý rồi mới chọn", "wrong": ["Chọn ngay vì có từ giống bài", "Bỏ qua câu đó", "Chọn đáp án dài nhất"], "explain": "Có từ giống trong bài chưa chắc đã đúng ý."},
+                {"q": "Đề yêu cầu “chép lại câu văn…”. Con cần lưu ý gì?", "correct": "Giữ nguyên lời trong bài", "wrong": ["Viết lại bằng lời của mình", "Chỉ chép vài từ đầu", "Thêm ý của mình cho hay"]},
+                {"q": "Mẫu trả lời phù hợp cho câu hỏi “Vì sao?” là gì?", "correct": "“... vì ...”", "wrong": ["“Bài nói về ...”", "“Nhân vật ... là người ...”", "Chỉ ghi một từ"]},
+                {"q": "Để nhận xét nhân vật, con dựa vào đâu?", "correct": "Việc làm, lời nói, suy nghĩ của nhân vật", "wrong": ["Tên của nhân vật", "Độ dài bài đọc", "Tranh minh họa"], "explain": "Mẫu: “Nhân vật ... là người ...; điều đó thể hiện qua ...”."},
+                {"q": "Khi nêu ý kiến của mình, câu trả lời cần có gì?", "correct": "Ý kiến kèm lí do: “Em ... vì ...”", "wrong": ["Chỉ cần ghi “Em thích”", "Chép lại cả đoạn văn", "Ghi tên tác giả"]},
+                {"q": "Đề yêu cầu liên hệ bản thân. Câu trả lời tốt nhất là?", "correct": "Nêu một việc cụ thể con sẽ làm", "wrong": ["Nhắc lại tên bài", "Kể lại toàn bộ câu chuyện", "Nói “em sẽ cố gắng” chung chung"]}
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Đại từ – Từ đồng nghĩa – Từ đa nghĩa",
+            "content": "ĐẠI TỪ\nXem từ đang làm nhiệm vụ gì trong câu: xưng hô, hỏi hay thay thế.\n• “Tôi đang học bài.” → tôi dùng để xưng hô.\n• “Ai đến?” → ai dùng để hỏi.\n• “Lan hát hay. Tôi cũng vậy.” → vậy thay cho ý hát hay.\nMẹo: Nếu đề hỏi “thay cho gì”, ghi rõ từ ngữ hoặc ý được thay, rồi thay thử lại vào câu để kiểm tra.\n\nTỪ ĐỒNG NGHĨA\nLà những từ có nghĩa giống hoặc gần giống nhau. Chọn từ rồi thử đặt vào cả câu.\n• “Lan chăm chỉ học bài.” → có thể thay chăm chỉ bằng siêng năng.\nĐọc lại cả câu để kiểm tra nghĩa và cách dùng có hợp hoàn cảnh không.\n\nTỪ ĐA NGHĨA\nMột từ có các nghĩa liên quan với nhau. Giải thích từ ở từng chỗ dùng rồi tìm nét nghĩa chung.\n• Chân em: bộ phận cơ thể giúp đứng, đi → nghĩa gốc.\n• Chân bàn: bộ phận phía dưới đỡ bàn → nghĩa chuyển.\nCả hai đều có nét nghĩa là nâng đỡ.\nNếu phải đặt hai câu, mỗi câu cần có ngữ cảnh làm rõ một nghĩa khác nhau.",
+            "questions": [
+                {"q": "Trong câu “Ai đến?”, từ “ai” là đại từ dùng để làm gì?", "correct": "Để hỏi", "wrong": ["Để xưng hô", "Để thay thế", "Để liệt kê"]},
+                {"q": "“Lan hát hay. Tôi cũng vậy.” Từ “vậy” thay cho gì?", "correct": "Ý “hát hay”", "wrong": ["Lan", "Tôi", "Cũng"], "hint": "Thay thử lại vào câu: “Tôi cũng hát hay.”"},
+                {"q": "Trong câu “Tôi đang học bài.”, từ “tôi” dùng để làm gì?", "correct": "Để xưng hô", "wrong": ["Để hỏi", "Để thay thế cho ý đã nói", "Để nối câu"]},
+                {"q": "Từ nào đồng nghĩa với “chăm chỉ”?", "correct": "siêng năng", "wrong": ["lười biếng", "chăm sóc", "thông minh"]},
+                {"q": "Trong “chân bàn”, từ “chân” mang nghĩa gì?", "correct": "Nghĩa chuyển", "wrong": ["Nghĩa gốc", "Không có nghĩa", "Đồng nghĩa với “bàn”"], "explain": "Chân em là nghĩa gốc; chân bàn là nghĩa chuyển, cùng nét nghĩa nâng đỡ."},
+                {"q": "Nét nghĩa chung giữa “chân em” và “chân bàn” là gì?", "correct": "Nâng đỡ", "wrong": ["Di chuyển", "Màu sắc", "Kích thước"]}
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Từ điển – Dấu gạch ngang – Điệp từ, điệp ngữ",
+            "content": "SỬ DỤNG TỪ ĐIỂN\nTìm mục từ theo thứ tự bảng chữ cái → đọc các nghĩa và ví dụ → chọn nghĩa khớp nhất với câu văn.\nLưu ý: Cùng chữ đầu thì so chữ tiếp theo. Nếu từ có nhiều nghĩa thì đối chiếu từng nghĩa, không chọn vội nghĩa số 1. Đề cho trang từ điển thì đọc kĩ cả phần chú giải.\n\nDẤU GẠCH NGANG\nNhìn đúng vị trí dấu gạch ngang trong câu để biết nó đánh dấu gì:\n• Đánh dấu lời nói trực tiếp của nhân vật; đánh dấu các ý liệt kê.\n• Nối các từ nằm trong một liên danh (ví dụ: tuyến Hà Nội – Hải Phòng).\n• Đánh dấu phần chú thích, giải thích: “Lan – lớp trưởng lớp em – rất chăm chỉ.” (hai dấu gạch ngang đánh dấu phần giải thích Lan là ai).\nChỉ nêu đúng công dụng ứng với câu đề đang hỏi.\n\nĐIỆP TỪ, ĐIỆP NGỮ\nLặp lại từ hoặc cụm từ có dụng ý nghệ thuật: tìm chỗ lặp và điều được nhấn mạnh.\n• “Em yêu sân trường. Em yêu lớp học.” → lặp “Em yêu”, nhấn mạnh tình yêu tha thiết với trường lớp.\nMẫu trả lời: “Từ/cụm từ ... được lặp lại nhằm nhấn mạnh ...” (nêu rõ nội dung hoặc cảm xúc trong câu, đoạn đang đọc).",
+            "questions": [
+                {"q": "Hai từ cùng chữ cái đầu, tra từ điển thế nào?", "correct": "So tiếp chữ cái thứ hai", "wrong": ["Chọn từ ngắn hơn trước", "Mở ngẫu nhiên", "Chỉ xem nghĩa số 1"]},
+                {"q": "Từ cần tra có nhiều nghĩa. Con chọn nghĩa nào?", "correct": "Đối chiếu từng nghĩa, chọn nghĩa khớp nhất với câu văn", "wrong": ["Luôn chọn nghĩa số 1", "Chọn nghĩa dài nhất", "Chọn nghĩa cuối cùng"]},
+                {"q": "“Lan – lớp trưởng lớp em – rất chăm chỉ.” Dấu gạch ngang có công dụng gì?", "correct": "Đánh dấu phần chú thích, giải thích", "wrong": ["Đánh dấu lời nói trực tiếp", "Nối các từ trong một liên danh", "Đánh dấu ý liệt kê"]},
+                {"q": "“tuyến Hà Nội – Hải Phòng”: dấu gạch ngang dùng để làm gì?", "correct": "Nối các từ nằm trong một liên danh", "wrong": ["Đánh dấu phần chú thích", "Đánh dấu lời nói trực tiếp", "Kết thúc câu"]},
+                {"q": "“Em yêu sân trường. Em yêu lớp học.” Cụm từ nào được lặp lại?", "correct": "Em yêu", "wrong": ["sân trường", "lớp học", "yêu lớp"]},
+                {"q": "Điệp từ, điệp ngữ được dùng nhằm mục đích gì?", "correct": "Nhấn mạnh nội dung hoặc cảm xúc", "wrong": ["Làm câu dài hơn", "Thay thế cho từ đã nói", "Đặt câu hỏi"], "explain": "Mẫu: “Từ/cụm từ ... được lặp lại nhằm nhấn mạnh ...”."}
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Đặt câu và viết đoạn văn",
+            "content": "ĐẶT CÂU: Kiểm tra đủ 4 yếu tố\n1. Đúng từ/biện pháp đề yêu cầu.\n2. Đúng chủ đề.\n3. Câu đủ ý.\n4. Viết hoa đầu câu và có dấu kết thúc câu.\nNếu đề yêu cầu gạch chân từ vừa dùng, làm đủ bước đó.\nTự thử: Viết một câu giới thiệu người bạn của em, có dùng dấu gạch ngang để đánh dấu phần chú thích. Gạch chân phần chú thích đó.\n\nCHỌN ĐỀ THÔNG MINH\nĐọc kĩ cả hai đề. Chọn đề con nhớ rõ nhân vật/tác phẩm và nhiều chi tiết nhất. Khoanh tròn kiểu đoạn – đối tượng – yêu cầu riêng. Chỉ làm một đề; tuân thủ số câu hoặc số chữ nếu đề có nêu.\nMột đoạn văn gồm 3 phần: Mở đầu → Triển khai → Kết thúc.\n\n• Giới thiệu nhân vật trong sách: Mở đầu nêu tên nhân vật, tên sách (tên tác giả nếu biết chắc). Triển khai: nét nổi bật → việc làm, lời nói cho thấy nét ấy → nhận xét của con. Kết thúc: tình cảm hoặc điều học được. Gợi ý: “Em ấn tượng với ... vì ... Điều đó thể hiện qua việc ...”\n• Giới thiệu nhân vật phim hoạt hình: Mở đầu nêu tên nhân vật và đúng tên phim. Triển khai: dáng vẻ, hoạt động, tính cách nổi bật → chi tiết/cảnh phim đã xem. Chọn chi tiết tiêu biểu, không kể lại toàn bộ phim. Kết thúc: nhận xét, tình cảm.\n• Cảm xúc về câu chuyện: Mở đầu nêu tên câu chuyện và cảm xúc chung. Triển khai: sự việc, lời nói, hành động khiến con xúc động, yêu mến, khâm phục → giải thích vì sao. Kết thúc: điều còn đọng lại. Gợi ý: “Em đặc biệt ... khi ... vì chi tiết ấy ...”\n• Cảm xúc về bài thơ: Mở đầu nêu tên bài thơ, tác giả (nếu biết chắc) và cảm xúc chung. Triển khai: hình ảnh, câu thơ, từ ngữ gây ấn tượng → con hình dung được gì, cảm thấy thế nào, vì sao. Trích thơ phải chép thật chính xác. Kết thúc: cảm nghĩ còn đọng lại. Gợi ý: “Hình ảnh ... khiến em ... bởi ...”\n\nNHÁP BA Ý RỒI MỚI VIẾT\nMở đầu: viết về ai / tác phẩm nào? – Triển khai: nét nổi bật / cảm xúc + chi tiết làm rõ – Kết thúc: con nghĩ gì, cảm thấy gì?\nTự soát dàn ý: Giới thiệu nhân vật → phải có đặc điểm và chi tiết làm rõ. Nêu cảm xúc → phải có cảm xúc, chi tiết và lí do. Câu nào chưa làm rõ ý chính thì sửa hoặc bỏ.\n\nDIỄN ĐẠT CỤ THỂ\n✗ Chung chung: Em thích bài thơ “Tuổi Ngựa” vì bài thơ rất hay.\n✓ Cụ thể: Em xúc động trước tình yêu mẹ của bạn nhỏ trong bài thơ “Tuổi Ngựa” của Xuân Quỳnh. Dù mong được đi nhiều nơi, bạn vẫn luôn hướng về mẹ. Điều đó khiến em thêm trân trọng tình yêu thương trong gia đình.\nBí quyết: đủ 3 điều – (1) cảm xúc → (2) chi tiết → (3) điều gợi ra.",
+            "questions": [
+                {"q": "Câu nào sau đây KHÔNG phải một trong 4 yếu tố khi đặt câu?", "correct": "Câu phải thật dài", "wrong": ["Đúng từ/biện pháp đề yêu cầu", "Đúng chủ đề", "Viết hoa đầu câu và có dấu kết thúc câu"]},
+                {"q": "Một đoạn văn gồm mấy phần?", "correct": "3 phần: Mở đầu → Triển khai → Kết thúc", "wrong": ["2 phần: Mở đầu → Kết thúc", "1 phần duy nhất", "5 phần"]},
+                {"q": "Có hai đề viết. Con nên chọn đề thế nào?", "correct": "Chọn đề con nhớ rõ nhân vật/tác phẩm và nhiều chi tiết nhất", "wrong": ["Làm cả hai đề cho chắc", "Chọn đề ngắn hơn", "Chọn đề bạn bên cạnh chọn"]},
+                {"q": "Khi giới thiệu nhân vật phim hoạt hình, con nên tránh điều gì?", "correct": "Kể lại toàn bộ bộ phim", "wrong": ["Nêu tên nhân vật", "Chọn chi tiết tiêu biểu", "Nêu tình cảm của con"]},
+                {"q": "Câu nào diễn đạt cụ thể hơn?", "correct": "Em xúc động trước tình yêu mẹ của bạn nhỏ trong bài thơ “Tuổi Ngựa”: dù mong đi nhiều nơi, bạn vẫn luôn hướng về mẹ.", "wrong": ["Em thích bài thơ “Tuổi Ngựa” vì bài thơ rất hay.", "Bài thơ “Tuổi Ngựa” hay lắm.", "Em thấy bài thơ được."], "explain": "Câu cụ thể có cảm xúc, chi tiết và điều gợi ra."},
+                {"q": "Khi trích thơ trong đoạn văn cảm xúc, con cần lưu ý gì?", "correct": "Chép thật chính xác", "wrong": ["Có thể sửa cho vần hơn", "Chỉ cần nhớ đại ý", "Không bao giờ được trích thơ"]},
+                {"q": "Đoạn văn nêu cảm xúc cần có đủ những gì?", "correct": "Cảm xúc, chi tiết và lí do", "wrong": ["Chỉ cần cảm xúc", "Tóm tắt toàn bộ câu chuyện", "Tên nhiều tác phẩm khác"]}
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Soát bài và đọc thành tiếng",
+            "content": "SOÁT BÀI: Thấy thiếu gì, sửa ngay\n• Đủ câu, đủ việc: So từng câu trả lời với việc đề yêu cầu và số ý cần có. Thiếu ý nào thì bổ sung đúng phần còn thiếu.\n• Có căn cứ, có lí do: Câu hỏi “Vì sao?” bắt buộc phải có lí do. Lời nhận xét cần có chi tiết từ bài đọc. Nêu công dụng hay tác dụng phải gắn trực tiếp với từ/câu đang được hỏi.\n• Đoạn văn có ý rõ: Đoạn giới thiệu – bớt kể chuyện dài dòng, thêm nét nổi bật và chi tiết làm rõ. Đoạn cảm xúc – thêm từ ngữ bộc lộ cảm xúc, chi tiết gây cảm xúc và lí do.\n• Đúng hình thức đoạn: Lùi đầu dòng ở câu mở đoạn; viết các câu liền mạch thành một đoạn. Kiểm tra lại tên nhân vật, tên tác phẩm, yêu cầu riêng và dung lượng trên đề.\n• Câu và chính tả: Đọc thầm từng câu: có thiếu ý hay lặp từ không cần thiết không? Sửa dấu câu, viết hoa, dấu thanh, âm/vần dễ nhầm. Chữ viết rõ ràng; ghi đủ thông tin bài làm.\n\nĐỌC THÀNH TIẾNG VÀ TRẢ LỜI CÂU HỎI\n• Đọc đúng tiếng, rõ lời, ngắt nghỉ đúng chỗ theo dấu câu và theo ý; không đọc vội.\n• Thể hiện giọng đọc phù hợp với lời nhân vật hoặc cảm xúc của đoạn văn, bài thơ.\n• Nghe hết câu hỏi của thầy/cô, tìm đúng ý trong bài rồi trả lời thành câu đầy đủ, rõ ràng.",
+            "questions": [
+                {"q": "Câu trả lời cho câu hỏi “Vì sao?” bắt buộc phải có gì?", "correct": "Lí do", "wrong": ["Tên tác giả", "Một câu thơ", "Dấu gạch ngang"]},
+                {"q": "Câu mở đoạn của đoạn văn cần trình bày thế nào?", "correct": "Lùi đầu dòng", "wrong": ["Viết sát lề", "Viết in hoa toàn bộ", "Gạch chân"]},
+                {"q": "Đoạn giới thiệu nhân vật bị kể chuyện dài dòng. Con sửa thế nào?", "correct": "Bớt kể chuyện, thêm nét nổi bật và chi tiết làm rõ", "wrong": ["Kể thêm cho đủ dài", "Xóa hết viết lại đề khác", "Giữ nguyên"]},
+                {"q": "Khi đọc thành tiếng, con cần ngắt nghỉ thế nào?", "correct": "Đúng chỗ theo dấu câu và theo ý", "wrong": ["Đọc thật nhanh không nghỉ", "Nghỉ sau mỗi từ", "Chỉ nghỉ khi hết trang"]},
+                {"q": "Trả lời câu hỏi của thầy/cô sau khi đọc thành tiếng thế nào?", "correct": "Nghe hết câu hỏi, tìm đúng ý trong bài, trả lời thành câu đầy đủ", "wrong": ["Trả lời ngay một từ", "Đọc lại cả bài", "Chờ thầy/cô gợi ý"]}
+            ]
+        }
+    ]
+}
