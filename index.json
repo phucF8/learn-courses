@@ -5,5 +5,6 @@
     { "id": "cong-nghe-lop-5", "title": "Công nghệ lớp 5 (HK1)", "version": 1, "file": "cong-nghe-lop-5.json" },
     { "id": "khoa-hoc-lop-5", "title": "Khoa học lớp 5 (HK1)", "version": 1, "file": "khoa-hoc-lop-5.json" },
     { "id": "su-dia-lop-5", "title": "Lịch sử và Địa lí lớp 5 (HK1)", "version": 1, "file": "su-dia-lop-5.json" },
-    { "id": "tieng-viet-lop-5", "title": "Tiếng Việt lớp 5 (HK1)", "version": 1, "file": "tieng-viet-lop-5.json" }
+    { "id": "tieng-viet-lop-5", "title": "Tiếng Việt lớp 5 (HK1)", "version": 1, "file": "tieng-viet-lop-5.json" },
+    { "id": "van-lop-5", "title": "Tập làm văn lớp 5 (HK1)", "version": 1, "file": "van-lop-5.json" }
 ]
