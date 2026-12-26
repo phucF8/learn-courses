@@ -43,7 +43,40 @@
                         "$\\dfrac{2}{3}$"
                     ],
                     "explain": "Chia cả tử và mẫu cho $6$: $\\dfrac{18 : 6}{24 : 6} = \\dfrac{3}{4}$. Các phân số $\\dfrac{9}{12}$ và $\\dfrac{6}{8}$ bằng $\\dfrac{3}{4}$ nhưng **chưa tối giản**.",
-                    "hint": "Tìm số lớn nhất mà cả $18$ và $24$ đều chia hết."
+                    "hint": "Tìm số lớn nhất mà cả $18$ và $24$ đều chia hết.",
+                    "skill": "rut-gon"
+                },
+                {
+                    "q": "Rút gọn $\\dfrac{20}{30}$ thành phân số tối giản.",
+                    "correct": "$\\dfrac{2}{3}$",
+                    "wrong": [
+                        "$\\dfrac{10}{15}$",
+                        "$\\dfrac{4}{6}$",
+                        "$\\dfrac{3}{5}$"
+                    ],
+                    "explain": "Chia cả tử và mẫu cho $10$: $\\dfrac{20 : 10}{30 : 10} = \\dfrac{2}{3}$.",
+                    "skill": "rut-gon"
+                },
+                {
+                    "type": "input",
+                    "q": "Rút gọn $\\dfrac{12}{16}$ thành phân số tối giản (viết dạng a/b).",
+                    "correct": "3/4",
+                    "explain": "Chia cả tử và mẫu cho $4$: $\\dfrac{12}{16} = \\dfrac{3}{4}$.",
+                    "skill": "rut-gon"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những phân số nào bằng $\\dfrac{2}{3}$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$\\dfrac{4}{6}$",
+                        "$\\dfrac{10}{15}$"
+                    ],
+                    "wrong": [
+                        "$\\dfrac{3}{4}$",
+                        "$\\dfrac{6}{12}$"
+                    ],
+                    "explain": "$\\dfrac{4}{6}$ chia $2$ và $\\dfrac{10}{15}$ chia $5$ đều được $\\dfrac{2}{3}$. Còn $\\dfrac{6}{12} = \\dfrac{1}{2}$.",
+                    "skill": "rut-gon"
                 },
                 {
                     "q": "$\\dfrac{1}{2} + \\dfrac{1}{3} = ?$",
@@ -54,7 +87,27 @@
                         "$\\dfrac{1}{6}$"
                     ],
                     "explain": "Quy đồng: $\\dfrac{1}{2} = \\dfrac{3}{6}$, $\\dfrac{1}{3} = \\dfrac{2}{6}$. Cộng: $\\dfrac{3}{6} + \\dfrac{2}{6} = \\dfrac{5}{6}$. **Không** được cộng tử với tử, mẫu với mẫu.",
-                    "hint": "Quy đồng mẫu số trước."
+                    "hint": "Quy đồng mẫu số trước.",
+                    "skill": "cong-phan-so"
+                },
+                {
+                    "q": "$\\dfrac{1}{4} + \\dfrac{2}{3} = ?$",
+                    "correct": "$\\dfrac{11}{12}$",
+                    "wrong": [
+                        "$\\dfrac{3}{7}$",
+                        "$\\dfrac{3}{12}$",
+                        "$\\dfrac{2}{12}$"
+                    ],
+                    "explain": "Quy đồng: $\\dfrac{3}{12} + \\dfrac{8}{12} = \\dfrac{11}{12}$.",
+                    "hint": "Quy đồng mẫu số trước.",
+                    "skill": "cong-phan-so"
+                },
+                {
+                    "type": "input",
+                    "q": "$\\dfrac{2}{5} + \\dfrac{1}{2} = ?$ (viết dạng a/b)",
+                    "correct": "9/10",
+                    "explain": "Quy đồng: $\\dfrac{4}{10} + \\dfrac{5}{10} = \\dfrac{9}{10}$.",
+                    "skill": "cong-phan-so"
                 },
                 {
                     "q": "$\\dfrac{2}{3} \\times \\dfrac{3}{4} = ?$",
@@ -64,7 +117,26 @@
                         "$\\dfrac{8}{9}$",
                         "$\\dfrac{6}{7}$"
                     ],
-                    "explain": "$\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{2 \\times 3}{3 \\times 4} = \\dfrac{6}{12} = \\dfrac{1}{2}$."
+                    "explain": "$\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{2 \\times 3}{3 \\times 4} = \\dfrac{6}{12} = \\dfrac{1}{2}$.",
+                    "skill": "nhan-phan-so"
+                },
+                {
+                    "q": "$\\dfrac{3}{5} \\times \\dfrac{5}{6} = ?$",
+                    "correct": "$\\dfrac{1}{2}$",
+                    "wrong": [
+                        "$\\dfrac{8}{11}$",
+                        "$\\dfrac{18}{25}$",
+                        "$\\dfrac{5}{6}$"
+                    ],
+                    "explain": "$\\dfrac{3 \\times 5}{5 \\times 6} = \\dfrac{15}{30} = \\dfrac{1}{2}$.",
+                    "skill": "nhan-phan-so"
+                },
+                {
+                    "type": "input",
+                    "q": "$\\dfrac{4}{5} \\times \\dfrac{1}{2} = ?$ (phân số tối giản, dạng a/b)",
+                    "correct": "2/5",
+                    "explain": "$\\dfrac{4 \\times 1}{5 \\times 2} = \\dfrac{4}{10} = \\dfrac{2}{5}$.",
+                    "skill": "nhan-phan-so"
                 },
                 {
                     "q": "$\\dfrac{3}{4} : \\dfrac{1}{2} = ?$",
@@ -75,7 +147,30 @@
                         "$\\dfrac{4}{6}$"
                     ],
                     "explain": "Nhân với phân số đảo ngược: $\\dfrac{3}{4} \\times \\dfrac{2}{1} = \\dfrac{6}{4} = \\dfrac{3}{2}$. Đáp án $\\dfrac{3}{8}$ là kết quả của phép **nhân**, không phải phép chia.",
-                    "hint": "Chia cho một phân số là nhân với phân số đảo ngược của nó."
+                    "hint": "Chia cho một phân số là nhân với phân số đảo ngược của nó.",
+                    "skill": "chia-phan-so"
+                },
+                {
+                    "q": "$\\dfrac{2}{3} : \\dfrac{1}{4} = ?$",
+                    "correct": "$\\dfrac{8}{3}$",
+                    "wrong": [
+                        "$\\dfrac{2}{12}$",
+                        "$\\dfrac{1}{6}$",
+                        "$\\dfrac{3}{8}$"
+                    ],
+                    "explain": "$\\dfrac{2}{3} \\times \\dfrac{4}{1} = \\dfrac{8}{3}$. Đáp án $\\dfrac{2}{12}$ là phép **nhân**.",
+                    "hint": "Nhân với phân số đảo ngược.",
+                    "skill": "chia-phan-so"
+                },
+                {
+                    "type": "input",
+                    "q": "$\\dfrac{1}{2} : \\dfrac{1}{4} = ?$",
+                    "correct": "2",
+                    "accept": [
+                        "2/1"
+                    ],
+                    "explain": "$\\dfrac{1}{2} \\times \\dfrac{4}{1} = \\dfrac{4}{2} = 2$.",
+                    "skill": "chia-phan-so"
                 },
                 {
                     "q": "Hỗn số $2\\dfrac{3}{4}$ bằng phân số nào?",
@@ -85,7 +180,40 @@
                         "$\\dfrac{5}{4}$",
                         "$\\dfrac{6}{4}$"
                     ],
-                    "explain": "Tử số $= 2 \\times 4 + 3 = 11$, mẫu số giữ nguyên là $4$: $2\\dfrac{3}{4} = \\dfrac{11}{4}$."
+                    "explain": "Tử số $= 2 \\times 4 + 3 = 11$, mẫu số giữ nguyên là $4$: $2\\dfrac{3}{4} = \\dfrac{11}{4}$.",
+                    "skill": "hon-so"
+                },
+                {
+                    "q": "Hỗn số $3\\dfrac{1}{5}$ bằng phân số nào?",
+                    "correct": "$\\dfrac{16}{5}$",
+                    "wrong": [
+                        "$\\dfrac{31}{5}$",
+                        "$\\dfrac{4}{5}$",
+                        "$\\dfrac{8}{5}$"
+                    ],
+                    "explain": "Tử số $= 3 \\times 5 + 1 = 16$: $3\\dfrac{1}{5} = \\dfrac{16}{5}$.",
+                    "skill": "hon-so"
+                },
+                {
+                    "type": "input",
+                    "q": "$1\\dfrac{2}{3} = \\dfrac{?}{3}$. Số cần điền là:",
+                    "correct": "5",
+                    "explain": "Tử số $= 1 \\times 3 + 2 = 5$.",
+                    "skill": "hon-so"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những phân số nào bằng hỗn số $2\\dfrac{1}{2}$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$\\dfrac{5}{2}$",
+                        "$\\dfrac{10}{4}$"
+                    ],
+                    "wrong": [
+                        "$\\dfrac{21}{2}$",
+                        "$\\dfrac{3}{2}$"
+                    ],
+                    "explain": "$2\\dfrac{1}{2} = \\dfrac{2 \\times 2 + 1}{2} = \\dfrac{5}{2} = \\dfrac{10}{4}$.",
+                    "skill": "hon-so"
                 }
             ]
         },
@@ -102,7 +230,29 @@
                         "$7{,}100$",
                         "$0{,}007$"
                     ],
-                    "explain": "$\\dfrac{1}{100} = 0{,}01$, nên $\\dfrac{7}{100} = 0{,}07$ ($7$ ở hàng phần trăm)."
+                    "explain": "$\\dfrac{1}{100} = 0{,}01$, nên $\\dfrac{7}{100} = 0{,}07$ ($7$ ở hàng phần trăm).",
+                    "skill": "phan-so-thap-phan"
+                },
+                {
+                    "q": "$\\dfrac{9}{1000}$ viết dưới dạng số thập phân là:",
+                    "correct": "$0{,}009$",
+                    "wrong": [
+                        "$0{,}9$",
+                        "$0{,}09$",
+                        "$9{,}1000$"
+                    ],
+                    "explain": "$\\dfrac{1}{1000} = 0{,}001$, nên $\\dfrac{9}{1000} = 0{,}009$.",
+                    "skill": "phan-so-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "$\\dfrac{3}{10}$ viết dưới dạng số thập phân là:",
+                    "correct": "0,3",
+                    "accept": [
+                        "0.3"
+                    ],
+                    "explain": "$\\dfrac{1}{10} = 0{,}1$, nên $\\dfrac{3}{10} = 0{,}3$.",
+                    "skill": "phan-so-thap-phan"
                 },
                 {
                     "q": "Trong số $12{,}345$, chữ số $4$ thuộc hàng nào?",
@@ -112,7 +262,33 @@
                         "Hàng phần nghìn",
                         "Hàng chục"
                     ],
-                    "explain": "Sau dấu phẩy lần lượt là hàng phần mười ($3$), phần trăm ($4$), phần nghìn ($5$)."
+                    "explain": "Sau dấu phẩy lần lượt là hàng phần mười ($3$), phần trăm ($4$), phần nghìn ($5$).",
+                    "skill": "hang-thap-phan"
+                },
+                {
+                    "q": "Trong số $5{,}678$, chữ số $8$ thuộc hàng nào?",
+                    "correct": "Hàng phần nghìn",
+                    "wrong": [
+                        "Hàng phần mười",
+                        "Hàng phần trăm",
+                        "Hàng đơn vị"
+                    ],
+                    "explain": "Sau dấu phẩy: phần mười ($6$), phần trăm ($7$), phần nghìn ($8$).",
+                    "skill": "hang-thap-phan"
+                },
+                {
+                    "type": "multi",
+                    "q": "Trong số $3{,}141$, chữ số $1$ đứng ở những hàng nào? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "Hàng phần mười",
+                        "Hàng phần nghìn"
+                    ],
+                    "wrong": [
+                        "Hàng phần trăm",
+                        "Hàng đơn vị"
+                    ],
+                    "explain": "Sau dấu phẩy: phần mười ($1$), phần trăm ($4$), phần nghìn ($1$).",
+                    "skill": "hang-thap-phan"
                 },
                 {
                     "q": "Số nào lớn nhất?",
@@ -123,7 +299,43 @@
                         "$0{,}09$"
                     ],
                     "explain": "Các số đều có phần nguyên $0$. So sánh hàng phần mười: $0{,}9$ có chữ số $9$ là lớn nhất.",
-                    "hint": "Nhiều chữ số hơn không có nghĩa là lớn hơn."
+                    "hint": "Nhiều chữ số hơn không có nghĩa là lớn hơn.",
+                    "skill": "so-sanh-thap-phan"
+                },
+                {
+                    "q": "Số nào bé nhất?",
+                    "correct": "$0{,}405$",
+                    "wrong": [
+                        "$0{,}45$",
+                        "$0{,}5$",
+                        "$0{,}54$"
+                    ],
+                    "explain": "Hàng phần mười: $0{,}5$ và $0{,}54$ có $5$; $0{,}45$ và $0{,}405$ có $4$. So hàng phần trăm: $0 < 5$ nên $0{,}405$ bé nhất.",
+                    "skill": "so-sanh-thap-phan"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những số nào lớn hơn $0{,}7$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$0{,}75$",
+                        "$0{,}8$"
+                    ],
+                    "wrong": [
+                        "$0{,}699$",
+                        "$0{,}07$"
+                    ],
+                    "explain": "$0{,}75 > 0{,}70$ và $0{,}8 > 0{,}7$. Còn $0{,}699$ có hàng phần mười là $6 < 7$, và $0{,}07$ có hàng phần mười là $0$.",
+                    "skill": "so-sanh-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "Số lớn nhất trong các số $2{,}09$; $2{,}1$; $2{,}099$ là:",
+                    "correct": "2,1",
+                    "accept": [
+                        "2.1"
+                    ],
+                    "explain": "Hàng phần mười: $2{,}1$ có $1$, hai số kia có $0$.",
+                    "skill": "so-sanh-thap-phan"
                 },
                 {
                     "q": "So sánh $3{,}50$ và $3{,}5$.",
@@ -133,7 +345,33 @@
                         "$3{,}50 < 3{,}5$",
                         "Không so sánh được"
                     ],
-                    "explain": "Chữ số $0$ ở tận cùng bên phải phần thập phân không làm thay đổi giá trị."
+                    "explain": "Chữ số $0$ ở tận cùng bên phải phần thập phân không làm thay đổi giá trị.",
+                    "skill": "so-0-tan-cung"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những số nào bằng $4{,}2$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$4{,}20$",
+                        "$4{,}200$"
+                    ],
+                    "wrong": [
+                        "$4{,}02$",
+                        "$42$"
+                    ],
+                    "explain": "Thêm chữ số $0$ vào tận cùng bên phải phần thập phân không đổi giá trị. $4{,}02$ thì khác vì $0$ chen vào giữa.",
+                    "skill": "so-0-tan-cung"
+                },
+                {
+                    "q": "Bỏ các chữ số $0$ tận cùng của $6{,}500$, ta được:",
+                    "correct": "$6{,}5$",
+                    "wrong": [
+                        "$6{,}05$",
+                        "$65$",
+                        "$0{,}65$"
+                    ],
+                    "explain": "$6{,}500 = 6{,}50 = 6{,}5$.",
+                    "skill": "so-0-tan-cung"
                 },
                 {
                     "q": "Hỗn số $2\\dfrac{3}{10}$ viết thành số thập phân là:",
@@ -143,7 +381,29 @@
                         "$23{,}10$",
                         "$0{,}23$"
                     ],
-                    "explain": "Phần nguyên là $2$, còn $\\dfrac{3}{10} = 0{,}3$, nên $2\\dfrac{3}{10} = 2{,}3$."
+                    "explain": "Phần nguyên là $2$, còn $\\dfrac{3}{10} = 0{,}3$, nên $2\\dfrac{3}{10} = 2{,}3$.",
+                    "skill": "hon-so-thap-phan"
+                },
+                {
+                    "q": "Hỗn số $4\\dfrac{7}{100}$ viết thành số thập phân là:",
+                    "correct": "$4{,}07$",
+                    "wrong": [
+                        "$4{,}7$",
+                        "$47{,}100$",
+                        "$0{,}47$"
+                    ],
+                    "explain": "$\\dfrac{7}{100} = 0{,}07$, nên $4\\dfrac{7}{100} = 4{,}07$.",
+                    "skill": "hon-so-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "Hỗn số $1\\dfrac{5}{10}$ viết thành số thập phân là:",
+                    "correct": "1,5",
+                    "accept": [
+                        "1.5"
+                    ],
+                    "explain": "$\\dfrac{5}{10} = 0{,}5$, nên $1\\dfrac{5}{10} = 1{,}5$.",
+                    "skill": "hon-so-thap-phan"
                 }
             ]
         },
@@ -161,7 +421,30 @@
                         "$6{,}35$"
                     ],
                     "explain": "Đặt thẳng dấu phẩy: $4{,}75 + 2{,}60 = 7{,}35$. Đáp án $5{,}01$ là lỗi đặt lệch cột ($4{,}75 + 0{,}26$).",
-                    "hint": "Viết $2{,}6$ thành $2{,}60$ rồi cộng."
+                    "hint": "Viết $2{,}6$ thành $2{,}60$ rồi cộng.",
+                    "skill": "cong-thap-phan"
+                },
+                {
+                    "q": "$3{,}8 + 1{,}25 = ?$",
+                    "correct": "$5{,}05$",
+                    "wrong": [
+                        "$5{,}5$",
+                        "$1{,}63$",
+                        "$4{,}05$"
+                    ],
+                    "explain": "Đặt thẳng dấu phẩy: $3{,}80 + 1{,}25 = 5{,}05$. Đáp án $1{,}63$ là đặt lệch cột.",
+                    "hint": "Viết $3{,}8$ thành $3{,}80$.",
+                    "skill": "cong-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "$5{,}4 + 2{,}75 = ?$",
+                    "correct": "8,15",
+                    "accept": [
+                        "8.15"
+                    ],
+                    "explain": "$5{,}40 + 2{,}75 = 8{,}15$.",
+                    "skill": "cong-thap-phan"
                 },
                 {
                     "q": "$2{,}5 \\times 1{,}2 = ?$",
@@ -171,7 +454,30 @@
                         "$0{,}3$",
                         "$3{,}7$"
                     ],
-                    "explain": "$25 \\times 12 = 300$. Hai thừa số có tổng $2$ chữ số thập phân $\\rightarrow 3{,}00 = 3$."
+                    "explain": "$25 \\times 12 = 300$. Hai thừa số có tổng $2$ chữ số thập phân $\\rightarrow 3{,}00 = 3$.",
+                    "skill": "nhan-thap-phan"
+                },
+                {
+                    "q": "$1{,}5 \\times 0{,}4 = ?$",
+                    "correct": "$0{,}6$",
+                    "wrong": [
+                        "$6$",
+                        "$0{,}06$",
+                        "$1{,}9$"
+                    ],
+                    "explain": "$15 \\times 4 = 60$, có $2$ chữ số thập phân $\\rightarrow 0{,}60 = 0{,}6$.",
+                    "skill": "nhan-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "$3{,}2 \\times 2{,}5 = ?$",
+                    "correct": "8",
+                    "accept": [
+                        "8,0",
+                        "8,00"
+                    ],
+                    "explain": "$32 \\times 25 = 800$, có $2$ chữ số thập phân $\\rightarrow 8{,}00 = 8$.",
+                    "skill": "nhan-thap-phan"
                 },
                 {
                     "q": "$3{,}45 \\times 100 = ?$",
@@ -181,7 +487,43 @@
                         "$3450$",
                         "$0{,}0345$"
                     ],
-                    "explain": "Nhân với $100$: chuyển dấu phẩy sang phải $2$ chữ số $\\rightarrow 345$."
+                    "explain": "Nhân với $100$: chuyển dấu phẩy sang phải $2$ chữ số $\\rightarrow 345$.",
+                    "skill": "nhan-10-100"
+                },
+                {
+                    "q": "$0{,}072 \\times 1000 = ?$",
+                    "correct": "$72$",
+                    "wrong": [
+                        "$7{,}2$",
+                        "$0{,}72$",
+                        "$720$"
+                    ],
+                    "explain": "Nhân với $1000$: chuyển dấu phẩy sang phải $3$ chữ số $\\rightarrow 72$.",
+                    "skill": "nhan-10-100"
+                },
+                {
+                    "type": "input",
+                    "q": "$1{,}08 \\times 10 = ?$",
+                    "correct": "10,8",
+                    "accept": [
+                        "10.8"
+                    ],
+                    "explain": "Chuyển dấu phẩy sang phải $1$ chữ số $\\rightarrow 10{,}8$.",
+                    "skill": "nhan-10-100"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những phép tính nào có kết quả bằng $56$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$5{,}6 \\times 10$",
+                        "$0{,}56 \\times 100$"
+                    ],
+                    "wrong": [
+                        "$56 \\times 10$",
+                        "$0{,}056 \\times 100$"
+                    ],
+                    "explain": "$5{,}6 \\times 10 = 56$, $0{,}56 \\times 100 = 56$. Còn $56 \\times 10 = 560$, $0{,}056 \\times 100 = 5{,}6$.",
+                    "skill": "nhan-10-100"
                 },
                 {
                     "q": "$12{,}6 : 10 = ?$",
@@ -191,7 +533,29 @@
                         "$0{,}126$",
                         "$12{,}06$"
                     ],
-                    "explain": "Chia cho $10$: chuyển dấu phẩy sang trái $1$ chữ số $\\rightarrow 1{,}26$."
+                    "explain": "Chia cho $10$: chuyển dấu phẩy sang trái $1$ chữ số $\\rightarrow 1{,}26$.",
+                    "skill": "chia-10-100"
+                },
+                {
+                    "q": "$45{,}3 : 100 = ?$",
+                    "correct": "$0{,}453$",
+                    "wrong": [
+                        "$4530$",
+                        "$4{,}53$",
+                        "$0{,}0453$"
+                    ],
+                    "explain": "Chia cho $100$: chuyển dấu phẩy sang trái $2$ chữ số $\\rightarrow 0{,}453$.",
+                    "skill": "chia-10-100"
+                },
+                {
+                    "type": "input",
+                    "q": "$7{,}2 : 10 = ?$",
+                    "correct": "0,72",
+                    "accept": [
+                        "0.72"
+                    ],
+                    "explain": "Chuyển dấu phẩy sang trái $1$ chữ số $\\rightarrow 0{,}72$.",
+                    "skill": "chia-10-100"
                 },
                 {
                     "q": "$9{,}6 : 0{,}4 = ?$",
@@ -202,7 +566,27 @@
                         "$240$"
                     ],
                     "explain": "Chuyển dấu phẩy của cả hai số sang phải $1$ chữ số: $96 : 4 = 24$.",
-                    "hint": "Biến số chia $0{,}4$ thành số tự nhiên trước."
+                    "hint": "Biến số chia $0{,}4$ thành số tự nhiên trước.",
+                    "skill": "chia-so-thap-phan"
+                },
+                {
+                    "q": "$7{,}5 : 0{,}25 = ?$",
+                    "correct": "$30$",
+                    "wrong": [
+                        "$3$",
+                        "$0{,}3$",
+                        "$300$"
+                    ],
+                    "explain": "Chuyển dấu phẩy của cả hai số sang phải $2$ chữ số: $750 : 25 = 30$.",
+                    "hint": "Biến số chia $0{,}25$ thành số tự nhiên trước.",
+                    "skill": "chia-so-thap-phan"
+                },
+                {
+                    "type": "input",
+                    "q": "$4{,}8 : 0{,}6 = ?$",
+                    "correct": "8",
+                    "explain": "Chuyển dấu phẩy sang phải $1$ chữ số: $48 : 6 = 8$.",
+                    "skill": "chia-so-thap-phan"
                 }
             ]
         },
@@ -219,7 +603,43 @@
                         "$25\\%$",
                         "$43\\%$"
                     ],
-                    "explain": "$\\dfrac{3}{4} = \\dfrac{75}{100} = 75\\%$."
+                    "explain": "$\\dfrac{3}{4} = \\dfrac{75}{100} = 75\\%$.",
+                    "skill": "phan-so-ra-phan-tram"
+                },
+                {
+                    "q": "$\\dfrac{2}{5}$ bằng bao nhiêu phần trăm?",
+                    "correct": "$40\\%$",
+                    "wrong": [
+                        "$25\\%$",
+                        "$20\\%$",
+                        "$52\\%$"
+                    ],
+                    "explain": "$\\dfrac{2}{5} = \\dfrac{40}{100} = 40\\%$.",
+                    "skill": "phan-so-ra-phan-tram"
+                },
+                {
+                    "type": "input",
+                    "q": "$\\dfrac{1}{4}$ bằng bao nhiêu phần trăm? (chỉ ghi số)",
+                    "correct": "25",
+                    "accept": [
+                        "25%"
+                    ],
+                    "explain": "$\\dfrac{1}{4} = \\dfrac{25}{100} = 25\\%$.",
+                    "skill": "phan-so-ra-phan-tram"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những cách viết nào bằng $50\\%$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$\\dfrac{1}{2}$",
+                        "$0{,}5$"
+                    ],
+                    "wrong": [
+                        "$\\dfrac{1}{5}$",
+                        "$5{,}0$"
+                    ],
+                    "explain": "$50\\% = \\dfrac{50}{100} = \\dfrac{1}{2} = 0{,}5$.",
+                    "skill": "phan-so-ra-phan-tram"
                 },
                 {
                     "q": "Tỉ số phần trăm của $12$ và $48$ là:",
@@ -230,7 +650,30 @@
                         "$4\\%$"
                     ],
                     "explain": "$12 : 48 = 0{,}25 = 25\\%$. Đáp án $400\\%$ là lấy ngược $48 : 12$.",
-                    "hint": "Lấy số thứ nhất chia số thứ hai."
+                    "hint": "Lấy số thứ nhất chia số thứ hai.",
+                    "skill": "ti-so-phan-tram"
+                },
+                {
+                    "q": "Tỉ số phần trăm của $18$ và $40$ là:",
+                    "correct": "$45\\%$",
+                    "wrong": [
+                        "$22\\%$",
+                        "$58\\%$",
+                        "$4{,}5\\%$"
+                    ],
+                    "explain": "$18 : 40 = 0{,}45 = 45\\%$. Đáp án $4{,}5\\%$ là nhân nhầm với $10$ thay vì $100$.",
+                    "hint": "Lấy số thứ nhất chia số thứ hai.",
+                    "skill": "ti-so-phan-tram"
+                },
+                {
+                    "type": "input",
+                    "q": "Tỉ số phần trăm của $7$ và $20$ là bao nhiêu phần trăm? (chỉ ghi số)",
+                    "correct": "35",
+                    "accept": [
+                        "35%"
+                    ],
+                    "explain": "$7 : 20 = 0{,}35 = 35\\%$.",
+                    "skill": "ti-so-phan-tram"
                 },
                 {
                     "q": "$20\\%$ của $150$ là:",
@@ -240,7 +683,26 @@
                         "$7{,}5$",
                         "$300$"
                     ],
-                    "explain": "$150 \\times 20 : 100 = 30$."
+                    "explain": "$150 \\times 20 : 100 = 30$.",
+                    "skill": "tim-phan-tram-cua-so"
+                },
+                {
+                    "q": "$25\\%$ của $80$ là:",
+                    "correct": "$20$",
+                    "wrong": [
+                        "$320$",
+                        "$3{,}2$",
+                        "$55$"
+                    ],
+                    "explain": "$80 \\times 25 : 100 = 20$.",
+                    "skill": "tim-phan-tram-cua-so"
+                },
+                {
+                    "type": "input",
+                    "q": "$10\\%$ của $350$ là:",
+                    "correct": "35",
+                    "explain": "$350 \\times 10 : 100 = 35$.",
+                    "skill": "tim-phan-tram-cua-so"
                 },
                 {
                     "q": "$15\\%$ của một số là $30$. Số đó là:",
@@ -251,7 +713,27 @@
                         "$2000$"
                     ],
                     "explain": "Số đó $= 30 : 15 \\times 100 = 200$. Đáp án $4{,}5$ là tính $15\\%$ của $30$, ngược với đề bài.",
-                    "hint": "Đây là bài toán tìm số khi biết phần trăm của nó."
+                    "hint": "Đây là bài toán tìm số khi biết phần trăm của nó.",
+                    "skill": "tim-so-biet-phan-tram"
+                },
+                {
+                    "q": "$20\\%$ của một số là $12$. Số đó là:",
+                    "correct": "$60$",
+                    "wrong": [
+                        "$2{,}4$",
+                        "$240$",
+                        "$32$"
+                    ],
+                    "explain": "Số đó $= 12 : 20 \\times 100 = 60$. Đáp án $2{,}4$ là tính $20\\%$ của $12$.",
+                    "hint": "Đây là bài toán tìm số khi biết phần trăm của nó.",
+                    "skill": "tim-so-biet-phan-tram"
+                },
+                {
+                    "type": "input",
+                    "q": "$25\\%$ của một số là $40$. Số đó là:",
+                    "correct": "160",
+                    "explain": "Số đó $= 40 : 25 \\times 100 = 160$.",
+                    "skill": "tim-so-biet-phan-tram"
                 },
                 {
                     "q": "Một món đồ giá $200\\,000$ đồng được giảm $10\\%$. Giá sau khi giảm là:",
@@ -261,7 +743,32 @@
                         "20 000 đồng",
                         "220 000 đồng"
                     ],
-                    "explain": "Số tiền giảm: $200\\,000 \\times 10 : 100 = 20\\,000$ đồng. Giá mới: $200\\,000 - 20\\,000 = 180\\,000$ đồng."
+                    "explain": "Số tiền giảm: $200\\,000 \\times 10 : 100 = 20\\,000$ đồng. Giá mới: $200\\,000 - 20\\,000 = 180\\,000$ đồng.",
+                    "skill": "giam-gia"
+                },
+                {
+                    "q": "Một món đồ giá $150\\,000$ đồng được giảm $20\\%$. Giá sau khi giảm là:",
+                    "correct": "120 000 đồng",
+                    "wrong": [
+                        "130 000 đồng",
+                        "30 000 đồng",
+                        "180 000 đồng"
+                    ],
+                    "explain": "Tiền giảm: $150\\,000 \\times 20 : 100 = 30\\,000$ đồng. Giá mới: $150\\,000 - 30\\,000 = 120\\,000$ đồng.",
+                    "skill": "giam-gia"
+                },
+                {
+                    "type": "input",
+                    "q": "Áo giá $80\\,000$ đồng được giảm $25\\%$. Giá sau khi giảm là bao nhiêu đồng? (chỉ ghi số)",
+                    "correct": "60 000",
+                    "accept": [
+                        "60000",
+                        "60.000",
+                        "60 000 đồng",
+                        "60000 đồng"
+                    ],
+                    "explain": "Tiền giảm: $80\\,000 \\times 25 : 100 = 20\\,000$ đồng. Giá mới: $80\\,000 - 20\\,000 = 60\\,000$ đồng.",
+                    "skill": "giam-gia"
                 }
             ]
         },
@@ -278,7 +785,30 @@
                         "13 cm²",
                         "26 cm²"
                     ],
-                    "explain": "$S = \\dfrac{8 \\times 5}{2} = 20$ cm². Đáp án $40$ cm² là quên chia $2$."
+                    "explain": "$S = \\dfrac{8 \\times 5}{2} = 20$ cm². Đáp án $40$ cm² là quên chia $2$.",
+                    "skill": "dien-tich-tam-giac"
+                },
+                {
+                    "q": "Hình tam giác có đáy $10$ cm, chiều cao $6$ cm. Diện tích là:",
+                    "correct": "30 cm²",
+                    "wrong": [
+                        "60 cm²",
+                        "16 cm²",
+                        "32 cm²"
+                    ],
+                    "explain": "$S = \\dfrac{10 \\times 6}{2} = 30$ cm². Đáp án $60$ cm² là quên chia $2$.",
+                    "skill": "dien-tich-tam-giac"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình tam giác có đáy $7$ cm, chiều cao $4$ cm. Diện tích là bao nhiêu cm²? (chỉ ghi số)",
+                    "correct": "14",
+                    "accept": [
+                        "14 cm²",
+                        "14cm²"
+                    ],
+                    "explain": "$S = \\dfrac{7 \\times 4}{2} = 14$ cm².",
+                    "skill": "dien-tich-tam-giac"
                 },
                 {
                     "q": "Hình thang có hai đáy $6$ cm và $4$ cm, chiều cao $5$ cm. Diện tích là:",
@@ -288,7 +818,30 @@
                         "120 cm²",
                         "15 cm²"
                     ],
-                    "explain": "$S = \\dfrac{(6 + 4) \\times 5}{2} = 25$ cm²."
+                    "explain": "$S = \\dfrac{(6 + 4) \\times 5}{2} = 25$ cm².",
+                    "skill": "dien-tich-hinh-thang"
+                },
+                {
+                    "q": "Hình thang có hai đáy $8$ cm và $6$ cm, chiều cao $4$ cm. Diện tích là:",
+                    "correct": "28 cm²",
+                    "wrong": [
+                        "56 cm²",
+                        "18 cm²",
+                        "192 cm²"
+                    ],
+                    "explain": "$S = \\dfrac{(8 + 6) \\times 4}{2} = 28$ cm². Đáp án $56$ cm² là quên chia $2$.",
+                    "skill": "dien-tich-hinh-thang"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình thang có hai đáy $5$ cm và $3$ cm, chiều cao $6$ cm. Diện tích là bao nhiêu cm²? (chỉ ghi số)",
+                    "correct": "24",
+                    "accept": [
+                        "24 cm²",
+                        "24cm²"
+                    ],
+                    "explain": "$S = \\dfrac{(5 + 3) \\times 6}{2} = 24$ cm².",
+                    "skill": "dien-tich-hinh-thang"
                 },
                 {
                     "q": "Hình tròn có bán kính $2$ cm. Chu vi là:",
@@ -298,7 +851,29 @@
                         "25,12 cm",
                         "4 cm"
                     ],
-                    "explain": "$C = 2 \\times 2 \\times 3{,}14 = 12{,}56$ cm. Đáp án $6{,}28$ cm là quên nhân $2$."
+                    "explain": "$C = 2 \\times 2 \\times 3{,}14 = 12{,}56$ cm. Đáp án $6{,}28$ cm là quên nhân $2$.",
+                    "skill": "chu-vi-hinh-tron"
+                },
+                {
+                    "q": "Hình tròn có bán kính $5$ cm. Chu vi là:",
+                    "correct": "31,4 cm",
+                    "wrong": [
+                        "15,7 cm",
+                        "78,5 cm",
+                        "10 cm"
+                    ],
+                    "explain": "$C = 5 \\times 2 \\times 3{,}14 = 31{,}4$ cm. Đáp án $15{,}7$ cm là quên nhân $2$; $78{,}5$ là diện tích.",
+                    "skill": "chu-vi-hinh-tron"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình tròn có đường kính $3$ cm. Chu vi là bao nhiêu cm? (chỉ ghi số)",
+                    "correct": "9,42",
+                    "accept": [
+                        "9.42"
+                    ],
+                    "explain": "$C = d \\times 3{,}14 = 3 \\times 3{,}14 = 9{,}42$ cm.",
+                    "skill": "chu-vi-hinh-tron"
                 },
                 {
                     "q": "Hình tròn có bán kính $3$ cm. Diện tích là:",
@@ -308,7 +883,29 @@
                         "9,42 cm²",
                         "56,52 cm²"
                     ],
-                    "explain": "$S = 3 \\times 3 \\times 3{,}14 = 28{,}26$ cm². Số $18{,}84$ là chu vi ($3 \\times 2 \\times 3{,}14$)."
+                    "explain": "$S = 3 \\times 3 \\times 3{,}14 = 28{,}26$ cm². Số $18{,}84$ là chu vi ($3 \\times 2 \\times 3{,}14$).",
+                    "skill": "dien-tich-hinh-tron"
+                },
+                {
+                    "q": "Hình tròn có bán kính $4$ cm. Diện tích là:",
+                    "correct": "50,24 cm²",
+                    "wrong": [
+                        "25,12 cm²",
+                        "12,56 cm²",
+                        "100,48 cm²"
+                    ],
+                    "explain": "$S = 4 \\times 4 \\times 3{,}14 = 50{,}24$ cm². Số $25{,}12$ là chu vi.",
+                    "skill": "dien-tich-hinh-tron"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình tròn có bán kính $1$ cm. Diện tích là bao nhiêu cm²? (chỉ ghi số)",
+                    "correct": "3,14",
+                    "accept": [
+                        "3.14"
+                    ],
+                    "explain": "$S = 1 \\times 1 \\times 3{,}14 = 3{,}14$ cm².",
+                    "skill": "dien-tich-hinh-tron"
                 },
                 {
                     "q": "Hình tròn có đường kính $10$ cm. Diện tích là:",
@@ -319,7 +916,44 @@
                         "15,7 cm²"
                     ],
                     "explain": "Bán kính $r = 10 : 2 = 5$ cm. $S = 5 \\times 5 \\times 3{,}14 = 78{,}5$ cm². Đáp án $314$ cm² là dùng nhầm đường kính thay cho bán kính.",
-                    "hint": "Đổi đường kính ra bán kính trước."
+                    "hint": "Đổi đường kính ra bán kính trước.",
+                    "skill": "dien-tich-tron-tu-duong-kinh"
+                },
+                {
+                    "q": "Hình tròn có đường kính $6$ cm. Diện tích là:",
+                    "correct": "28,26 cm²",
+                    "wrong": [
+                        "113,04 cm²",
+                        "18,84 cm²",
+                        "9,42 cm²"
+                    ],
+                    "explain": "$r = 6 : 2 = 3$ cm. $S = 3 \\times 3 \\times 3{,}14 = 28{,}26$ cm². Đáp án $113{,}04$ là dùng nhầm đường kính.",
+                    "hint": "Đổi đường kính ra bán kính trước.",
+                    "skill": "dien-tich-tron-tu-duong-kinh"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình tròn có đường kính $20$ cm. Diện tích là bao nhiêu cm²? (chỉ ghi số)",
+                    "correct": "314",
+                    "accept": [
+                        "314 cm²"
+                    ],
+                    "explain": "$r = 20 : 2 = 10$ cm. $S = 10 \\times 10 \\times 3{,}14 = 314$ cm².",
+                    "skill": "dien-tich-tron-tu-duong-kinh"
+                },
+                {
+                    "type": "multi",
+                    "q": "Hình tròn có đường kính $8$ cm. Những ý nào đúng? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "Bán kính là 4 cm",
+                        "Diện tích là 50,24 cm²"
+                    ],
+                    "wrong": [
+                        "Bán kính là 16 cm",
+                        "Diện tích là 200,96 cm²"
+                    ],
+                    "explain": "$r = 8 : 2 = 4$ cm, $S = 4 \\times 4 \\times 3{,}14 = 50{,}24$ cm². Số $200{,}96$ là tính nhầm với $8 \\times 8$.",
+                    "skill": "dien-tich-tron-tu-duong-kinh"
                 }
             ]
         },
@@ -336,7 +970,29 @@
                         "$47 \\text{ dm}^3$",
                         "$94 \\text{ dm}^3$"
                     ],
-                    "explain": "$V = 5 \\times 4 \\times 3 = 60 \\text{ dm}^3$. Đáp án $12$ là cộng các cạnh thay vì nhân."
+                    "explain": "$V = 5 \\times 4 \\times 3 = 60 \\text{ dm}^3$. Đáp án $12$ là cộng các cạnh thay vì nhân.",
+                    "skill": "the-tich-hhcn"
+                },
+                {
+                    "q": "Hình hộp chữ nhật dài $6$ cm, rộng $3$ cm, cao $2$ cm. Thể tích là:",
+                    "correct": "$36 \\text{ cm}^3$",
+                    "wrong": [
+                        "$11 \\text{ cm}^3$",
+                        "$72 \\text{ cm}^3$",
+                        "$18 \\text{ cm}^3$"
+                    ],
+                    "explain": "$V = 6 \\times 3 \\times 2 = 36 \\text{ cm}^3$. Đáp án $11$ là cộng các cạnh.",
+                    "skill": "the-tich-hhcn"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình hộp chữ nhật dài $4$ m, rộng $2{,}5$ m, cao $2$ m. Thể tích là bao nhiêu m³? (chỉ ghi số)",
+                    "correct": "20",
+                    "accept": [
+                        "20 m³"
+                    ],
+                    "explain": "$V = 4 \\times 2{,}5 \\times 2 = 20 \\text{ m}^3$.",
+                    "skill": "the-tich-hhcn"
                 },
                 {
                     "q": "Diện tích xung quanh của hình hộp chữ nhật trên ($5$ dm, $4$ dm, $3$ dm) là:",
@@ -347,7 +1003,30 @@
                         "$27 \\text{ dm}^2$"
                     ],
                     "explain": "$S_{xq} = (5 + 4) \\times 2 \\times 3 = 54 \\text{ dm}^2$. Còn $94 \\text{ dm}^2$ là diện tích toàn phần.",
-                    "hint": "Diện tích xung quanh không tính hai mặt đáy."
+                    "hint": "Diện tích xung quanh không tính hai mặt đáy.",
+                    "skill": "dien-tich-xung-quanh-hhcn"
+                },
+                {
+                    "q": "Hình hộp chữ nhật dài $6$ cm, rộng $4$ cm, cao $2$ cm. Diện tích xung quanh là:",
+                    "correct": "$40 \\text{ cm}^2$",
+                    "wrong": [
+                        "$88 \\text{ cm}^2$",
+                        "$48 \\text{ cm}^2$",
+                        "$20 \\text{ cm}^2$"
+                    ],
+                    "explain": "$S_{xq} = (6 + 4) \\times 2 \\times 2 = 40 \\text{ cm}^2$. Còn $88 \\text{ cm}^2$ là diện tích toàn phần.",
+                    "hint": "Diện tích xung quanh không tính hai mặt đáy.",
+                    "skill": "dien-tich-xung-quanh-hhcn"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình hộp chữ nhật dài $3$ dm, rộng $2$ dm, cao $5$ dm. Diện tích xung quanh là bao nhiêu dm²? (chỉ ghi số)",
+                    "correct": "50",
+                    "accept": [
+                        "50 dm²"
+                    ],
+                    "explain": "$S_{xq} = (3 + 2) \\times 2 \\times 5 = 50 \\text{ dm}^2$.",
+                    "skill": "dien-tich-xung-quanh-hhcn"
                 },
                 {
                     "q": "Hình lập phương cạnh $3$ cm có thể tích là:",
@@ -357,7 +1036,29 @@
                         "$54 \\text{ cm}^3$",
                         "$12 \\text{ cm}^3$"
                     ],
-                    "explain": "$V = 3 \\times 3 \\times 3 = 3^3 = 27 \\text{ cm}^3$."
+                    "explain": "$V = 3 \\times 3 \\times 3 = 3^3 = 27 \\text{ cm}^3$.",
+                    "skill": "the-tich-lap-phuong"
+                },
+                {
+                    "q": "Hình lập phương cạnh $4$ cm có thể tích là:",
+                    "correct": "$64 \\text{ cm}^3$",
+                    "wrong": [
+                        "$16 \\text{ cm}^3$",
+                        "$12 \\text{ cm}^3$",
+                        "$96 \\text{ cm}^3$"
+                    ],
+                    "explain": "$V = 4 \\times 4 \\times 4 = 64 \\text{ cm}^3$.",
+                    "skill": "the-tich-lap-phuong"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình lập phương cạnh $5$ cm có thể tích là bao nhiêu cm³? (chỉ ghi số)",
+                    "correct": "125",
+                    "accept": [
+                        "125 cm³"
+                    ],
+                    "explain": "$V = 5 \\times 5 \\times 5 = 125 \\text{ cm}^3$.",
+                    "skill": "the-tich-lap-phuong"
                 },
                 {
                     "q": "Hình lập phương cạnh $2$ cm có diện tích toàn phần là:",
@@ -367,7 +1068,43 @@
                         "$8 \\text{ cm}^2$",
                         "$12 \\text{ cm}^2$"
                     ],
-                    "explain": "$S_{tp} = 2 \\times 2 \\times 6 = 24 \\text{ cm}^2$. Còn $16 \\text{ cm}^2$ là diện tích xung quanh ($4$ mặt)."
+                    "explain": "$S_{tp} = 2 \\times 2 \\times 6 = 24 \\text{ cm}^2$. Còn $16 \\text{ cm}^2$ là diện tích xung quanh ($4$ mặt).",
+                    "skill": "dien-tich-lap-phuong"
+                },
+                {
+                    "q": "Hình lập phương cạnh $3$ cm có diện tích toàn phần là:",
+                    "correct": "$54 \\text{ cm}^2$",
+                    "wrong": [
+                        "$36 \\text{ cm}^2$",
+                        "$27 \\text{ cm}^2$",
+                        "$9 \\text{ cm}^2$"
+                    ],
+                    "explain": "$S_{tp} = 3 \\times 3 \\times 6 = 54 \\text{ cm}^2$. Còn $36$ là diện tích xung quanh ($4$ mặt).",
+                    "skill": "dien-tich-lap-phuong"
+                },
+                {
+                    "type": "input",
+                    "q": "Hình lập phương cạnh $4$ cm có diện tích toàn phần là bao nhiêu cm²? (chỉ ghi số)",
+                    "correct": "96",
+                    "accept": [
+                        "96 cm²"
+                    ],
+                    "explain": "$S_{tp} = 4 \\times 4 \\times 6 = 96 \\text{ cm}^2$.",
+                    "skill": "dien-tich-lap-phuong"
+                },
+                {
+                    "type": "multi",
+                    "q": "Hình lập phương cạnh $5$ cm. Những ý nào đúng? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "Diện tích xung quanh là 100 cm²",
+                        "Diện tích toàn phần là 150 cm²"
+                    ],
+                    "wrong": [
+                        "Diện tích xung quanh là 150 cm²",
+                        "Diện tích toàn phần là 125 cm²"
+                    ],
+                    "explain": "Một mặt: $5 \\times 5 = 25 \\text{ cm}^2$. $S_{xq} = 25 \\times 4 = 100$, $S_{tp} = 25 \\times 6 = 150$. Số $125$ là thể tích.",
+                    "skill": "dien-tich-lap-phuong"
                 },
                 {
                     "q": "$2{,}5 \\text{ m}^3 = \\;?\\; \\text{dm}^3$",
@@ -378,7 +1115,45 @@
                         "$25\\,000 \\text{ dm}^3$"
                     ],
                     "explain": "$1 \\text{ m}^3 = 1000 \\text{ dm}^3$, nên $2{,}5 \\text{ m}^3 = 2{,}5 \\times 1000 = 2500 \\text{ dm}^3$.",
-                    "hint": "Đơn vị thể tích hơn kém nhau 1000 lần."
+                    "hint": "Đơn vị thể tích hơn kém nhau 1000 lần.",
+                    "skill": "doi-don-vi-the-tich"
+                },
+                {
+                    "q": "$3500 \\text{ cm}^3 = \\;?\\; \\text{dm}^3$",
+                    "correct": "$3{,}5 \\text{ dm}^3$",
+                    "wrong": [
+                        "$35 \\text{ dm}^3$",
+                        "$350 \\text{ dm}^3$",
+                        "$0{,}35 \\text{ dm}^3$"
+                    ],
+                    "explain": "$1 \\text{ dm}^3 = 1000 \\text{ cm}^3$, nên $3500 : 1000 = 3{,}5 \\text{ dm}^3$.",
+                    "hint": "Đơn vị thể tích hơn kém nhau 1000 lần.",
+                    "skill": "doi-don-vi-the-tich"
+                },
+                {
+                    "type": "input",
+                    "q": "$1{,}2 \\text{ m}^3$ bằng bao nhiêu $\\text{dm}^3$? (chỉ ghi số)",
+                    "correct": "1200",
+                    "accept": [
+                        "1 200",
+                        "1.200"
+                    ],
+                    "explain": "$1{,}2 \\times 1000 = 1200 \\text{ dm}^3$.",
+                    "skill": "doi-don-vi-the-tich"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những số đo nào bằng $1 \\text{ m}^3$? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "$1000 \\text{ dm}^3$",
+                        "$1\\,000\\,000 \\text{ cm}^3$"
+                    ],
+                    "wrong": [
+                        "$100 \\text{ dm}^3$",
+                        "$1000 \\text{ cm}^3$"
+                    ],
+                    "explain": "$1 \\text{ m}^3 = 1000 \\text{ dm}^3 = 1\\,000\\,000 \\text{ cm}^3$. Còn $1000 \\text{ cm}^3 = 1 \\text{ dm}^3$.",
+                    "skill": "doi-don-vi-the-tich"
                 }
             ]
         },
@@ -395,7 +1170,43 @@
                         "105 phút",
                         "75 phút"
                     ],
-                    "explain": "$1{,}5 \\times 60 = 90$ phút. Đáp án $150$ là nhầm $1$ giờ $= 100$ phút."
+                    "explain": "$1{,}5 \\times 60 = 90$ phút. Đáp án $150$ là nhầm $1$ giờ $= 100$ phút.",
+                    "skill": "doi-gio-phut"
+                },
+                {
+                    "q": "$2{,}25$ giờ $= \\;?$ phút",
+                    "correct": "135 phút",
+                    "wrong": [
+                        "225 phút",
+                        "145 phút",
+                        "120 phút"
+                    ],
+                    "explain": "$2{,}25 \\times 60 = 135$ phút. Đáp án $225$ là nhầm $1$ giờ $= 100$ phút.",
+                    "skill": "doi-gio-phut"
+                },
+                {
+                    "type": "input",
+                    "q": "$0{,}5$ giờ bằng bao nhiêu phút? (chỉ ghi số)",
+                    "correct": "30",
+                    "accept": [
+                        "30 phút"
+                    ],
+                    "explain": "$0{,}5 \\times 60 = 30$ phút.",
+                    "skill": "doi-gio-phut"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những số đo nào bằng $1$ giờ $15$ phút? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "75 phút",
+                        "1,25 giờ"
+                    ],
+                    "wrong": [
+                        "1,15 giờ",
+                        "115 phút"
+                    ],
+                    "explain": "$1$ giờ $15$ phút $= 60 + 15 = 75$ phút $= 1{,}25$ giờ (vì $15$ phút $= \\dfrac{1}{4}$ giờ).",
+                    "skill": "doi-gio-phut"
                 },
                 {
                     "q": "Ô tô đi $120$ km trong $2{,}5$ giờ. Vận tốc của ô tô là:",
@@ -405,7 +1216,29 @@
                         "50 km/giờ",
                         "46 km/giờ"
                     ],
-                    "explain": "$v = s : t = 120 : 2{,}5 = 48$ km/giờ. Đáp án $300$ là nhân nhầm thay vì chia."
+                    "explain": "$v = s : t = 120 : 2{,}5 = 48$ km/giờ. Đáp án $300$ là nhân nhầm thay vì chia.",
+                    "skill": "van-toc"
+                },
+                {
+                    "q": "Ô tô đi $90$ km trong $1{,}5$ giờ. Vận tốc của ô tô là:",
+                    "correct": "60 km/giờ",
+                    "wrong": [
+                        "135 km/giờ",
+                        "45 km/giờ",
+                        "91,5 km/giờ"
+                    ],
+                    "explain": "$v = s : t = 90 : 1{,}5 = 60$ km/giờ. Đáp án $135$ là nhân nhầm.",
+                    "skill": "van-toc"
+                },
+                {
+                    "type": "input",
+                    "q": "Xe máy đi $150$ km trong $3$ giờ. Vận tốc là bao nhiêu km/giờ? (chỉ ghi số)",
+                    "correct": "50",
+                    "accept": [
+                        "50 km/giờ"
+                    ],
+                    "explain": "$v = 150 : 3 = 50$ km/giờ.",
+                    "skill": "van-toc"
                 },
                 {
                     "q": "Xe đạp đi với vận tốc $12$ km/giờ trong $1$ giờ $15$ phút. Quãng đường đi được là:",
@@ -416,7 +1249,30 @@
                         "12,15 km"
                     ],
                     "explain": "$1$ giờ $15$ phút $= 1{,}25$ giờ. $s = v \\times t = 12 \\times 1{,}25 = 15$ km. Đáp án $13{,}8$ km là coi nhầm $1$ giờ $15$ phút $= 1{,}15$ giờ.",
-                    "hint": "$15$ phút bằng bao nhiêu phần của giờ?"
+                    "hint": "$15$ phút bằng bao nhiêu phần của giờ?",
+                    "skill": "quang-duong"
+                },
+                {
+                    "q": "Ô tô đi với vận tốc $40$ km/giờ trong $2$ giờ $30$ phút. Quãng đường đi được là:",
+                    "correct": "100 km",
+                    "wrong": [
+                        "92 km",
+                        "42,5 km",
+                        "80 km"
+                    ],
+                    "explain": "$2$ giờ $30$ phút $= 2{,}5$ giờ. $s = 40 \\times 2{,}5 = 100$ km. Đáp án $92$ km là coi nhầm $2$ giờ $30$ phút $= 2{,}3$ giờ.",
+                    "hint": "$30$ phút bằng bao nhiêu phần của giờ?",
+                    "skill": "quang-duong"
+                },
+                {
+                    "type": "input",
+                    "q": "Người đi bộ với vận tốc $4$ km/giờ trong $1$ giờ $30$ phút. Quãng đường đi được là bao nhiêu km? (chỉ ghi số)",
+                    "correct": "6",
+                    "accept": [
+                        "6 km"
+                    ],
+                    "explain": "$1$ giờ $30$ phút $= 1{,}5$ giờ. $s = 4 \\times 1{,}5 = 6$ km.",
+                    "skill": "quang-duong"
                 },
                 {
                     "q": "Người đi bộ với vận tốc $5$ km/giờ trên quãng đường $7{,}5$ km. Thời gian đi là:",
@@ -426,7 +1282,29 @@
                         "2 giờ 30 phút",
                         "37,5 giờ"
                     ],
-                    "explain": "$t = s : v = 7{,}5 : 5 = 1{,}5$ giờ $= 1$ giờ $30$ phút. Lưu ý $1{,}5$ giờ **không phải** $1$ giờ $50$ phút."
+                    "explain": "$t = s : v = 7{,}5 : 5 = 1{,}5$ giờ $= 1$ giờ $30$ phút. Lưu ý $1{,}5$ giờ **không phải** $1$ giờ $50$ phút.",
+                    "skill": "thoi-gian"
+                },
+                {
+                    "q": "Ô tô đi quãng đường $100$ km với vận tốc $40$ km/giờ. Thời gian đi là:",
+                    "correct": "2 giờ 30 phút",
+                    "wrong": [
+                        "2 giờ 50 phút",
+                        "2 giờ 5 phút",
+                        "4000 giờ"
+                    ],
+                    "explain": "$t = 100 : 40 = 2{,}5$ giờ $= 2$ giờ $30$ phút. $2{,}5$ giờ **không phải** $2$ giờ $50$ phút.",
+                    "skill": "thoi-gian"
+                },
+                {
+                    "type": "input",
+                    "q": "Xe đạp đi quãng đường $60$ km với vận tốc $15$ km/giờ. Thời gian đi là bao nhiêu giờ? (chỉ ghi số)",
+                    "correct": "4",
+                    "accept": [
+                        "4 giờ"
+                    ],
+                    "explain": "$t = s : v = 60 : 15 = 4$ giờ.",
+                    "skill": "thoi-gian"
                 },
                 {
                     "q": "Năm $2026$ thuộc thế kỷ nào?",
@@ -436,7 +1314,46 @@
                         "Thế kỷ XXII",
                         "Thế kỷ XIX"
                     ],
-                    "explain": "Thế kỷ XXI tính từ năm $2001$ đến năm $2100$."
+                    "explain": "Thế kỷ XXI tính từ năm $2001$ đến năm $2100$.",
+                    "skill": "the-ky"
+                },
+                {
+                    "q": "Năm $1945$ thuộc thế kỷ nào?",
+                    "correct": "Thế kỷ XX",
+                    "wrong": [
+                        "Thế kỷ XIX",
+                        "Thế kỷ XXI",
+                        "Thế kỷ XV"
+                    ],
+                    "explain": "Thế kỷ XX tính từ năm $1901$ đến năm $2000$.",
+                    "skill": "the-ky"
+                },
+                {
+                    "type": "input",
+                    "q": "Năm $2000$ thuộc thế kỷ thứ mấy? (ghi bằng số)",
+                    "correct": "20",
+                    "accept": [
+                        "XX",
+                        "thế kỷ 20",
+                        "thế kỷ XX"
+                    ],
+                    "explain": "Thế kỷ XX tính từ năm $1901$ đến hết năm $2000$, nên năm $2000$ vẫn thuộc thế kỷ **XX**.",
+                    "hint": "Thế kỷ XXI bắt đầu từ năm $2001$.",
+                    "skill": "the-ky"
+                },
+                {
+                    "type": "multi",
+                    "q": "Những năm nào thuộc thế kỷ XXI? (chọn tất cả đáp án đúng)",
+                    "correct": [
+                        "2001",
+                        "2100"
+                    ],
+                    "wrong": [
+                        "2000",
+                        "2101"
+                    ],
+                    "explain": "Thế kỷ XXI tính từ năm $2001$ đến năm $2100$. Năm $2000$ thuộc thế kỷ XX, năm $2101$ thuộc thế kỷ XXII.",
+                    "skill": "the-ky"
                 }
             ]
         }
