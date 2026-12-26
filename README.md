@@ -21,7 +21,7 @@ Nội dung khóa học cho app học tập. App tải `index.json`, rồi tải 
     {
       "id": 1,
       "title": "Tên bài",
-      "content": "Nội dung bài giảng (chữ thường)",
+      "content": "Nội dung bài giảng (Markdown; công thức LaTeX đặt giữa $…$ hoặc $$…$$)",
       "questions": [
         { "q": "Câu hỏi?", "correct": "Đáp án đúng", "wrong": ["Sai 1", "Sai 2"], "explain": "Vì sao", "hint": "Gợi ý" }
       ]

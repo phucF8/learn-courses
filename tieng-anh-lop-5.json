@@ -1,0 +1,111 @@
+{
+    "id": "tieng-anh-lop-5",
+    "title": "Tiếng Anh lớp 5 (HK1)",
+    "cards": [
+        {"id": 1, "word": "address", "ipa": "/əˈdres/", "type": "n", "meaning": "địa chỉ", "example": "What's your address? – It's 25 Le Loi Street."},
+        {"id": 2, "word": "street", "ipa": "/striːt/", "type": "n", "meaning": "đường phố", "example": "I live on Tran Phu Street."},
+        {"id": 3, "word": "village", "ipa": "/ˈvɪlɪdʒ/", "type": "n", "meaning": "làng, thôn", "example": "My grandparents live in a small village."},
+        {"id": 4, "word": "nationality", "ipa": "/ˌnæʃəˈnæləti/", "type": "n", "meaning": "quốc tịch", "example": "What nationality are you? – I'm Vietnamese."},
+        {"id": 5, "word": "foreign", "ipa": "/ˈfɒrən/", "type": "adj", "meaning": "(thuộc) nước ngoài", "example": "I have a foreign friend from Japan."},
+        {"id": 6, "word": "always", "ipa": "/ˈɔːlweɪz/", "type": "adv", "meaning": "luôn luôn", "example": "I always brush my teeth before bed."},
+        {"id": 7, "word": "usually", "ipa": "/ˈjuːʒuəli/", "type": "adv", "meaning": "thường thường", "example": "She usually walks to school."},
+        {"id": 8, "word": "often", "ipa": "/ˈɒfn/", "type": "adv", "meaning": "thường, hay", "example": "We often play football after school."},
+        {"id": 9, "word": "sometimes", "ipa": "/ˈsʌmtaɪmz/", "type": "adv", "meaning": "thỉnh thoảng", "example": "He sometimes goes fishing with his dad."},
+        {"id": 10, "word": "never", "ipa": "/ˈnevə/", "type": "adv", "meaning": "không bao giờ", "example": "I never get up late."},
+        {"id": 11, "word": "free time", "ipa": "/ˌfriː ˈtaɪm/", "type": "n", "meaning": "thời gian rảnh", "example": "What do you do in your free time?"},
+        {"id": 12, "word": "future", "ipa": "/ˈfjuːtʃə/", "type": "n", "meaning": "tương lai", "example": "What would you like to be in the future?"},
+        {"id": 13, "word": "pilot", "ipa": "/ˈpaɪlət/", "type": "n", "meaning": "phi công", "example": "I'd like to be a pilot because I'd like to fly a plane."},
+        {"id": 14, "word": "engineer", "ipa": "/ˌendʒɪˈnɪə/", "type": "n", "meaning": "kỹ sư", "example": "My father is an engineer."},
+        {"id": 15, "word": "firefighter", "ipa": "/ˈfaɪəfaɪtə/", "type": "n", "meaning": "lính cứu hỏa", "example": "A firefighter puts out fires."},
+        {"id": 16, "word": "floor", "ipa": "/flɔː/", "type": "n", "meaning": "tầng (nhà)", "example": "The library is on the second floor."},
+        {"id": 17, "word": "library", "ipa": "/ˈlaɪbrəri/", "type": "n", "meaning": "thư viện", "example": "We read books in the library."},
+        {"id": 18, "word": "gym", "ipa": "/dʒɪm/", "type": "n", "meaning": "phòng thể dục", "example": "We play basketball in the gym."},
+        {"id": 19, "word": "yesterday", "ipa": "/ˈjestədeɪ/", "type": "adv", "meaning": "hôm qua", "example": "Where were you yesterday? – I was at home."},
+        {"id": 20, "word": "weekend", "ipa": "/ˌwiːkˈend/", "type": "n", "meaning": "cuối tuần", "example": "What did you do last weekend?"},
+        {"id": 21, "word": "trip", "ipa": "/trɪp/", "type": "n", "meaning": "chuyến đi", "example": "Our school trip was great."},
+        {"id": 22, "word": "museum", "ipa": "/mjuˈziːəm/", "type": "n", "meaning": "bảo tàng", "example": "We visited a history museum."}
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Giới thiệu bản thân: địa chỉ và quốc tịch",
+            "content": "### Hỏi và trả lời về địa chỉ\n- **What's your address?** – Địa chỉ của bạn là gì?\n  - *It's 25 Le Loi Street.* – Đó là số 25 đường Lê Lợi.\n- **Where do you live?** – Bạn sống ở đâu?\n  - I live **in** Ha Noi. (thành phố, làng, đất nước)\n  - I live **on** Tran Phu Street. (tên đường)\n  - I live **at** 25 Le Loi Street. (địa chỉ có số nhà)\n\n### Hỏi và trả lời về quê quán, quốc tịch\n- **Where are you from?** – *I'm from Viet Nam.* (tên **nước**)\n- **What nationality are you?** – *I'm Vietnamese.* (tên **quốc tịch**)\n\n| Nước | Quốc tịch |\n|---|---|\n| Viet Nam | Vietnamese |\n| Japan | Japanese |\n| Australia | Australian |\n| Malaysia | Malaysian |\n| England | English |\n| America | American |\n\n> **Lưu ý:** tên nước và quốc tịch luôn **viết hoa** chữ cái đầu.\n\n### Hỏi về bạn khác\nĐổi **you → he/she**, **do → does**, **are → is**:\n- Where **does** she live? – She **lives** in Da Nang.\n- What nationality **is** he? – He **is** Japanese.",
+            "questions": [
+                {"q": "What's your address? – ___ 25 Le Loi Street.", "correct": "It's", "wrong": ["I'm", "I live", "This is"], "explain": "Câu hỏi địa chỉ trả lời bằng **It's** + địa chỉ: *It's 25 Le Loi Street.*"},
+                {"q": "I live ___ Tran Phu Street.", "correct": "on", "wrong": ["in", "at", "from"], "explain": "Trước **tên đường** dùng **on**. Có cả số nhà thì dùng **at**: *at 25 Tran Phu Street*.", "hint": "Chỉ có tên đường, không có số nhà."},
+                {"q": "Where are you from? – I'm from ___.", "correct": "Japan", "wrong": ["Japanese", "Vietnamese", "English"], "explain": "Sau **from** là tên **nước** (Japan). *Japanese, Vietnamese, English* là quốc tịch hoặc ngôn ngữ."},
+                {"q": "What nationality is Mai? – She's ___.", "correct": "Vietnamese", "wrong": ["Viet Nam", "from Viet Nam", "Vietnam"], "explain": "Hỏi **nationality** thì trả lời bằng **quốc tịch**: *Vietnamese*."},
+                {"q": "Where ___ your friend live?", "correct": "does", "wrong": ["do", "is", "are"], "explain": "Chủ ngữ *your friend* là ngôi thứ ba số ít nên dùng **does**: *Where does your friend live?*", "hint": "Your friend = he/she."},
+                {"q": "Câu nào viết đúng?", "correct": "He is from Australia.", "wrong": ["He is from australia.", "He is Australia.", "He from Australia."], "explain": "Tên nước viết hoa (*Australia*), và câu cần động từ **is**: *He is from Australia.*"}
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Hoạt động thường ngày và thời gian rảnh",
+            "content": "### Thì hiện tại đơn\nDùng để nói về **thói quen**, việc làm thường xuyên.\n- *I / You / We / They* + động từ nguyên mẫu: I **play** football.\n- *He / She / It* + động từ thêm **-s / -es**: She **plays** football.\n\n### Cách thêm -s / -es\n- Thường thêm **-s**: *read → reads, play → plays*\n- Động từ tận cùng **-o, -s, -sh, -ch, -x** thêm **-es**: *go → goes, watch → watches, wash → washes*\n- Phụ âm + **y** → bỏ y, thêm **-ies**: *study → studies* (nhưng *play → plays* vì trước y là nguyên âm)\n- Đặc biệt: *have → has*\n\n### Trạng từ chỉ tần suất\n**always** (luôn luôn) > **usually** (thường thường) > **often** (hay) > **sometimes** (thỉnh thoảng) > **never** (không bao giờ)\n\nĐứng **trước** động từ thường, **sau** động từ *be*:\n- I **often** go swimming.\n- She is **always** happy.\n\n### Hỏi về thời gian rảnh\n- **What do you do in your free time?** – *I often read books.*\n- **What does he do in his free time?** – *He sometimes goes fishing.*\n- **How often do you go swimming?** – *Twice a week.* (*once* = 1 lần, *twice* = 2 lần, *three times* = 3 lần)",
+            "questions": [
+                {"q": "She ___ to school every day.", "correct": "walks", "wrong": ["walk", "walking", "is walk"], "explain": "Chủ ngữ *She* ở thì hiện tại đơn: động từ thêm **-s** → *walks*."},
+                {"q": "My brother ___ TV every evening.", "correct": "watches", "wrong": ["watchs", "watch", "watching"], "explain": "*watch* tận cùng **-ch** nên thêm **-es** → *watches*.", "hint": "Động từ tận cùng -ch thêm gì?"},
+                {"q": "Tom ___ English on Mondays.", "correct": "studies", "wrong": ["studys", "study", "studyes"], "explain": "*study*: phụ âm **d** + **y** → bỏ y thêm **-ies** → *studies*."},
+                {"q": "Chọn câu đúng.", "correct": "I often go swimming.", "wrong": ["I go often swimming.", "I go swimming often always.", "Often I am go swimming."], "explain": "Trạng từ tần suất đứng **trước động từ thường**: *I often go swimming.*"},
+                {"q": "What does she do in her free time? – She ___ goes fishing.", "correct": "sometimes", "wrong": ["sometime", "is sometimes", "do sometimes"], "explain": "*sometimes* (có **s**) là thỉnh thoảng; đặt trước động từ *goes*."},
+                {"q": "\"I never eat fast food.\" nghĩa là:", "correct": "Tôi không bao giờ ăn đồ ăn nhanh.", "wrong": ["Tôi thỉnh thoảng ăn đồ ăn nhanh.", "Tôi luôn ăn đồ ăn nhanh.", "Tôi thường ăn đồ ăn nhanh."], "explain": "**never** = không bao giờ."},
+                {"q": "How often do you play badminton? – ___ a week.", "correct": "Twice", "wrong": ["Two", "Second", "Two times often"], "explain": "*Twice a week* = hai lần một tuần. Một lần là *once*, ba lần trở lên là *three times, four times…*"}
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Nghề nghiệp mơ ước",
+            "content": "### Một số nghề\n| Tiếng Anh | Nghĩa |\n|---|---|\n| teacher | giáo viên |\n| doctor | bác sĩ |\n| nurse | y tá |\n| pilot | phi công |\n| engineer | kỹ sư |\n| firefighter | lính cứu hỏa |\n| farmer | nông dân |\n| singer | ca sĩ |\n| writer | nhà văn |\n\n### Hỏi và trả lời về nghề mơ ước\n- **What would you like to be in the future?** – Bạn muốn làm nghề gì trong tương lai?\n  - I'd like to be **a** doctor. (*I'd like* = *I would like*)\n- **Why would you like to be a doctor?** – Tại sao?\n  - **Because** I'd like to help sick people.\n\n### a hay an?\n- **a** trước từ bắt đầu bằng **âm phụ âm**: *a teacher, a pilot, a nurse*\n- **an** trước từ bắt đầu bằng **âm nguyên âm** (a, e, i, o, u): *an engineer, an artist*\n\n### Nói về người khác\n- *What would **she** like to be?* – *She'd like to be a singer.*\n- *What does your father do?* – *He's a farmer.* (hỏi nghề **hiện tại**)",
+            "questions": [
+                {"q": "What would you like to be in the future? – I'd like to be ___ engineer.", "correct": "an", "wrong": ["a", "the", "Không cần từ nào"], "explain": "*engineer* bắt đầu bằng âm nguyên âm /e/ nên dùng **an**."},
+                {"q": "I'd like to be a ___ because I'd like to fly a plane.", "correct": "pilot", "wrong": ["farmer", "nurse", "writer"], "explain": "Lái máy bay (*fly a plane*) là **pilot** (phi công)."},
+                {"q": "A ___ puts out fires.", "correct": "firefighter", "wrong": ["doctor", "teacher", "singer"], "explain": "*put out fires* = dập lửa → **firefighter** (lính cứu hỏa)."},
+                {"q": "\"I'd like\" là viết tắt của:", "correct": "I would like", "wrong": ["I did like", "I had like", "I do like"], "explain": "**I'd like** = *I would like* (tôi muốn)."},
+                {"q": "Why would you like to be a teacher? – ___ I'd like to teach children.", "correct": "Because", "wrong": ["So", "But", "And"], "explain": "Câu hỏi **Why** trả lời bằng **Because** (bởi vì).", "hint": "Why = tại sao."},
+                {"q": "What does your mother do? – ___", "correct": "She's a nurse.", "wrong": ["She'd like a nurse.", "She does a nurse.", "I'd like to be a nurse."], "explain": "*What does … do?* hỏi nghề **hiện tại**, trả lời: *She's a nurse.*"}
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Trường học: phòng học và vị trí",
+            "content": "### Các phòng trong trường\n*classroom* (lớp học), *library* (thư viện), *computer room* (phòng máy tính), *art room* (phòng mĩ thuật), *music room* (phòng âm nhạc), *gym* (phòng thể dục), *canteen* (căng tin).\n\n### Số thứ tự để chỉ tầng\n| Số | Số thứ tự | Viết tắt |\n|---|---|---|\n| 1 | first | 1st |\n| 2 | second | 2nd |\n| 3 | third | 3rd |\n| 4 | fourth | 4th |\n| 5 | fifth | 5th |\n\n- **Where's the library?** – It's **on the second floor**.\n- Tầng trệt: on the **ground** floor.\n\n### Giới từ chỉ vị trí\n- **in**: trong – *The books are in the bag.*\n- **on**: trên (có tiếp xúc) – *The pen is on the desk.*\n- **under**: dưới – *The ball is under the chair.*\n- **next to**: bên cạnh – *The gym is next to the library.*\n- **behind**: phía sau – *The canteen is behind the school.*\n- **in front of**: phía trước – *There is a tree in front of my classroom.*\n- **between … and …**: ở giữa – *The art room is between the music room and the library.*\n\n### There is / There are\n- **There is** a computer in the room. (số ít)\n- **There are** twenty desks in my classroom. (số nhiều)",
+            "questions": [
+                {"q": "Where's the computer room? – It's ___ the third floor.", "correct": "on", "wrong": ["in", "at", "under"], "explain": "Với tầng nhà dùng **on**: *on the third floor*."},
+                {"q": "Số thứ tự của 2 là:", "correct": "second", "wrong": ["two", "twice", "secondth"], "explain": "1 → *first*, 2 → **second**, 3 → *third*."},
+                {"q": "The ball is ___ the chair. (quả bóng ở dưới ghế)", "correct": "under", "wrong": ["on", "behind", "between"], "explain": "**under** = ở dưới."},
+                {"q": "The art room is ___ the music room and the library.", "correct": "between", "wrong": ["next to", "behind", "in front of"], "explain": "Có cấu trúc *… and …* (hai vật) nên dùng **between … and …**.", "hint": "Hãy nhìn chữ \"and\" trong câu."},
+                {"q": "There ___ twenty desks in my classroom.", "correct": "are", "wrong": ["is", "am", "be"], "explain": "*twenty desks* là số nhiều nên dùng **There are**."},
+                {"q": "The fifth floor viết tắt là:", "correct": "the 5th floor", "wrong": ["the 5nd floor", "the 5rd floor", "the 5st floor"], "explain": "Chỉ 1, 2, 3 có đuôi đặc biệt (*1st, 2nd, 3rd*); từ 4 trở đi thêm **-th**: *5th*."}
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Thì quá khứ đơn: chuyến đi của em",
+            "content": "### Động từ \"to be\" ở quá khứ\n- *I / He / She / It* + **was**: I **was** at the zoo yesterday.\n- *You / We / They* + **were**: They **were** at home.\n- **Where were you yesterday?** – *I was at the museum.*\n\n### Động từ thường ở quá khứ\n**Có quy tắc**: thêm **-ed**\n- *visit → visited, play → played, watch → watched*\n- Tận cùng **-e** chỉ thêm **-d**: *dance → danced, like → liked*\n- Phụ âm + **y** → **-ied**: *study → studied*\n\n**Bất quy tắc** (phải học thuộc):\n\n| Hiện tại | Quá khứ |\n|---|---|\n| go | went |\n| have | had |\n| see | saw |\n| eat | ate |\n| take | took |\n| buy | bought |\n\n### Câu hỏi và phủ định dùng **did**\n- **What did you do last weekend?** – I **visited** my grandparents.\n- **Did you go to the zoo?** – *Yes, I did. / No, I didn't.*\n- I **didn't go** to school. (sau *did / didn't* động từ trở về **nguyên mẫu**)\n\n### Dấu hiệu nhận biết\n*yesterday* (hôm qua), *last week / last weekend / last summer* (tuần trước, cuối tuần trước, hè năm ngoái), *two days ago* (hai ngày trước).",
+            "questions": [
+                {"q": "Where ___ you yesterday?", "correct": "were", "wrong": ["was", "are", "did"], "explain": "*you* dùng **were**: *Where were you yesterday?*"},
+                {"q": "Last weekend, we ___ to the beach.", "correct": "went", "wrong": ["go", "goed", "going"], "explain": "*go* là động từ bất quy tắc: quá khứ là **went**.", "hint": "\"Last weekend\" là quá khứ."},
+                {"q": "She ___ her grandparents yesterday.", "correct": "visited", "wrong": ["visits", "visit", "visitted"], "explain": "Động từ có quy tắc thêm **-ed**: *visit → visited*."},
+                {"q": "Did you see the elephants? – Yes, I ___.", "correct": "did", "wrong": ["do", "was", "saw"], "explain": "Câu hỏi bắt đầu bằng **Did** thì trả lời ngắn: *Yes, I did. / No, I didn't.*"},
+                {"q": "I didn't ___ any souvenirs.", "correct": "buy", "wrong": ["bought", "buys", "buyed"], "explain": "Sau **didn't** động từ ở dạng **nguyên mẫu**: *didn't buy*.", "hint": "Sau did/didn't, động từ có đổi dạng không?"},
+                {"q": "Quá khứ của \"eat\" là:", "correct": "ate", "wrong": ["eated", "eat", "eaten"], "explain": "*eat* là động từ bất quy tắc: quá khứ là **ate**."},
+                {"q": "What did you do last summer? – I ___ a lot of photos.", "correct": "took", "wrong": ["take", "taked", "takes"], "explain": "*take* (chụp ảnh: *take photos*) có quá khứ bất quy tắc là **took**."}
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Từ để hỏi và cách trả lời",
+            "content": "### Các từ để hỏi thường gặp\n| Từ để hỏi | Hỏi về | Ví dụ trả lời |\n|---|---|---|\n| **What** | cái gì, việc gì | *I play chess.* |\n| **Where** | ở đâu | *At the park.* |\n| **When** | khi nào | *On Sunday.* |\n| **Who** | ai | *My sister.* |\n| **Why** | tại sao | *Because it's fun.* |\n| **How** | như thế nào | *By bus.* / *It was great.* |\n| **How often** | bao lâu một lần | *Every day.* |\n| **What time** | mấy giờ | *At seven o'clock.* |\n\n### Mẹo làm bài chọn câu hỏi – câu trả lời\n1. Đọc câu trả lời, tìm **thông tin chính** (nơi chốn, thời gian, lí do…).\n2. Chọn từ để hỏi phù hợp:\n   - Có *at / in / on* + nơi chốn → **Where**\n   - Có *Because* → **Why**\n   - Có *by bus / by bike* → **How**\n   - Có *o'clock* → **What time**\n3. Kiểm tra **thì** của câu: hỏi bằng *did* thì trả lời bằng quá khứ, hỏi bằng *do/does* thì trả lời bằng hiện tại.\n\n### Giới từ chỉ thời gian\n- **at** + giờ: *at 7 o'clock*\n- **on** + thứ, ngày: *on Monday, on Sunday morning*\n- **in** + tháng, năm, buổi: *in June, in 2026, in the morning*",
+            "questions": [
+                {"q": "___ do you go to school? – By bike.", "correct": "How", "wrong": ["Where", "When", "Why"], "explain": "*By bike* nói về **phương tiện**, nên hỏi bằng **How**."},
+                {"q": "___ is your birthday? – It's in May.", "correct": "When", "wrong": ["Where", "Who", "How"], "explain": "*in May* là **thời gian** → hỏi bằng **When**."},
+                {"q": "___ do you like English? – Because it's interesting.", "correct": "Why", "wrong": ["What", "How", "Who"], "explain": "Câu trả lời có **Because** → câu hỏi dùng **Why**.", "hint": "Nhìn từ đầu tiên của câu trả lời."},
+                {"q": "___ did you go last summer? – I went to Hoi An.", "correct": "Where", "wrong": ["When", "What time", "How often"], "explain": "*to Hoi An* là **nơi chốn** → hỏi bằng **Where**."},
+                {"q": "I get up ___ six o'clock.", "correct": "at", "wrong": ["on", "in", "by"], "explain": "Trước **giờ** dùng **at**: *at six o'clock*."},
+                {"q": "We have English ___ Monday.", "correct": "on", "wrong": ["in", "at", "for"], "explain": "Trước **thứ** trong tuần dùng **on**: *on Monday*."},
+                {"q": "___ do you play football? – Twice a week.", "correct": "How often", "wrong": ["How", "When", "What time"], "explain": "*Twice a week* nói về **tần suất** → hỏi bằng **How often**."}
+            ]
+        }
+    ]
+}
