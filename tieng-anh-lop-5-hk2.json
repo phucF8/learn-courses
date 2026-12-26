@@ -1,0 +1,112 @@
+{
+    "id": "tieng-anh-lop-5-hk2",
+    "title": "Tiếng Anh lớp 5 (HK2)",
+    "cards": [
+        {"id": 1, "word": "headache", "ipa": "/ˈhedeɪk/", "type": "n", "meaning": "đau đầu", "example": "What's the matter? – I have a headache."},
+        {"id": 2, "word": "toothache", "ipa": "/ˈtuːθeɪk/", "type": "n", "meaning": "đau răng", "example": "You have a toothache. You should see a dentist."},
+        {"id": 3, "word": "stomachache", "ipa": "/ˈstʌməkeɪk/", "type": "n", "meaning": "đau bụng", "example": "He has a stomachache because he ate too much."},
+        {"id": 4, "word": "fever", "ipa": "/ˈfiːvə/", "type": "n", "meaning": "sốt", "example": "She has a fever. She should stay in bed."},
+        {"id": 5, "word": "sore throat", "ipa": "/ˌsɔː ˈθrəʊt/", "type": "n", "meaning": "đau họng", "example": "I have a sore throat. I shouldn't eat ice cream."},
+        {"id": 6, "word": "dentist", "ipa": "/ˈdentɪst/", "type": "n", "meaning": "nha sĩ", "example": "You should go to the dentist."},
+        {"id": 7, "word": "medicine", "ipa": "/ˈmedsn/", "type": "n", "meaning": "thuốc", "example": "Take some medicine and have a rest."},
+        {"id": 8, "word": "season", "ipa": "/ˈsiːzn/", "type": "n", "meaning": "mùa", "example": "How many seasons are there in your country?"},
+        {"id": 9, "word": "spring", "ipa": "/sprɪŋ/", "type": "n", "meaning": "mùa xuân", "example": "It's warm in spring."},
+        {"id": 10, "word": "autumn", "ipa": "/ˈɔːtəm/", "type": "n", "meaning": "mùa thu", "example": "It's cool in autumn."},
+        {"id": 11, "word": "winter", "ipa": "/ˈwɪntə/", "type": "n", "meaning": "mùa đông", "example": "It's cold in winter."},
+        {"id": 12, "word": "weather", "ipa": "/ˈweðə/", "type": "n", "meaning": "thời tiết", "example": "What's the weather like today?"},
+        {"id": 13, "word": "windy", "ipa": "/ˈwɪndi/", "type": "adj", "meaning": "có gió", "example": "It's windy. Let's fly a kite!"},
+        {"id": 14, "word": "fireworks", "ipa": "/ˈfaɪəwɜːks/", "type": "n", "meaning": "pháo hoa", "example": "We watch fireworks on New Year's Eve."},
+        {"id": 15, "word": "lucky money", "ipa": "/ˌlʌki ˈmʌni/", "type": "n", "meaning": "tiền mừng tuổi", "example": "Children get lucky money at Tet."},
+        {"id": 16, "word": "holiday", "ipa": "/ˈhɒlədeɪ/", "type": "n", "meaning": "kỳ nghỉ, ngày lễ", "example": "Where will you go on your summer holiday?"},
+        {"id": 17, "word": "underground", "ipa": "/ˈʌndəɡraʊnd/", "type": "n", "meaning": "tàu điện ngầm", "example": "In London, many people go to work by underground."},
+        {"id": 18, "word": "opposite", "ipa": "/ˈɒpəzɪt/", "type": "prep", "meaning": "đối diện", "example": "The bookshop is opposite the park."},
+        {"id": 19, "word": "corner", "ipa": "/ˈkɔːnə/", "type": "n", "meaning": "góc (đường)", "example": "The bank is on the corner of the street."},
+        {"id": 20, "word": "far", "ipa": "/fɑː/", "type": "adj", "meaning": "xa", "example": "How far is it from your house to school?"},
+        {"id": 21, "word": "brave", "ipa": "/breɪv/", "type": "adj", "meaning": "dũng cảm", "example": "The brave boy saved the little girl."},
+        {"id": 22, "word": "greedy", "ipa": "/ˈɡriːdi/", "type": "adj", "meaning": "tham lam", "example": "The greedy brother wanted all the gold."},
+        {"id": 23, "word": "clever", "ipa": "/ˈklevə/", "type": "adj", "meaning": "thông minh, khéo léo", "example": "The fox is clever."},
+        {"id": 24, "word": "kind", "ipa": "/kaɪnd/", "type": "adj", "meaning": "tốt bụng", "example": "Tam is kind and hard-working."}
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "title": "Kế hoạch tương lai: will và be going to",
+            "content": "### will: quyết định, dự đoán\nDùng **will** + động từ nguyên mẫu (cho mọi chủ ngữ):\n- I **will** visit my grandparents at Tet.\n- It **will** be sunny tomorrow.\n- Viết tắt: *I will = I'll*, *will not = won't*.\n\nHỏi:\n- **Where will you go** this summer? – I'll go to Nha Trang.\n- **Will you** go swimming? – *Yes, I will. / No, I won't.*\n\n### be going to: kế hoạch đã định sẵn\n**am / is / are + going to** + động từ nguyên mẫu:\n- I **am going to** buy new clothes for Tet.\n- She **is going to** visit Ha Long Bay.\n- They **are going to** watch fireworks.\n\nHỏi:\n- **What are you going to do** at Tet? – I'm going to make banh chung.\n\n### Hoạt động ngày Tết\n*make banh chung* (gói bánh chưng), *decorate the house* (trang trí nhà), *get lucky money* (nhận tiền mừng tuổi), *watch fireworks* (xem pháo hoa), *visit relatives* (thăm họ hàng), *wear new clothes* (mặc quần áo mới).\n\n### Dấu hiệu nhận biết\n*tomorrow* (ngày mai), *next week / next summer* (tuần sau, hè tới), *this weekend* (cuối tuần này), *in the future* (trong tương lai).",
+            "questions": [
+                {"q": "I ___ visit my grandparents next week.", "correct": "will", "wrong": ["am", "did", "was"], "explain": "Nói về tương lai dùng **will** + động từ nguyên mẫu: *I will visit…*"},
+                {"q": "Will you go to the beach? – No, I ___.", "correct": "won't", "wrong": ["will", "don't", "didn't"], "explain": "Trả lời phủ định câu hỏi **Will…?** là *No, I won't.* (*won't = will not*)"},
+                {"q": "She ___ going to make banh chung.", "correct": "is", "wrong": ["are", "am", "will"], "explain": "Chủ ngữ *She* đi với **is**: *She is going to…*", "hint": "be going to: am / is / are?"},
+                {"q": "What are you going to ___ at Tet?", "correct": "do", "wrong": ["doing", "did", "does"], "explain": "Sau **going to** là động từ **nguyên mẫu**: *going to do*."},
+                {"q": "Children often get ___ at Tet.", "correct": "lucky money", "wrong": ["fireworks", "banh chung", "new houses"], "explain": "*get lucky money* = nhận tiền mừng tuổi."},
+                {"q": "Câu nào nói về tương lai?", "correct": "We'll watch fireworks tomorrow.", "wrong": ["We watched fireworks yesterday.", "We watch fireworks every year.", "We were at home last night."], "explain": "*'ll* (= will) và *tomorrow* là dấu hiệu của tương lai. Các câu còn lại là quá khứ hoặc hiện tại."}
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Sức khỏe: What's the matter? và should",
+            "content": "### Hỏi thăm sức khỏe\n- **What's the matter (with you)?** – Bạn bị làm sao vậy?\n  - I have **a headache**. (đau đầu)\n- **What's the matter with him?** – He has **a fever**.\n\n| Bệnh | Nghĩa |\n|---|---|\n| a headache | đau đầu |\n| a toothache | đau răng |\n| a stomachache | đau bụng |\n| an earache | đau tai |\n| a fever | sốt |\n| a cold | cảm lạnh |\n| a sore throat | đau họng |\n\n> Chú ý: *I **have** …*, nhưng *He / She **has** …*\n\n### Lời khuyên với should / shouldn't\n**should / shouldn't** + động từ nguyên mẫu:\n- You **should** see a doctor. (nên đi khám)\n- You **should** take some medicine. (nên uống thuốc)\n- You **should** have a rest. (nên nghỉ ngơi)\n- You **shouldn't** eat too many sweets. (không nên ăn nhiều kẹo)\n- You **shouldn't** go out in the cold.\n\n### Giữ gìn sức khỏe\n- **What should I do to stay healthy?** – You should **do exercise** and **eat healthy food**.\n- **How often should we brush our teeth?** – Twice a day.",
+            "questions": [
+                {"q": "What's the matter? – I have a ___. I should see a dentist.", "correct": "toothache", "wrong": ["headache", "fever", "stomachache"], "explain": "Gặp **nha sĩ** (*dentist*) khi bị **đau răng** (*toothache*)."},
+                {"q": "She ___ a sore throat.", "correct": "has", "wrong": ["have", "is", "having"], "explain": "Chủ ngữ *She* dùng **has**: *She has a sore throat.*"},
+                {"q": "You have a fever. You ___ stay in bed.", "correct": "should", "wrong": ["shouldn't", "won't", "don't"], "explain": "Bị sốt thì **nên** (*should*) nằm nghỉ trên giường."},
+                {"q": "You ___ eat too many sweets.", "correct": "shouldn't", "wrong": ["should", "will", "are"], "explain": "Ăn quá nhiều kẹo không tốt, nên dùng **shouldn't** (không nên)."},
+                {"q": "You should ___ some medicine.", "correct": "take", "wrong": ["takes", "taking", "took"], "explain": "Sau **should** là động từ **nguyên mẫu**: *should take*.", "hint": "should + động từ ở dạng nào?"},
+                {"q": "\"I have a stomachache\" nghĩa là:", "correct": "Tôi bị đau bụng.", "wrong": ["Tôi bị đau đầu.", "Tôi bị đau răng.", "Tôi bị cảm lạnh."], "explain": "*stomach* = bụng, *ache* = đau → **stomachache** = đau bụng."},
+                {"q": "What's the matter ___ Nam? – He has a cold.", "correct": "with", "wrong": ["for", "of", "to"], "explain": "Cấu trúc: *What's the matter **with** + người?*"}
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Mùa và thời tiết",
+            "content": "### Bốn mùa\n| Mùa | Nghĩa | Thời tiết thường gặp |\n|---|---|---|\n| spring | mùa xuân | warm (ấm) |\n| summer | mùa hè | hot (nóng) |\n| autumn | mùa thu | cool (mát) |\n| winter | mùa đông | cold (lạnh) |\n\nỞ miền Nam Việt Nam chỉ có hai mùa: **the dry season** (mùa khô) và **the rainy season** (mùa mưa).\n\n### Từ chỉ thời tiết\n*sunny* (nắng), *rainy* (mưa), *cloudy* (nhiều mây), *windy* (có gió), *snowy* (có tuyết), *stormy* (có bão), *foggy* (sương mù).\n\nDanh từ + **y** → tính từ: *sun → sunny, rain → rainy, wind → windy, cloud → cloudy*.\n\n### Hỏi và trả lời\n- **What's the weather like today?** – It's sunny and hot.\n- **What's the weather like in winter?** – It's cold.\n- **What's your favourite season?** – I like summer. **Why?** – Because I can go swimming.\n- **What will the weather be like tomorrow?** – It **will be** rainy.\n\n### Giới từ\nDùng **in** + mùa: *in spring, in the rainy season*.",
+            "questions": [
+                {"q": "What's the weather like in winter? – It's ___.", "correct": "cold", "wrong": ["hot", "warm", "sunny and hot"], "explain": "Mùa đông (*winter*) thường **lạnh** (*cold*)."},
+                {"q": "It's ___ today. Let's fly a kite!", "correct": "windy", "wrong": ["rainy", "snowy", "foggy"], "explain": "Thả diều cần **gió** → *windy*.", "hint": "Diều bay được nhờ cái gì?"},
+                {"q": "Tính từ của \"cloud\" là:", "correct": "cloudy", "wrong": ["clouds", "cloudly", "clouded"], "explain": "Danh từ chỉ thời tiết thêm **-y** thành tính từ: *cloud → cloudy*."},
+                {"q": "We go swimming ___ summer.", "correct": "in", "wrong": ["on", "at", "by"], "explain": "Trước tên **mùa** dùng **in**: *in summer*."},
+                {"q": "What will the weather ___ like tomorrow?", "correct": "be", "wrong": ["is", "being", "was"], "explain": "Sau **will** là động từ nguyên mẫu **be**: *What will the weather be like?*"},
+                {"q": "\"autumn\" là mùa nào?", "correct": "Mùa thu", "wrong": ["Mùa xuân", "Mùa hè", "Mùa đông"], "explain": "*spring* – xuân, *summer* – hè, **autumn** – thu, *winter* – đông."}
+            ]
+        },
+        {
+            "id": 4,
+            "title": "So sánh hơn và so sánh nhất",
+            "content": "### Tính từ ngắn (1 âm tiết)\n| Tính từ | So sánh hơn | So sánh nhất |\n|---|---|---|\n| tall | taller | the tallest |\n| big | bigger | the biggest |\n| nice | nicer | the nicest |\n| happy | happier | the happiest |\n\nQuy tắc:\n- Thêm **-er / -est**: *tall → taller → the tallest*\n- Tận cùng **-e** chỉ thêm **-r / -st**: *nice → nicer → the nicest*\n- 1 nguyên âm + 1 phụ âm → **gấp đôi phụ âm**: *big → bigger, hot → hotter*\n- Tận cùng **-y** → **-ier / -iest**: *happy → happier, busy → busiest*\n\n### Tính từ dài (2 âm tiết trở lên)\nDùng **more / the most**:\n- *beautiful → more beautiful → the most beautiful*\n- *interesting → more interesting → the most interesting*\n\n### Bất quy tắc\n- good → **better** → **the best**\n- bad → **worse** → **the worst**\n\n### Mẫu câu\n- So sánh hơn: Nam is **taller than** Minh.\n- So sánh nhất: Ha Noi is **one of the biggest** cities in Viet Nam. Mai is **the tallest** in my class.\n- **Which is bigger, Ha Noi or Hue?** – Ha Noi is.",
+            "questions": [
+                {"q": "An elephant is ___ than a horse.", "correct": "bigger", "wrong": ["biger", "more big", "biggest"], "explain": "*big* có 1 nguyên âm + 1 phụ âm → gấp đôi **g**: *bigger*. So sánh hơn có **than**."},
+                {"q": "Mai is the ___ girl in my class.", "correct": "tallest", "wrong": ["taller", "most tall", "tall"], "explain": "Có **the** + *in my class* → so sánh nhất: *the tallest*."},
+                {"q": "This book is ___ than that one.", "correct": "more interesting", "wrong": ["interestinger", "most interesting", "interesting"], "explain": "*interesting* là tính từ dài → dùng **more**: *more interesting than*.", "hint": "Tính từ này có mấy âm tiết?"},
+                {"q": "So sánh hơn của \"good\" là:", "correct": "better", "wrong": ["gooder", "more good", "best"], "explain": "*good* bất quy tắc: **better** (hơn), *the best* (nhất)."},
+                {"q": "Today is ___ than yesterday.", "correct": "hotter", "wrong": ["hoter", "hotest", "more hot"], "explain": "*hot*: 1 nguyên âm + 1 phụ âm → gấp đôi **t**: *hotter*."},
+                {"q": "My mother is the ___ person in my family.", "correct": "happiest", "wrong": ["happyest", "happier", "most happy"], "explain": "*happy* tận cùng **-y** → **-iest**: *the happiest*."}
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Phương tiện đi lại và chỉ đường",
+            "content": "### Phương tiện\n**by** + phương tiện: *by bike, by bus, by car, by train, by plane, by boat, by taxi, by underground*.\n\nNgoại lệ: đi bộ là **on foot** (không nói *by foot*).\n\n- **How do you get to school?** – I go **by bike**. / I walk. / I go **on foot**.\n- **How can I get to Da Lat?** – You can go **by bus** or **by plane**.\n\n### Khoảng cách\n- **How far is it from your house to school?** – It's **about** two kilometres.\n\n### Chỉ đường\n| Tiếng Anh | Nghĩa |\n|---|---|\n| Go straight (ahead). | Đi thẳng. |\n| Turn left. | Rẽ trái. |\n| Turn right. | Rẽ phải. |\n| It's on your left / right. | Nó ở bên trái / phải bạn. |\n| It's next to … | Nó ở cạnh … |\n| It's opposite … | Nó ở đối diện … |\n| It's on the corner of … | Nó ở góc đường … |\n\n- **Excuse me, where's the post office?** – Go straight and turn left. It's **opposite** the park.\n\n### Lời khuyên an toàn\nYou **should** wear a helmet when you ride a motorbike. You **shouldn't** ride your bike too fast.",
+            "questions": [
+                {"q": "How do you get to school? – I go ___ bus.", "correct": "by", "wrong": ["on", "in", "with"], "explain": "**by** + phương tiện: *by bus*."},
+                {"q": "Tôi đi bộ đến trường: I go to school ___.", "correct": "on foot", "wrong": ["by foot", "by walk", "with foot"], "explain": "Đi bộ là **on foot**, không nói *by foot*.", "hint": "Đây là trường hợp ngoại lệ."},
+                {"q": "How ___ is it from your house to the zoo? – It's about 3 kilometres.", "correct": "far", "wrong": ["long", "much", "many"], "explain": "Hỏi **khoảng cách** dùng **How far**."},
+                {"q": "\"Turn right\" nghĩa là:", "correct": "Rẽ phải.", "wrong": ["Rẽ trái.", "Đi thẳng.", "Quay lại."], "explain": "*right* = phải, *left* = trái, *go straight* = đi thẳng."},
+                {"q": "The bookshop is ___ the park. (đối diện công viên)", "correct": "opposite", "wrong": ["next to", "behind", "between"], "explain": "**opposite** = đối diện; *next to* = bên cạnh."},
+                {"q": "You ___ wear a helmet when you ride a motorbike.", "correct": "should", "wrong": ["shouldn't", "won't", "don't"], "explain": "Đội mũ bảo hiểm là việc **nên** làm → *should*."}
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Truyện cho thiếu nhi",
+            "content": "### Kể lại câu chuyện\nCâu chuyện đã xảy ra nên dùng **thì quá khứ đơn** (*was / were*, *động từ + -ed*, động từ bất quy tắc).\n\nDùng từ nối để kể theo thứ tự:\n1. **First, …** – Đầu tiên, …\n2. **Then, …** / **Next, …** – Sau đó, …\n3. **Finally, …** / **In the end, …** – Cuối cùng, …\n\nVí dụ: **First**, the crow found a piece of meat. **Then**, the fox said nice things. **Finally**, the crow opened its mouth and the meat fell down.\n\n### Hỏi về câu chuyện\n- **What's your favourite story?** – It's *The Story of Tam and Cam*.\n- **What happened in the story?** – A crow lost its meat because of a clever fox.\n- **Who is the main character?** – It's Tam.\n- **What do you think of Tam?** – I think she's **kind**.\n\n### Tính từ miêu tả nhân vật\n| Tiếng Anh | Nghĩa |\n|---|---|\n| kind | tốt bụng |\n| brave | dũng cảm |\n| clever | thông minh, khôn |\n| hard-working | chăm chỉ |\n| greedy | tham lam |\n| lazy | lười biếng |\n| honest | thật thà |\n\n### Một số động từ bất quy tắc hay gặp trong truyện\n*find → found, fall → fell, give → gave, come → came, run → ran, say → said, tell → told*",
+            "questions": [
+                {"q": "Once upon a time, there ___ a kind girl named Tam.", "correct": "was", "wrong": ["is", "were", "will be"], "explain": "Kể chuyện dùng **quá khứ**; *a kind girl* là số ít → **was**."},
+                {"q": "The fox ___ \"You have a beautiful voice.\"", "correct": "said", "wrong": ["says", "sayed", "say"], "explain": "*say* bất quy tắc: quá khứ là **said**."},
+                {"q": "The greedy brother wanted all the gold. \"greedy\" nghĩa là:", "correct": "tham lam", "wrong": ["tốt bụng", "dũng cảm", "lười biếng"], "explain": "**greedy** = tham lam: muốn lấy hết vàng."},
+                {"q": "___, the crow opened its mouth and the meat fell down. (Cuối cùng)", "correct": "Finally", "wrong": ["First", "Then", "Next"], "explain": "**Finally** = cuối cùng. *First* = đầu tiên, *Then / Next* = sau đó.", "hint": "Đây là việc xảy ra cuối cùng."},
+                {"q": "What do you think of Thach Sanh? – I think he's ___.", "correct": "brave", "wrong": ["lazy", "greedy", "bad"], "explain": "Thạch Sanh dám đánh chằn tinh, đại bàng → **brave** (dũng cảm)."},
+                {"q": "Quá khứ của \"fall\" là:", "correct": "fell", "wrong": ["falled", "fall", "fallen"], "explain": "*fall* bất quy tắc: **fell**. (*fallen* là dạng khác, lớp 5 chưa dùng.)"},
+                {"q": "___ is the main character in the story? – It's Cam.", "correct": "Who", "wrong": ["What", "Where", "How"], "explain": "Hỏi về **người** (nhân vật) dùng **Who**."}
+            ]
+        }
+    ]
+}
